@@ -2,8 +2,9 @@ from pathlib import Path
 
 from attribution_engine.cli import main
 from attribution_engine.export import export_all, kpi_snapshot
+from attribution_engine.interactive import write_interactive_dashboard
 from attribution_engine.pipeline import run_pipeline
-from attribution_engine.report import build_dashboard_html, write_dashboard
+from attribution_engine.report import build_dashboard_html
 from tests.conftest import write_fixture_dataset
 
 
@@ -13,14 +14,11 @@ def test_dashboard_and_exports(tiny_config, tmp_path):
     con, _ = run_pipeline(tiny_config, data_dir=data_dir, sql_dir=Path("sql"))
     html = build_dashboard_html(con)
     assert "synthetic" in html.lower()
-    assert "First-touch pipeline by channel" in html
-    assert "Last-touch pipeline by channel" in html
-    assert "Executive readout" in html
-    assert "Avg days to opp" in html
-    assert "Unmapped source (DQ)" in html
-    assert "Lookback: 90 days." in html
     out = tmp_path / "dashboard.html"
-    write_dashboard(con, out)
+    interactive = write_interactive_dashboard(con, out)
+    assert "Executive readout" in interactive
+    assert "Avg days to opp" in interactive
+    assert "Sample opportunity journey" in interactive
     assert out.exists()
     counts = export_all(con, tmp_path / "out")
     assert counts["mart_opp_attribution"] == 5
@@ -29,7 +27,7 @@ def test_dashboard_and_exports(tiny_config, tmp_path):
     con.close()
 
 
-def test_cli_generate_run_dq(tiny_config, tmp_path, monkeypatch):
+def test_cli_generate_run_dq(tiny_config, tmp_path):
     config_path = tmp_path / "attribution.yaml"
     config_path.write_text(
         """

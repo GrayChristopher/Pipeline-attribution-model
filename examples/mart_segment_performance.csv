@@ -1,0 +1,49 @@
+segment,model,channel,opportunity_count,pipeline_amount,closed_won_amount
+Mid-Market,first_touch,webinar,10,684000.0,96000.0
+Mid-Market,first_touch,Unmapped source (DQ),15,972000.0,36000.0
+SMB,first_touch,organic_search,38,550000.0,102000.0
+Mid-Market,first_touch,partner,12,708000.0,108000.0
+SMB,first_touch,paid_search,54,890000.0,130000.0
+SMB,first_touch,outbound,6,106000.0,0.0
+SMB,first_touch,Unattributed,8,122000.0,42000.0
+Enterprise,first_touch,webinar,21,4700000.0,1180000.0
+SMB,first_touch,paid_social,27,360000.0,40000.0
+Enterprise,first_touch,Unmapped source (DQ),3,420000.0,120000.0
+Enterprise,first_touch,partner,1,320000.0,0.0
+Mid-Market,first_touch,outbound,16,1080000.0,108000.0
+Mid-Market,first_touch,paid_social,21,1200000.0,300000.0
+Enterprise,first_touch,organic_search,19,4060000.0,680000.0
+Enterprise,first_touch,events,10,2280000.0,540000.0
+Mid-Market,first_touch,Unattributed,7,504000.0,72000.0
+Mid-Market,first_touch,paid_search,26,1428000.0,132000.0
+Mid-Market,first_touch,organic_search,31,2016000.0,360000.0
+SMB,first_touch,Unmapped source (DQ),9,176000.0,48000.0
+Enterprise,first_touch,outbound,13,3200000.0,800000.0
+SMB,first_touch,webinar,19,314000.0,84000.0
+Enterprise,first_touch,Unattributed,15,3580000.0,360000.0
+Enterprise,first_touch,paid_social,24,4980000.0,840000.0
+Mid-Market,first_touch,events,4,204000.0,0.0
+Enterprise,first_touch,paid_search,11,2260000.0,560000.0
+Mid-Market,last_touch,webinar,32,1968000.0,192000.0
+Mid-Market,last_touch,Unmapped source (DQ),5,348000.0,96000.0
+SMB,last_touch,organic_search,11,138000.0,38000.0
+Mid-Market,last_touch,partner,1,48000.0,0.0
+SMB,last_touch,paid_search,90,1436000.0,258000.0
+Enterprise,last_touch,webinar,18,3280000.0,1220000.0
+SMB,last_touch,Unattributed,8,122000.0,42000.0
+SMB,last_touch,paid_social,8,144000.0,36000.0
+Enterprise,last_touch,partner,2,360000.0,0.0
+Enterprise,last_touch,Unmapped source (DQ),5,1040000.0,180000.0
+SMB,last_touch,webinar,40,624000.0,72000.0
+Mid-Market,last_touch,organic_search,9,588000.0,120000.0
+Enterprise,last_touch,paid_search,20,4480000.0,920000.0
+Enterprise,last_touch,outbound,17,3860000.0,320000.0
+SMB,last_touch,Unmapped source (DQ),4,54000.0,0.0
+Enterprise,last_touch,Unattributed,15,3580000.0,360000.0
+Enterprise,last_touch,paid_social,7,1680000.0,240000.0
+Mid-Market,last_touch,paid_search,65,4020000.0,612000.0
+Enterprise,last_touch,events,14,3100000.0,660000.0
+Mid-Market,last_touch,Unattributed,7,504000.0,72000.0
+Mid-Market,last_touch,paid_social,18,1068000.0,120000.0
+Enterprise,last_touch,organic_search,19,4420000.0,1180000.0
+Mid-Market,last_touch,outbound,5,252000.0,0.0

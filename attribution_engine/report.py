@@ -516,7 +516,7 @@ def build_dashboard_html(
       {_table(["Check", "Issue count"], dq_rows)}
     </section>
   </main>
-  <footer>Pipeline Attribution Model v1.0.0. First-touch and last-touch only. Multi-touch models are on the roadmap.</footer>
+  <footer>Pipeline Attribution Model. First-touch and last-touch only. Multi-touch models are on the roadmap.</footer>
 </body>
 </html>
 """

@@ -1,144 +1,171 @@
 touch_id,contact_id,touched_at,raw_channel,raw_source,raw_medium,source,medium,campaign,touch_type,mapping_status
-T000018,C00018,2026-02-21 05:30:00,email,newsletter,email,newsletter,email,Attribution Workshop Live,webinar,unmapped
-T000039,C00026,2026-03-13 08:00:00,email,newsletter,email,newsletter,email,FY26 Search Brand,paid_search,unmapped
-T000060,C00042,2026-05-08 06:00:00,email,,email,,email,Paid Social Retargeting,paid_social,unmapped
-T000075,C00048,2026-10-19 01:45:00,organic,,organic,,organic,Organic Demo Request,organic,unmapped
-T000082,C00052,2026-08-17 05:45:00,email,newsletter,email,newsletter,email,Ops Leaders Roundtable,webinar,unmapped
-T000162,C00103,2025-11-16 04:15:00,email,newsletter,email,newsletter,email,Paid Social Retargeting,paid_social,unmapped
-T000198,C00126,2025-12-19 21:15:00,email,newsletter,email,newsletter,email,Direct Type-in,direct,unmapped
-T000221,C00155,2026-09-03 04:40:00,email,newsletter,email,newsletter,email,Ops Summit 2026,events,unmapped
-T000255,C00167,2026-05-10 11:30:00,email,newsletter,email,newsletter,email,Pipeline Council Webinar,webinar,unmapped
-T000293,C00187,2026-07-16 01:30:00,email,newsletter,email,newsletter,email,Attribution Workshop Live,webinar,unmapped
-T000401,C00264,2026-03-09 10:30:00,email,newsletter,email,newsletter,email,Attribution Workshop Live,webinar,unmapped
-T000412,C00271,2026-07-11 14:00:00,email,newsletter,email,newsletter,email,Organic Demo Request,organic,unmapped
-T000423,C00281,2026-09-06 13:00:00,email,newsletter,email,newsletter,email,FY26 Search Nonbrand Pipeline,paid_search,unmapped
-T000431,C00288,2026-03-05 06:40:00,email,newsletter,email,newsletter,email,Bookmark Return,direct,unmapped
-T000461,C00309,2026-07-21 11:15:00,email,newsletter,email,newsletter,email,Paid Social Retargeting,paid_social,unmapped
-T000529,C00355,2026-03-22 01:10:00,email,newsletter,email,newsletter,email,FY26 Search Brand,paid_search,unmapped
-T000558,C00372,2026-04-09 07:35:00,paid_search,,ppc,,cpc,FY26 Search Brand,paid_search,unmapped
-T000566,C00377,2025-11-12 00:30:00,email,newsletter,email,newsletter,email,Direct Type-in,direct,unmapped
-T000568,C00378,2025-11-01 08:30:00,email,newsletter,email,newsletter,email,FY26 Search Brand,paid_search,unmapped
-T000623,C00415,2026-10-02 04:35:00,email,newsletter,email,newsletter,email,Bookmark Return,direct,unmapped
-T000634,C00423,2026-02-05 08:45:00,email,newsletter,email,newsletter,email,Bookmark Return,direct,unmapped
-T000635,C00423,2026-01-02 07:45:00,organic,,organic,,organic,Content Hub Attribution,organic,unmapped
-T000670,C00446,2026-06-05 08:15:00,email,newsletter,email,newsletter,email,Attribution Workshop Live,webinar,unmapped
-T000697,C00462,2026-01-21 04:10:00,email,newsletter,email,newsletter,email,,organic,unmapped
-T000717,C00479,2026-09-06 13:30:00,email,newsletter,email,newsletter,email,Competitor Conquest Search,paid_search,unmapped
-T000796,C00009,2026-01-24 05:30:00,direct,,(none),,none,Bookmark Return,direct,unmapped
-T000800,C00010,2026-02-25 07:30:00,email,newsletter,email,newsletter,email,FY26 Search Brand,paid_search,unmapped
-T000811,C00014,2026-01-02 08:45:00,email,newsletter,email,newsletter,email,Pipeline Council Webinar,webinar,unmapped
-T000831,C00034,2026-09-15 08:55:00,email,newsletter,email,newsletter,email,Content Hub Attribution,organic,unmapped
-T000852,C00045,2026-07-08 22:30:00,email,newsletter,email,newsletter,email,Content Hub Attribution,organic,unmapped
-T000861,C00049,2026-03-17 04:15:00,email,newsletter,email,newsletter,email,Direct Type-in,direct,unmapped
-T000868,C00055,2025-12-20 10:05:00,email,newsletter,email,newsletter,email,SEO Pillar RevOps,organic,unmapped
-T000878,C00061,2025-12-05 12:45:00,paid_search,,CPC,,cpc,FY26 Search Nonbrand Pipeline,paid_search,unmapped
-T000918,C00087,2026-02-09 10:15:00,organic,,organic,,organic,Content Hub Attribution,organic,unmapped
-T000931,C00092,2026-01-03 23:00:00,direct,,none,,none,Bookmark Return,direct,unmapped
-T000937,C00097,2026-02-09 02:45:00,email,newsletter,email,newsletter,email,LinkedIn Thought Leadership,paid_social,unmapped
-T000951,C00107,2026-05-01 03:45:00,email,newsletter,email,newsletter,email,Pipeline Council Webinar,webinar,unmapped
-T000960,C00111,2026-06-10 08:15:00,organic,,organic,,organic,Content Hub Attribution,organic,unmapped
-T000961,C00111,2026-08-29 02:15:00,organic,,organic,,organic,Organic Demo Request,organic,unmapped
-T000962,C00113,2026-08-15 11:15:00,email,newsletter,email,newsletter,email,LinkedIn Thought Leadership,paid_social,unmapped
-T000990,C00129,2026-02-02 05:30:00,email,newsletter,email,newsletter,email,Ops Leaders Roundtable,webinar,unmapped
-T000995,C00134,2025-10-03 11:30:00,email,newsletter,email,newsletter,email,Direct Type-in,direct,unmapped
-T001015,C00143,2026-07-16 01:15:00,email,newsletter,email,newsletter,email,Bookmark Return,direct,unmapped
-T001041,C00159,2026-06-21 01:15:00,email,newsletter,email,newsletter,email,Pipeline Council Webinar,webinar,unmapped
-T001081,C00182,2026-01-30 01:30:00,email,newsletter,email,newsletter,email,Attribution Workshop Live,webinar,unmapped
-T001088,C00187,2026-06-06 10:30:00,direct,,(none),,none,Direct Type-in,direct,unmapped
-T001102,C00194,2026-05-07 05:30:00,email,newsletter,email,newsletter,email,Competitor Conquest Search,paid_search,unmapped
-T001119,C00207,2026-11-05 14:45:00,email,newsletter,email,newsletter,email,Pipeline Council Webinar,webinar,unmapped
-T001124,C00210,2026-07-14 10:45:00,email,newsletter,email,newsletter,email,Bookmark Return,direct,unmapped
-T001147,C00222,2026-02-27 00:45:00,organic,,organic,,organic,SEO Pillar RevOps,organic,unmapped
-T001154,C00234,2025-05-05 05:30:00,email,newsletter,email,newsletter,email,Paid Social Retargeting,paid_social,unmapped
-T001170,C00244,2026-04-27 05:35:00,partner,,referral,,referral,Cloud Marketplace Co-sell,partner,unmapped
-T001181,C00245,2026-07-25 03:30:00,email,newsletter,email,newsletter,email,Paid Social Retargeting,paid_social,unmapped
-T001296,C00319,2026-08-31 09:50:00,email,newsletter,email,newsletter,email,Content Hub Attribution,organic,unmapped
-T001300,C00317,2026-08-09 07:00:00,email,newsletter,email,newsletter,email,Pipeline Council Webinar,webinar,unmapped
-T001376,C00372,2025-12-11 07:00:00,email,newsletter,email,newsletter,email,Content Hub Attribution,organic,unmapped
-T001381,C00376,2026-08-04 09:15:00,email,newsletter,email,newsletter,email,FY26 Search Brand,paid_search,unmapped
-T001384,C00379,2026-07-30 11:15:00,email,newsletter,email,newsletter,email,SEO Pillar RevOps,organic,unmapped
-T001408,C00394,2026-02-10 02:40:00,email,newsletter,email,newsletter,email,Expansion Outbound,outbound_sdr,unmapped
-T001441,C00417,2026-05-04 01:15:00,email,newsletter,email,newsletter,email,Pipeline Council Webinar,webinar,unmapped
-T001504,C00458,2025-11-20 02:15:00,email,newsletter,email,newsletter,email,FY26 Search Brand,paid_search,unmapped
-T001513,C00464,2026-07-27 09:30:00,email,newsletter,email,newsletter,email,FY26 Search Nonbrand Pipeline,paid_search,unmapped
-T001516,C00466,2026-07-15 04:25:00,email,newsletter,email,newsletter,email,FY26 Search Nonbrand Pipeline,paid_search,unmapped
-T001536,C00479,2025-12-25 13:45:00,email,newsletter,email,newsletter,email,Bookmark Return,direct,unmapped
-T001537,C00480,2026-03-06 06:45:00,email,newsletter,email,newsletter,email,SEO Pillar RevOps,organic,unmapped
-T001542,C00484,2026-04-13 09:05:00,outbound,,Outbound,,outbound,Named Account Outbound,outbound_sdr,unmapped
-T001601,C00005,2026-03-31 22:15:00,email,newsletter,email,newsletter,email,FY26 Search Brand,paid_search,unmapped
-T001657,C00043,2026-07-09 09:45:00,email,newsletter,email,newsletter,email,LinkedIn ABM Midmarket,paid_social,unmapped
-T001660,C00050,2026-03-19 09:50:00,email,newsletter,email,newsletter,email,Expansion Outbound,outbound_sdr,unmapped
-T001674,C00058,2026-07-06 05:15:00,paid_search,,ppc,,cpc,FY26 Search Nonbrand Pipeline,paid_search,unmapped
-T001680,C00065,2026-10-17 06:00:00,paid_search,,cpc,,cpc,FY26 Search Nonbrand Pipeline,paid_search,unmapped
-T001772,C00131,2026-06-19 04:00:00,email,newsletter,email,newsletter,email,Direct Type-in,direct,unmapped
-T001779,C00141,2026-05-15 02:30:00,email,newsletter,email,newsletter,email,Attribution Workshop Live,webinar,unmapped
-T001784,C00145,2026-01-26 08:10:00,paid_search,,cpc,,cpc,FY26 Search Brand,paid_search,unmapped
-T001791,C00149,2026-10-05 04:15:00,email,newsletter,email,newsletter,email,SEO Pillar RevOps,organic,unmapped
-T001796,C00150,2026-11-11 13:15:00,email,newsletter,email,newsletter,email,Post Opportunity Workshop,webinar,unmapped
-T001817,C00165,2026-04-02 22:30:00,email,newsletter,email,newsletter,email,Bookmark Return,direct,unmapped
-T001824,C00167,2026-07-21 11:30:00,email,newsletter,email,newsletter,email,Post Opportunity Workshop,webinar,unmapped
-T001842,C00183,2025-09-26 14:00:00,email,newsletter,email,newsletter,email,Ops Leaders Roundtable,webinar,unmapped
-T001888,C00211,2026-03-06 09:15:00,email,newsletter,email,newsletter,email,SEO Pillar RevOps,organic,unmapped
-T001889,C00212,2026-01-16 13:15:00,email,newsletter,email,newsletter,email,FY26 Search Brand,paid_search,unmapped
-T001904,C00234,2026-06-14 10:10:00,email,newsletter,email,newsletter,email,Competitor Conquest Search,paid_search,unmapped
-T001905,C00234,2026-06-25 04:20:00,email,newsletter,email,newsletter,email,FY26 Search Brand,paid_search,unmapped
-T001941,C00246,2025-11-15 13:15:00,email,newsletter,email,newsletter,email,Paid Social Retargeting,paid_social,unmapped
-T001950,C00252,2026-07-14 04:45:00,email,newsletter,email,newsletter,email,Direct Type-in,direct,unmapped
-T002008,C00289,2026-02-21 05:15:00,email,newsletter,email,newsletter,email,LinkedIn ABM Midmarket,paid_social,unmapped
-T002024,C00297,2026-06-01 11:45:00,email,newsletter,email,newsletter,email,Direct Type-in,direct,unmapped
-T002025,C00298,2026-04-14 06:45:00,organic,,organic,,organic,SEO Pillar RevOps,organic,unmapped
-T002035,C00304,2026-03-28 12:15:00,email,newsletter,email,newsletter,email,Organic Demo Request,organic,unmapped
-T002041,C00308,2025-10-04 07:45:00,email,newsletter,email,newsletter,email,Organic Demo Request,organic,unmapped
-T002043,C00309,2025-09-12 14:45:00,email,newsletter,email,newsletter,email,FY26 Search Nonbrand Pipeline,paid_search,unmapped
-T002129,C00361,2026-10-16 12:45:00,direct,,none,,none,Bookmark Return,direct,unmapped
-T002148,C00379,2026-03-26 12:30:00,email,newsletter,email,newsletter,email,Ops Summit 2026,events,unmapped
-T002181,C00397,2026-03-02 01:00:00,email,newsletter,email,newsletter,email,Pipeline Council Webinar,webinar,unmapped
-T002183,C00397,2026-01-18 11:00:00,email,newsletter,email,newsletter,email,Bookmark Return,direct,unmapped
-T002210,C00426,2025-12-24 01:45:00,paid_search,,ppc,,cpc,FY26 Search Nonbrand Pipeline,paid_search,unmapped
-T002212,C00419,2026-01-09 20:45:00,email,newsletter,email,newsletter,email,Direct Type-in,direct,unmapped
-T002246,C00445,2025-11-02 11:50:00,partner,,Referral,,referral,Agency Partner Intro,partner,unmapped
-T002302,C00479,2026-07-08 12:40:00,email,newsletter,email,newsletter,email,Competitor Conquest Search,paid_search,unmapped
-T002315,C00486,2026-07-12 06:35:00,email,newsletter,email,newsletter,email,Expansion Outbound,outbound_sdr,unmapped
-T002319,C00488,2026-07-16 02:15:00,email,newsletter,email,newsletter,email,Ops Leaders Roundtable,webinar,unmapped
-T002331,C00495,2026-07-14 01:30:00,email,newsletter,email,newsletter,email,Ops Leaders Roundtable,webinar,unmapped
-T002347,C00505,2026-03-18 12:15:00,email,newsletter,email,newsletter,email,LinkedIn ABM Midmarket,paid_social,unmapped
-T002353,C00506,2026-06-11 22:45:00,organic,,organic,,organic,SEO Pillar RevOps,organic,unmapped
-T002370,C00002,2025-11-18 04:30:00,email,newsletter,email,newsletter,email,Paid Social Retargeting,paid_social,unmapped
-T002380,C00007,2026-01-14 08:00:00,direct,,none,,none,Bookmark Return,direct,unmapped
-T002408,C00030,2025-09-29 22:30:00,direct,,none,,none,Bookmark Return,direct,unmapped
-T002421,C00036,2026-01-02 08:30:00,email,newsletter,email,newsletter,email,LinkedIn Thought Leadership,paid_social,unmapped
-T002462,C00064,2025-06-25 12:05:00,email,newsletter,email,newsletter,email,LinkedIn ABM Midmarket,paid_social,unmapped
-T002483,C00083,2025-08-20 06:50:00,email,newsletter,email,newsletter,email,Organic Demo Request,organic,unmapped
-T002539,C00133,2026-03-01 13:40:00,paid_search,,cpc,,cpc,,paid_search,unmapped
-T002599,C00167,2026-10-15 18:00:00,email,newsletter,email,newsletter,email,Post Opportunity Workshop,webinar,unmapped
-T002626,C00187,2026-05-26 18:30:00,email,newsletter,email,newsletter,email,Post Opportunity Workshop,webinar,unmapped
-T002657,C00208,2026-02-15 04:15:00,email,newsletter,email,newsletter,email,Content Hub Attribution,organic,unmapped
-T002662,C00212,2026-04-08 02:15:00,email,newsletter,email,newsletter,email,FY26 Search Brand,paid_search,unmapped
-T002708,C00241,2026-03-01 06:35:00,paid_search,,cpc,,cpc,FY26 Search Nonbrand Pipeline,paid_search,unmapped
-T002713,C00247,2026-07-13 08:45:00,email,newsletter,email,newsletter,email,Competitor Conquest Search,paid_search,unmapped
-T002724,C00260,2026-08-25 00:05:00,direct,,none,,none,Bookmark Return,direct,unmapped
-T002757,C00281,2026-08-29 11:45:00,email,newsletter,email,newsletter,email,Direct Type-in,direct,unmapped
-T002776,C00293,2026-05-31 22:45:00,email,newsletter,email,newsletter,email,FY26 Search Nonbrand Pipeline,paid_search,unmapped
-T002781,C00299,2026-07-27 09:35:00,email,newsletter,email,newsletter,email,Competitor Conquest Search,paid_search,unmapped
-T002786,C00302,2026-04-11 07:15:00,email,newsletter,email,newsletter,email,LinkedIn ABM Midmarket,paid_social,unmapped
-T002793,C00307,2026-01-08 10:45:00,email,newsletter,email,newsletter,email,FY26 Search Nonbrand Pipeline,paid_search,unmapped
-T002796,C00315,2026-08-01 07:35:00,organic,,Organic,,organic,Content Hub Attribution,organic,unmapped
-T002819,C00325,2026-07-12 11:45:00,email,newsletter,email,newsletter,email,Paid Social Retargeting,paid_social,unmapped
-T002919,C00400,2025-12-25 03:35:00,paid_search,,cpc,,cpc,FY26 Search Nonbrand Pipeline,paid_search,unmapped
-T002928,C00404,2025-09-22 14:05:00,email,newsletter,email,newsletter,email,Organic Demo Request,organic,unmapped
-T002955,C00429,2026-01-28 06:40:00,email,newsletter,email,newsletter,email,Organic Demo Request,organic,unmapped
-T003015,C00474,2026-03-15 14:15:00,email,newsletter,email,newsletter,email,FY26 Search Nonbrand Pipeline,paid_search,unmapped
-T003029,C00483,2025-11-25 14:35:00,email,newsletter,email,newsletter,email,SEO Pillar RevOps,organic,unmapped
-T003041,C00489,2026-01-19 06:00:00,email,newsletter,email,newsletter,email,Bookmark Return,direct,unmapped
-T003105,C00010,2026-10-11 06:15:00,email,newsletter,email,newsletter,email,Named Account Outbound,outbound_sdr,unmapped
-T003154,C00035,2026-09-16 11:00:00,organic,,organic,,organic,Content Hub Attribution,organic,unmapped
-T003158,C00037,2026-07-25 04:40:00,organic,,organic,,organic,Content Hub Attribution,organic,unmapped
-T003160,C00039,2026-08-11 01:00:00,email,newsletter,email,newsletter,email,FY26 Search Nonbrand Pipeline,paid_search,unmapped
-T003211,C00071,2025-12-05 04:30:00,email,newsletter,email,newsletter,email,Pipeline Council Webinar,webinar,unmapped
-T003227,C00081,2026-09-02 10:40:00,email,newsletter,email,newsletter,email,Pipeline Council Webinar,webinar,unmapped
-T003251,C00096,2026-01-19 13:30:00,organic,,organic,,organic,Content Hub Attribution,organic,unmapped
-T003290,C00121,2025-12-21 02:00:00,email,newsletter,email,newsletter,email,Attribution Workshop Live,webinar,unmapped
-T003298,C00125,2026-07-21 01:30:00,email,newsletter,email,newsletter,email,Content Hub Attribution,organic,unmapped
-T003311,C00136,2026-08-25 04:15:00,direct,,none,,none,Bookmark Return,direct,unmapped
-T003360,C00170,2026-05-26 08:30:00,email,newsletter,email,newsletter,email,Attribution Workshop Live,webinar,unmapped
-T003395,C00018,2026-02-21 05:30:00,email,newsletter,email,newsletter,email,Attribution Workshop Live,webinar,unmapped
+T002061,C00307,2026-02-23 15:00:00,paid_search,,cpc,,cpc,FY26 Search Brand,paid_search,unmapped
+T002076,C00318,2025-12-11 03:15:00,email,newsletter,email,newsletter,email,Bookmark Return,direct,unmapped
+T002079,C00319,2025-11-19 12:15:00,organic,,organic,,organic,Content Hub Attribution,organic,unmapped
+T002131,C00349,2026-06-23 06:05:00,email,newsletter,email,newsletter,email,FY26 Search Brand,paid_search,unmapped
+T002134,C00352,2026-06-20 10:45:00,direct,,none,,none,Bookmark Return,direct,unmapped
+T002137,C00356,2026-01-27 05:00:00,email,newsletter,email,newsletter,email,SEO Pillar RevOps,organic,unmapped
+T002159,C00377,2026-08-29 02:00:00,email,newsletter,email,newsletter,email,Content Hub Attribution,organic,unmapped
+T002167,C00382,2025-12-17 03:00:00,email,newsletter,email,newsletter,email,FY26 Search Brand,paid_search,unmapped
+T002205,C00410,2026-04-04 07:30:00,email,newsletter,email,newsletter,email,Pipeline Council Webinar,webinar,unmapped
+T002230,C00426,2025-12-04 06:45:00,email,newsletter,email,newsletter,email,Direct Type-in,direct,unmapped
+T002253,C00446,2025-11-28 11:40:00,email,newsletter,email,newsletter,email,FY26 Search Nonbrand Pipeline,paid_search,unmapped
+T002265,C00457,2026-07-21 05:30:00,email,newsletter,email,newsletter,email,Direct Type-in,direct,unmapped
+T002276,C00463,2026-09-10 06:45:00,email,newsletter,email,newsletter,email,Attribution Workshop Live,webinar,unmapped
+T002277,C00464,2026-08-20 06:45:00,email,newsletter,email,newsletter,email,Organic Demo Request,organic,unmapped
+T002281,C00465,2026-09-23 11:45:00,email,newsletter,email,newsletter,email,Competitor Conquest Search,paid_search,unmapped
+T002303,C00485,2025-09-04 22:15:00,email,newsletter,email,newsletter,email,LinkedIn Thought Leadership,paid_social,unmapped
+T002320,C00497,2026-01-10 04:00:00,email,newsletter,email,newsletter,email,Ops Leaders Roundtable,webinar,unmapped
+T002336,C00504,2026-06-26 15:45:00,email,newsletter,email,newsletter,email,Post Opportunity Workshop,webinar,unmapped
+T002346,C00512,2025-10-04 13:30:00,email,newsletter,email,newsletter,email,LinkedIn ABM Midmarket,paid_social,unmapped
+T002352,C00515,2026-06-26 22:45:00,organic,,organic,,organic,SEO Pillar RevOps,organic,unmapped
+T002392,C00016,2026-08-20 14:00:00,email,newsletter,email,newsletter,email,Named Account Outbound,outbound_sdr,unmapped
+T002397,C00013,2026-11-01 12:00:00,email,newsletter,email,newsletter,email,Organic Demo Request,organic,unmapped
+T002420,C00034,2025-10-06 11:00:00,email,newsletter,email,newsletter,email,FY26 Search Nonbrand Pipeline,paid_search,unmapped
+T002459,C00062,2025-11-23 08:30:00,email,newsletter,email,newsletter,email,Bookmark Return,direct,unmapped
+T002522,C00101,2026-09-01 03:15:00,email,newsletter,email,newsletter,email,SEO Pillar RevOps,organic,unmapped
+T002533,C00106,2025-11-23 08:00:00,email,newsletter,email,newsletter,email,LinkedIn ABM Midmarket,paid_social,unmapped
+T002535,C00107,2025-08-17 04:00:00,email,newsletter,email,newsletter,email,Pipeline Council Webinar,webinar,unmapped
+T002546,C00113,2025-08-20 01:15:00,email,newsletter,email,newsletter,email,Attribution Workshop Live,webinar,unmapped
+T002579,C00145,2026-10-14 01:15:00,paid_search,,CPC,,cpc,FY26 Search Brand,paid_search,unmapped
+T002594,C00155,2026-11-04 07:30:00,email,newsletter,email,newsletter,email,Organic Demo Request,organic,unmapped
+T002619,C00171,2026-04-16 06:00:00,email,newsletter,email,newsletter,email,Organic Demo Request,organic,unmapped
+T002634,C00178,2026-01-25 16:45:00,email,newsletter,email,newsletter,email,Post Opportunity Workshop,webinar,unmapped
+T002639,C00183,2026-06-09 02:15:00,email,newsletter,email,newsletter,email,Paid Social Retargeting,paid_social,unmapped
+T002642,C00189,2026-09-19 07:20:00,email,newsletter,email,newsletter,email,Direct Type-in,direct,unmapped
+T002660,C00197,2025-12-10 02:15:00,email,newsletter,email,newsletter,email,Bookmark Return,direct,unmapped
+T002698,C00224,2026-08-24 07:15:00,email,newsletter,email,newsletter,email,Direct Type-in,direct,unmapped
+T002705,C00230,2026-08-14 11:15:00,organic,,organic,,organic,Content Hub Attribution,organic,unmapped
+T002723,C00242,2026-01-06 07:35:00,email,newsletter,email,newsletter,email,Ops Leaders Roundtable,webinar,unmapped
+T002750,C00258,2026-08-12 10:35:00,outbound,,outbound,,outbound,Expansion Outbound,outbound_sdr,unmapped
+T002784,C00284,2026-08-14 06:30:00,email,newsletter,email,newsletter,email,FY26 Search Nonbrand Pipeline,paid_search,unmapped
+T002793,C00289,2025-12-03 09:05:00,email,newsletter,email,newsletter,email,FY26 Search Nonbrand Pipeline,paid_search,unmapped
+T002801,C00294,2026-07-30 07:30:00,email,newsletter,email,newsletter,email,FY26 Search Nonbrand Pipeline,paid_search,unmapped
+T002809,C00293,2026-09-04 10:30:00,email,newsletter,email,newsletter,email,Post Opportunity Workshop,webinar,unmapped
+T002826,C00311,2026-06-29 09:15:00,email,newsletter,email,newsletter,email,Organic Demo Request,organic,unmapped
+T002844,C00322,2026-03-09 07:15:00,email,newsletter,email,newsletter,email,Ops Leaders Roundtable,webinar,unmapped
+T002901,C00372,2026-06-20 06:25:00,email,newsletter,email,newsletter,email,,paid_social,unmapped
+T002948,C00406,2025-07-03 06:20:00,outbound,,outbound,,outbound,,outbound_sdr,unmapped
+T002950,C00409,2025-07-23 07:20:00,email,newsletter,email,newsletter,email,Ops Summit 2026,events,unmapped
+T002970,C00416,2026-03-08 06:15:00,email,newsletter,email,newsletter,email,LinkedIn ABM Midmarket,paid_social,unmapped
+T002971,C00416,2026-03-08 12:15:00,email,newsletter,email,newsletter,email,Ops Leaders Roundtable,webinar,unmapped
+T002996,C00435,2026-10-01 01:00:00,organic,,organic,,organic,Organic Demo Request,organic,unmapped
+T003027,C00452,2026-07-19 14:45:00,email,newsletter,email,newsletter,email,LinkedIn Thought Leadership,paid_social,unmapped
+T003052,C00469,2025-10-06 09:00:00,email,newsletter,email,newsletter,email,LinkedIn Thought Leadership,paid_social,unmapped
+T003069,C00483,2025-09-04 07:50:00,email,newsletter,email,newsletter,email,Ops Summit 2026,events,unmapped
+T003084,C00492,2025-12-08 06:50:00,email,newsletter,email,newsletter,email,FY26 Search Brand,paid_search,unmapped
+T003087,C00490,2025-11-19 07:00:00,email,newsletter,email,newsletter,email,FY26 Search Brand,paid_search,unmapped
+T003102,C00500,2025-12-23 14:45:00,organic,,organic,,organic,SEO Pillar RevOps,organic,unmapped
+T003118,C00514,2026-01-11 11:00:00,email,newsletter,email,newsletter,email,FY26 Search Nonbrand Pipeline,paid_search,unmapped
+T003130,C00517,2025-11-17 04:45:00,email,newsletter,email,newsletter,email,LinkedIn ABM Midmarket,paid_social,unmapped
+T003139,C00525,2025-09-13 06:00:00,organic,,organic,,organic,Organic Demo Request,organic,unmapped
+T003163,C00011,2025-12-16 12:00:00,paid_search,,cpc,,cpc,Competitor Conquest Search,paid_search,unmapped
+T003174,C00016,2025-12-26 06:15:00,email,newsletter,email,newsletter,email,SEO Pillar RevOps,organic,unmapped
+T003176,C00013,2025-10-21 00:15:00,email,newsletter,email,newsletter,email,Organic Demo Request,organic,unmapped
+T003183,C00021,2026-07-21 06:45:00,email,newsletter,email,newsletter,email,Competitor Conquest Search,paid_search,unmapped
+T003240,C00058,2026-05-22 21:45:00,email,newsletter,email,newsletter,email,Ops Leaders Roundtable,webinar,unmapped
+T003249,C00062,2025-09-15 11:45:00,email,newsletter,email,newsletter,email,Ops Leaders Roundtable,webinar,unmapped
+T003271,C00072,2025-09-19 00:00:00,email,newsletter,email,newsletter,email,Content Hub Attribution,organic,unmapped
+T003333,C00106,2026-04-13 08:45:00,email,newsletter,email,newsletter,email,LinkedIn Thought Leadership,paid_social,unmapped
+T003355,C00123,2026-01-10 09:45:00,email,newsletter,email,newsletter,email,LinkedIn Thought Leadership,paid_social,unmapped
+T003367,C00135,2026-08-19 07:40:00,direct,,none,,none,Direct Type-in,direct,unmapped
+T003371,C00134,2026-05-07 06:00:00,email,newsletter,email,newsletter,email,SEO Pillar RevOps,organic,unmapped
+T003382,C00142,2026-01-27 08:45:00,email,newsletter,email,newsletter,email,Attribution Workshop Live,webinar,unmapped
+T003402,C00155,2025-08-09 07:45:00,organic,,organic,,organic,Organic Demo Request,organic,unmapped
+T003411,C00165,2025-10-26 07:00:00,email,newsletter,email,newsletter,email,Direct Type-in,direct,unmapped
+T003422,C00172,2025-11-11 13:00:00,email,newsletter,email,newsletter,email,Organic Demo Request,organic,unmapped
+T003425,C00173,2025-07-15 10:50:00,email,newsletter,email,newsletter,email,User Conference Booth,events,unmapped
+T003467,C00005,2026-03-23 10:00:00,email,newsletter,email,newsletter,email,LinkedIn ABM Midmarket,paid_social,unmapped
+T003469,C00006,2026-02-06 08:00:00,direct,,none,,none,Bookmark Return,direct,unmapped
+T000011,C00005,2026-03-23 10:00:00,email,newsletter,email,newsletter,email,LinkedIn ABM Midmarket,paid_social,unmapped
+T000013,C00006,2026-02-06 08:00:00,direct,,none,,none,Bookmark Return,direct,unmapped
+T000066,C00040,2026-02-04 11:00:00,organic,,organic,,organic,SEO Pillar RevOps,organic,unmapped
+T000106,C00065,2026-06-01 22:15:00,email,newsletter,email,newsletter,email,Competitor Conquest Search,paid_search,unmapped
+T000117,C00073,2026-07-27 07:15:00,email,newsletter,email,newsletter,email,Pipeline Council Webinar,webinar,unmapped
+T000122,C00075,2026-10-03 01:15:00,email,newsletter,email,newsletter,email,Content Hub Attribution,organic,unmapped
+T000164,C00101,2025-12-25 07:30:00,email,newsletter,email,newsletter,email,Paid Social Retargeting,paid_social,unmapped
+T000173,C00108,2026-08-03 05:00:00,email,newsletter,email,newsletter,email,FY26 Search Brand,paid_search,unmapped
+T000201,C00128,2026-03-25 06:20:00,organic,,organic,,organic,Organic Demo Request,organic,unmapped
+T000206,C00134,2025-12-18 05:30:00,organic,,organic,,organic,Organic Demo Request,organic,unmapped
+T000231,C00150,2025-09-16 00:45:00,email,newsletter,email,newsletter,email,FY26 Search Brand,paid_search,unmapped
+T000233,C00151,2025-10-05 01:45:00,email,newsletter,email,newsletter,email,Bookmark Return,direct,unmapped
+T000257,C00166,2026-04-08 08:00:00,email,newsletter,email,newsletter,email,Bookmark Return,direct,unmapped
+T000288,C00195,2026-01-06 06:00:00,email,newsletter,email,newsletter,email,Attribution Workshop Live,webinar,unmapped
+T000343,C00226,2025-08-22 11:15:00,direct,,none,,none,Bookmark Return,direct,unmapped
+T000386,C00255,2025-12-04 08:15:00,email,newsletter,email,newsletter,email,LinkedIn ABM Midmarket,paid_social,unmapped
+T000397,C00263,2026-04-01 10:25:00,email,newsletter,email,newsletter,email,Content Hub Attribution,organic,unmapped
+T000414,C00273,2026-07-05 14:00:00,email,newsletter,email,newsletter,email,SEO Pillar RevOps,organic,unmapped
+T000449,C00301,2026-05-24 13:20:00,organic,,organic,,organic,Content Hub Attribution,organic,unmapped
+T000460,C00305,2026-08-19 01:00:00,email,newsletter,email,newsletter,email,FY26 Search Nonbrand Pipeline,paid_search,unmapped
+T000489,C00325,2026-02-22 14:15:00,email,newsletter,email,newsletter,email,Pipeline Council Webinar,webinar,unmapped
+T000523,C00351,2026-01-18 04:45:00,email,newsletter,email,newsletter,email,Attribution Workshop Live,webinar,unmapped
+T000533,C00365,2026-10-15 07:25:00,email,newsletter,email,newsletter,email,Cloud Marketplace Co-sell,partner,unmapped
+T000535,C00365,2026-11-04 08:25:00,email,newsletter,email,newsletter,email,FY26 Search Brand,paid_search,unmapped
+T000567,C00381,2026-02-13 09:00:00,email,newsletter,email,newsletter,email,FY26 Search Nonbrand Pipeline,paid_search,unmapped
+T000574,C00384,2026-05-26 13:15:00,email,newsletter,email,newsletter,email,Bookmark Return,direct,unmapped
+T000581,C00385,2026-08-06 16:15:00,email,newsletter,email,newsletter,email,Post Opportunity Workshop,webinar,unmapped
+T000589,C00392,2026-08-25 12:45:00,paid_search,,cpc,,cpc,FY26 Search Nonbrand Pipeline,paid_search,unmapped
+T000608,C00409,2026-06-27 05:15:00,email,newsletter,email,newsletter,email,FY26 Search Brand,paid_search,unmapped
+T000626,C00418,2026-09-16 05:50:00,organic,,Organic,,organic,SEO Pillar RevOps,organic,unmapped
+T000643,C00427,2026-06-21 07:45:00,email,newsletter,email,newsletter,email,Direct Type-in,direct,unmapped
+T000649,C00429,2026-08-23 11:45:00,email,newsletter,email,newsletter,email,Organic Demo Request,organic,unmapped
+T000692,C00463,2026-08-23 22:30:00,email,newsletter,email,newsletter,email,LinkedIn Thought Leadership,paid_social,unmapped
+T000721,C00485,2026-03-12 09:05:00,organic,,seo,,organic,SEO Pillar RevOps,organic,unmapped
+T000744,C00503,2026-09-08 03:35:00,direct,,(none),,none,Bookmark Return,direct,unmapped
+T000754,C00508,2026-07-17 01:45:00,email,,email,,email,LinkedIn ABM Midmarket,paid_social,unmapped
+T000765,C00516,2025-11-18 08:45:00,email,,email,,email,LinkedIn Thought Leadership,paid_social,unmapped
+T000805,C00008,2025-12-01 12:45:00,email,newsletter,email,newsletter,email,Paid Social Retargeting,paid_social,unmapped
+T000861,C00047,2025-12-05 14:00:00,email,newsletter,email,newsletter,email,Bookmark Return,direct,unmapped
+T000868,C00053,2025-11-15 02:15:00,email,newsletter,email,newsletter,email,Bookmark Return,direct,unmapped
+T000870,C00054,2026-01-17 05:15:00,paid_search,,CPC,,cpc,FY26 Search Nonbrand Pipeline,paid_search,unmapped
+T000872,C00057,2025-11-09 00:15:00,email,newsletter,email,newsletter,email,Attribution Workshop Live,webinar,unmapped
+T000875,C00062,2026-05-02 05:20:00,email,newsletter,email,newsletter,email,LinkedIn ABM Midmarket,paid_social,unmapped
+T000893,C00068,2026-09-05 05:15:00,email,newsletter,email,newsletter,email,Attribution Workshop Live,webinar,unmapped
+T000916,C00079,2025-09-15 00:00:00,email,newsletter,email,newsletter,email,FY26 Search Brand,paid_search,unmapped
+T000922,C00081,2025-08-03 10:00:00,organic,,organic,,organic,SEO Pillar RevOps,organic,unmapped
+T000990,C00118,2025-09-25 09:40:00,email,newsletter,email,newsletter,email,FY26 Search Brand,paid_search,unmapped
+T000999,C00126,2025-08-06 11:30:00,email,newsletter,email,newsletter,email,Direct Type-in,direct,unmapped
+T001044,C00163,2025-09-14 08:00:00,email,newsletter,email,newsletter,email,Attribution Workshop Live,webinar,unmapped
+T001050,C00168,2026-07-18 08:45:00,email,newsletter,email,newsletter,email,FY26 Search Nonbrand Pipeline,paid_search,unmapped
+T001116,C00215,2026-10-06 04:05:00,email,newsletter,email,newsletter,email,FY26 Search Nonbrand Pipeline,paid_search,unmapped
+T001141,C00223,2026-10-21 02:45:00,organic,,organic,,organic,SEO Pillar RevOps,organic,unmapped
+T001151,C00228,2026-01-26 13:45:00,email,newsletter,email,newsletter,email,Post Opportunity Workshop,webinar,unmapped
+T001188,C00248,2026-09-25 09:30:00,email,newsletter,email,newsletter,email,Attribution Workshop Live,webinar,unmapped
+T001198,C00256,2025-11-09 06:45:00,email,newsletter,email,newsletter,email,Ops Leaders Roundtable,webinar,unmapped
+T001264,C00310,2026-04-03 09:45:00,email,newsletter,email,newsletter,email,Competitor Conquest Search,paid_search,unmapped
+T001275,C00316,2026-03-20 06:00:00,email,newsletter,email,newsletter,email,FY26 Search Brand,paid_search,unmapped
+T001290,C00322,2026-06-22 12:35:00,email,newsletter,email,newsletter,email,Content Hub Attribution,organic,unmapped
+T001294,C00325,2026-06-08 09:45:00,email,newsletter,email,newsletter,email,Pipeline Council Webinar,webinar,unmapped
+T001378,C00377,2025-12-03 07:30:00,email,newsletter,email,newsletter,email,Content Hub Attribution,organic,unmapped
+T001384,C00390,2026-07-21 14:25:00,partner,,referral,,referral,,partner,unmapped
+T001515,C00466,2025-08-06 13:15:00,email,newsletter,email,newsletter,email,LinkedIn Thought Leadership,paid_social,unmapped
+T001520,C00470,2026-02-27 11:15:00,email,newsletter,email,newsletter,email,Content Hub Attribution,organic,unmapped
+T001523,C00471,2026-03-17 05:15:00,email,newsletter,email,newsletter,email,Direct Type-in,direct,unmapped
+T001526,C00478,2026-08-19 10:00:00,email,newsletter,email,newsletter,email,FY26 Search Brand,paid_search,unmapped
+T001528,C00478,2026-08-25 09:00:00,email,newsletter,email,newsletter,email,Ops Leaders Roundtable,webinar,unmapped
+T001532,C00480,2026-01-16 07:00:00,paid_search,,cpc,,cpc,FY26 Search Brand,paid_search,unmapped
+T001540,C00489,2025-08-13 05:45:00,email,newsletter,email,newsletter,email,Named Account Outbound,outbound_sdr,unmapped
+T001622,C00005,2026-06-17 09:45:00,email,newsletter,email,newsletter,email,Direct Type-in,direct,unmapped
+T001627,C00012,2026-05-10 09:45:00,email,newsletter,email,newsletter,email,Ops Leaders Roundtable,webinar,unmapped
+T001630,C00015,2026-08-31 01:20:00,email,newsletter,email,newsletter,email,SEO Pillar RevOps,organic,unmapped
+T001661,C00026,2026-02-08 05:30:00,email,newsletter,email,newsletter,email,Attribution Workshop Live,webinar,unmapped
+T001664,C00027,2026-06-16 15:30:00,email,newsletter,email,newsletter,email,Post Opportunity Workshop,webinar,unmapped
+T001669,C00030,2026-08-27 08:00:00,email,newsletter,email,newsletter,email,Direct Type-in,direct,unmapped
+T001757,C00084,2026-01-27 02:00:00,direct,,none,,none,Direct Type-in,direct,unmapped
+T001810,C00129,2026-10-01 08:00:00,email,newsletter,email,newsletter,email,FY26 Search Brand,paid_search,unmapped
+T001814,C00127,2026-08-12 04:00:00,organic,,organic,,organic,SEO Pillar RevOps,organic,unmapped
+T001816,C00129,2026-11-13 11:00:00,email,newsletter,email,newsletter,email,Post Opportunity Workshop,webinar,unmapped
+T001833,C00143,2026-09-14 10:20:00,paid_search,,cpc,,cpc,Competitor Conquest Search,paid_search,unmapped
+T001840,C00148,2026-11-23 11:00:00,email,newsletter,email,newsletter,email,Post Opportunity Workshop,webinar,unmapped
+T001855,C00158,2025-09-21 00:15:00,organic,,organic,,organic,SEO Pillar RevOps,organic,unmapped
+T001870,C00172,2025-12-22 00:45:00,paid_search,,paidsearch,,cpc,FY26 Search Brand,paid_search,unmapped
+T001881,C00184,2025-11-22 05:00:00,email,newsletter,email,newsletter,email,FY26 Search Nonbrand Pipeline,paid_search,unmapped
+T001913,C00205,2026-01-29 04:05:00,email,newsletter,email,newsletter,email,Organic Demo Request,organic,unmapped
+T001924,C00209,2025-09-01 06:15:00,email,newsletter,email,newsletter,email,LinkedIn ABM Midmarket,paid_social,unmapped
+T001953,C00231,2026-02-03 02:05:00,paid_search,,paidsearch,,cpc,FY26 Search Nonbrand Pipeline,paid_search,unmapped
+T001965,C00241,2026-08-11 03:15:00,organic,,organic,,organic,SEO Pillar RevOps,organic,unmapped
+T001979,C00249,2026-09-27 03:15:00,email,newsletter,email,newsletter,email,Pipeline Council Webinar,webinar,unmapped
+T001985,C00252,2025-10-02 00:00:00,email,newsletter,email,newsletter,email,Pipeline Council Webinar,webinar,unmapped
+T001987,C00258,2025-10-06 10:30:00,organic,,organic,,organic,Organic Demo Request,organic,unmapped
+T001999,C00263,2025-10-27 03:15:00,email,newsletter,email,newsletter,email,Direct Type-in,direct,unmapped
+T002029,C00285,2026-01-15 04:30:00,email,newsletter,email,newsletter,email,Direct Type-in,direct,unmapped

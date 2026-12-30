@@ -1,4 +1,4 @@
-"""Thin CLI for generate, run, and data-quality reporting."""
+"""CLI for generate, dbt build, and data-quality reporting."""
 
 from __future__ import annotations
 
@@ -7,12 +7,13 @@ from pathlib import Path
 from typing import Sequence
 
 from attribution_engine.config import load_config, project_root, resolve_path
+from attribution_engine.dbt_runner import dbt_available, open_warehouse, run_dbt_build
 from attribution_engine.export import export_all, kpi_snapshot
 from attribution_engine.generate import generate_dataset
-from attribution_engine.pipeline import run_pipeline
+from attribution_engine.interactive import write_interactive_dashboard
+from attribution_engine.pipeline import fetch_dicts, run_pipeline
 from attribution_engine.quality import write_quality_report
-from attribution_engine.report import write_dashboard
-from attribution_engine.sensitivity import run_lookback_sensitivity, write_sensitivity
+from attribution_engine.sensitivity import write_sensitivity
 
 
 def _default_config() -> Path:
@@ -33,22 +34,48 @@ def cmd_run(config_path: Path) -> int:
     data_dir = resolve_path(config, "data_dir")
     if not (data_dir / "opportunities.csv").exists():
         generate_dataset(config, data_dir)
-    con, executed = run_pipeline(config)
     output_dir = resolve_path(config, "output_dir")
+    if dbt_available():
+        dbt_output = run_dbt_build(config, data_dir=data_dir)
+        print(dbt_output)
+        con = open_warehouse()
+        engine = "dbt"
+    else:
+        con, executed = run_pipeline(config)
+        engine = f"fallback SQL ({len(executed)} models)"
     counts = export_all(con, output_dir)
-    sensitivity_rows = run_lookback_sensitivity(config, data_dir=data_dir, sql_dir=resolve_path(config, "sql_dir"))
-    write_sensitivity(sensitivity_rows, output_dir / "mart_lookback_sensitivity.csv")
-    write_dashboard(
+    sensitivity_rows = fetch_dicts(
         con,
-        output_dir / "dashboard.html",
-        sensitivity_rows=sensitivity_rows,
-        lookback_days=int(config["attribution"]["lookback_days"]),
+        """
+        SELECT lookback_days, first_touch_channel AS channel,
+               count(*) AS opportunity_count, sum(amount) AS pipeline_amount
+        FROM mart_opp_attribution_lookback
+        GROUP BY lookback_days, first_touch_channel
+        """,
     )
+    write_sensitivity(
+        [
+            {
+                "lookback_days": row["lookback_days"],
+                "model": "first_touch",
+                "channel": row["channel"],
+                "opportunity_count": row["opportunity_count"],
+                "pipeline_amount": row["pipeline_amount"],
+                "closed_won_amount": 0,
+                "pipeline_share": 0,
+                "unattributed_opportunities": 0,
+                "pipeline_total": 0,
+            }
+            for row in sensitivity_rows
+        ],
+        output_dir / "mart_lookback_sensitivity.csv",
+    )
+    write_interactive_dashboard(con, output_dir / "dashboard.html")
     write_quality_report(con, output_dir / "dq_report.md")
     kpis = kpi_snapshot(con)
     recon = con.execute("SELECT model, pipeline_in, pipeline_out, reconciled FROM mart_credit_reconciliation ORDER BY model").fetchall()
     print("Pipeline attribution run complete")
-    print(f"SQL models executed: {len(executed)}")
+    print(f"Engine: {engine}")
     print(f"Opportunities: {kpis['opportunity_count']}")
     print(f"Created pipeline: ${kpis['pipeline_amount']:,.0f}")
     print(f"Closed-won revenue: ${kpis['closed_won_amount']:,.0f}")
@@ -65,7 +92,10 @@ def cmd_run(config_path: Path) -> int:
 
 def cmd_dq(config_path: Path) -> int:
     config = load_config(config_path)
-    con, _ = run_pipeline(config)
+    if dbt_available() and (project_root() / "warehouse" / "attribution.duckdb").exists():
+        con = open_warehouse()
+    else:
+        con, _ = run_pipeline(config)
     report = write_quality_report(con, resolve_path(config, "output_dir") / "dq_report.md")
     print(report)
     con.close()
@@ -74,11 +104,37 @@ def cmd_dq(config_path: Path) -> int:
 
 def cmd_sensitivity(config_path: Path) -> int:
     config = load_config(config_path)
-    rows = run_lookback_sensitivity(config)
+    con, _ = run_pipeline(config)
+    rows = fetch_dicts(
+        con,
+        """
+        SELECT lookback_days, first_touch_channel AS channel, count(*) AS opportunity_count, sum(amount) AS pipeline_amount
+        FROM mart_opp_attribution_lookback
+        GROUP BY lookback_days, first_touch_channel
+        ORDER BY lookback_days, pipeline_amount DESC
+        """,
+    )
     output = resolve_path(config, "output_dir") / "mart_lookback_sensitivity.csv"
-    write_sensitivity(rows, output)
+    write_sensitivity(
+        [
+            {
+                "lookback_days": row["lookback_days"],
+                "model": "first_touch",
+                "channel": row["channel"],
+                "opportunity_count": row["opportunity_count"],
+                "pipeline_amount": row["pipeline_amount"],
+                "closed_won_amount": 0,
+                "pipeline_share": 0,
+                "unattributed_opportunities": 0,
+                "pipeline_total": 0,
+            }
+            for row in rows
+        ],
+        output,
+    )
     print(f"Lookback sensitivity written: {output}")
     print(f"Rows: {len(rows)}")
+    con.close()
     return 0
 
 
@@ -87,9 +143,9 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument("--config", default=str(_default_config()), help="Path to attribution YAML")
     sub = parser.add_subparsers(dest="command", required=True)
     sub.add_parser("generate", help="Write seeded synthetic CSVs")
-    sub.add_parser("run", help="Run SQL models, exports, dashboard, and DQ report")
+    sub.add_parser("run", help="Run dbt, exports, dashboard, and DQ report")
     sub.add_parser("dq", help="Print the data-quality report")
-    sub.add_parser("sensitivity", help="Rerun 30/60/90/180 day lookback windows")
+    sub.add_parser("sensitivity", help="Show precomputed lookback windows")
     return parser
 
 
