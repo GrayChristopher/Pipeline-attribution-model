@@ -1,102 +1,112 @@
 touch_id,contact_id,touched_at,raw_channel,raw_source,raw_medium,campaign,touch_type,missing_source,missing_campaign
-T000007,C00002,2026-02-21 09:45:00,webinar,,Webinar,Post Opportunity Workshop,webinar,True,False
-T000013,C00006,2026-02-06 08:00:00,direct,,none,Bookmark Return,direct,True,False
-T000059,C00041,2025-12-04 09:00:00,paid_social,,paid_social,LinkedIn ABM Midmarket,paid_social,True,False
-T000063,C00037,2026-02-25 05:00:00,paid_social,,paid_social,LinkedIn Thought Leadership,paid_social,True,False
-T000066,C00040,2026-02-04 11:00:00,organic,,organic,SEO Pillar RevOps,organic,True,False
-T000072,C00050,2025-10-06 09:45:00,webinar,marketo,webinar,,webinar,False,True
-T000108,C00065,2026-03-23 21:15:00,paid_social,,paid,Paid Social Retargeting,paid_social,True,False
-T000116,C00076,2026-08-30 06:55:00,webinar,hs,webinar,,webinar,False,True
-T000201,C00128,2026-03-25 06:20:00,organic,,organic,Organic Demo Request,organic,True,False
-T000206,C00134,2025-12-18 05:30:00,organic,,organic,Organic Demo Request,organic,True,False
-T000340,C00227,2025-11-19 12:15:00,paid_search,google,cpc,,paid_search,False,True
-T000343,C00226,2025-08-22 11:15:00,direct,,none,Bookmark Return,direct,True,False
-T000388,C00259,2026-07-25 10:15:00,paid_search,google,cpc,,paid_search,False,True
-T000449,C00301,2026-05-24 13:20:00,organic,,organic,Content Hub Attribution,organic,True,False
-T000545,C00370,2026-02-25 09:20:00,organic,google,organic,,organic,False,True
-T000553,C00373,2026-08-08 07:35:00,webinar,,Webinar,Ops Leaders Roundtable,webinar,True,False
-T000589,C00392,2026-08-25 12:45:00,paid_search,,cpc,FY26 Search Nonbrand Pipeline,paid_search,True,False
-T000626,C00418,2026-09-16 05:50:00,organic,,Organic,SEO Pillar RevOps,organic,True,False
-T000640,C00431,2026-08-19 11:05:00,paid_search,Google,CPC,,paid_search,False,True
-T000717,C00483,2026-09-27 11:50:00,webinar,Marketo,Webinar,,webinar,False,True
-T000721,C00485,2026-03-12 09:05:00,organic,,seo,SEO Pillar RevOps,organic,True,False
-T000744,C00503,2026-09-08 03:35:00,direct,,(none),Bookmark Return,direct,True,False
-T000754,C00508,2026-07-17 01:45:00,email,,email,LinkedIn ABM Midmarket,paid_social,True,False
-T000763,C00520,2026-01-25 05:45:00,paid_search,google,cpc,,paid_search,False,True
-T000765,C00516,2025-11-18 08:45:00,email,,email,LinkedIn Thought Leadership,paid_social,True,False
-T000788,C00533,2026-01-10 08:45:00,outbound,Salesloft,Outbound,,outbound_sdr,False,True
-T000810,C00015,2026-06-16 07:05:00,direct,direct,none,,direct,False,True
-T000870,C00054,2026-01-17 05:15:00,paid_search,,CPC,FY26 Search Nonbrand Pipeline,paid_search,True,False
-T000922,C00081,2025-08-03 10:00:00,organic,,organic,SEO Pillar RevOps,organic,True,False
-T000969,C00107,2026-02-21 09:15:00,paid_social,,PaidSocial,Paid Social Retargeting,paid_social,True,False
-T000992,C00122,2025-10-29 06:20:00,paid_search,google,cpc,,paid_search,False,True
-T001038,C00156,2026-07-28 04:20:00,webinar,marketo,webinar,,webinar,False,True
-T001061,C00175,2025-12-01 10:35:00,paid_search,bing.com,paidsearch,,paid_search,False,True
-T001106,C00208,2025-09-28 08:05:00,organic,google,organic,,organic,False,True
-T001141,C00223,2026-10-21 02:45:00,organic,,organic,SEO Pillar RevOps,organic,True,False
-T001384,C00390,2026-07-21 14:25:00,partner,,referral,,partner,True,True
-T001483,C00445,2026-02-14 02:05:00,paid_search,GOOGLE,ppc,,paid_search,False,True
-T001532,C00480,2026-01-16 07:00:00,paid_search,,cpc,FY26 Search Brand,paid_search,True,False
-T001583,C00518,2025-12-31 01:05:00,webinar,,webinar,Attribution Workshop Live,webinar,True,False
-T001592,C00525,2026-01-12 13:15:00,organic,google,organic,,organic,False,True
-T001600,C00526,2026-08-07 10:00:00,paid_social,,PaidSocial,LinkedIn Thought Leadership,paid_social,True,False
-T001673,C00032,2026-08-05 11:00:00,webinar,,webinar,Pipeline Council Webinar,webinar,True,False
-T001739,C00073,2026-04-10 07:50:00,partner,partner,referral,,partner,False,True
-T001757,C00084,2026-01-27 02:00:00,direct,,none,Direct Type-in,direct,True,False
-T001760,C00079,2026-04-15 10:00:00,webinar,,webinar,Post Opportunity Workshop,webinar,True,False
-T001809,C00126,2026-01-29 12:00:00,webinar,,webinar,Post Opportunity Workshop,webinar,True,False
-T001814,C00127,2026-08-12 04:00:00,organic,,organic,SEO Pillar RevOps,organic,True,False
-T001833,C00143,2026-09-14 10:20:00,paid_search,,cpc,Competitor Conquest Search,paid_search,True,False
-T001855,C00158,2025-09-21 00:15:00,organic,,organic,SEO Pillar RevOps,organic,True,False
-T001870,C00172,2025-12-22 00:45:00,paid_search,,paidsearch,FY26 Search Brand,paid_search,True,False
-T001885,C00187,2025-10-14 06:00:00,webinar,,Webinar,Pipeline Council Webinar,webinar,True,False
-T001886,C00194,2026-05-28 08:15:00,events,,Events,Regional Field Dinner,events,True,False
-T001914,C00206,2026-02-09 06:05:00,webinar,marketo,webinar,,webinar,False,True
-T001933,C00217,2026-04-09 06:45:00,webinar,hs,webinar,,webinar,False,True
-T001953,C00231,2026-02-03 02:05:00,paid_search,,paidsearch,FY26 Search Nonbrand Pipeline,paid_search,True,False
-T001965,C00241,2026-08-11 03:15:00,organic,,organic,SEO Pillar RevOps,organic,True,False
-T001987,C00258,2025-10-06 10:30:00,organic,,organic,Organic Demo Request,organic,True,False
-T002061,C00307,2026-02-23 15:00:00,paid_search,,cpc,FY26 Search Brand,paid_search,True,False
-T002079,C00319,2025-11-19 12:15:00,organic,,organic,Content Hub Attribution,organic,True,False
-T002126,C00345,2026-01-31 14:25:00,webinar,marketo,webinar,,webinar,False,True
-T002134,C00352,2026-06-20 10:45:00,direct,,none,Bookmark Return,direct,True,False
-T002191,C00397,2026-08-13 01:35:00,direct,direct,none,,direct,False,True
-T002195,C00402,2026-05-01 09:50:00,webinar,marketo,webinar,,webinar,False,True
-T002200,C00407,2026-04-22 14:50:00,webinar,,webinar,Ops Leaders Roundtable,webinar,True,False
-T002338,C00511,2026-03-27 08:35:00,webinar,,webinar,Attribution Workshop Live,webinar,True,False
-T002352,C00515,2026-06-26 22:45:00,organic,,organic,SEO Pillar RevOps,organic,True,False
-T002376,C00001,2026-08-11 06:30:00,webinar,,webinar,Attribution Workshop Live,webinar,True,False
-T002405,C00023,2026-05-21 07:10:00,paid_social,linkedin,paid_social,,paid_social,False,True
-T002579,C00145,2026-10-14 01:15:00,paid_search,,CPC,FY26 Search Brand,paid_search,True,False
-T002687,C00217,2025-07-05 07:45:00,paid_social,,paid_social,Paid Social Retargeting,paid_social,True,False
-T002705,C00230,2026-08-14 11:15:00,organic,,organic,Content Hub Attribution,organic,True,False
-T002750,C00258,2026-08-12 10:35:00,outbound,,outbound,Expansion Outbound,outbound_sdr,True,False
-T002778,C00282,2026-10-26 10:30:00,paid_search,google,cpc,,paid_search,False,True
-T002792,C00289,2025-11-24 11:35:00,outbound,salesloft,outbound,,outbound_sdr,False,True
-T002807,C00298,2026-06-07 01:30:00,webinar,,webinar,Ops Leaders Roundtable,webinar,True,False
-T002817,C00306,2026-07-16 07:55:00,events,events,event,,events,False,True
-T002838,C00326,2026-04-01 12:15:00,paid_social,,paid_social,Paid Social Retargeting,paid_social,True,False
-T002897,C00366,2025-12-20 05:00:00,webinar,,webinar,Pipeline Council Webinar,webinar,True,False
-T002901,C00372,2026-06-20 06:25:00,email,newsletter,email,,paid_social,False,True
-T002906,C00375,2026-05-22 01:25:00,webinar,marketo,webinar,,webinar,False,True
-T002914,C00389,2026-04-11 03:25:00,organic,GOOGLE,seo,,organic,False,True
-T002938,C00399,2025-07-20 05:50:00,webinar,,webinar,Ops Leaders Roundtable,webinar,True,False
-T002948,C00406,2025-07-03 06:20:00,outbound,,outbound,,outbound_sdr,True,True
-T002996,C00435,2026-10-01 01:00:00,organic,,organic,Organic Demo Request,organic,True,False
-T003018,C00449,2026-05-17 09:25:00,outbound,salesloft,outbound,,outbound_sdr,False,True
-T003094,C00495,2026-02-24 10:45:00,webinar,,webinar,Ops Leaders Roundtable,webinar,True,False
-T003096,C00497,2026-01-31 08:45:00,webinar,,webinar,Pipeline Council Webinar,webinar,True,False
-T003097,C00497,2025-12-29 05:45:00,paid_social,,paid,Paid Social Retargeting,paid_social,True,False
-T003102,C00500,2025-12-23 14:45:00,organic,,organic,SEO Pillar RevOps,organic,True,False
-T003139,C00525,2025-09-13 06:00:00,organic,,organic,Organic Demo Request,organic,True,False
-T003162,C00003,2026-04-25 15:45:00,webinar,,webinar,Post Opportunity Workshop,webinar,True,False
-T003163,C00011,2025-12-16 12:00:00,paid_search,,cpc,Competitor Conquest Search,paid_search,True,False
-T003170,C00012,2025-11-12 07:00:00,webinar,,webinar,Attribution Workshop Live,webinar,True,False
-T003173,C00014,2025-12-12 04:55:00,events,events,event,,events,False,True
-T003214,C00039,2026-07-01 12:45:00,paid_social,,paid,Paid Social Retargeting,paid_social,True,False
-T003298,C00087,2025-06-09 01:05:00,paid_social,,paid_social,Paid Social Retargeting,paid_social,True,False
-T003315,C00094,2026-03-03 22:30:00,webinar,,webinar,Ops Leaders Roundtable,webinar,True,False
-T003367,C00135,2026-08-19 07:40:00,direct,,none,Direct Type-in,direct,True,False
-T003385,C00144,2025-11-26 01:50:00,organic,GOOGLE,seo,,organic,False,True
-T003402,C00155,2025-08-09 07:45:00,organic,,organic,Organic Demo Request,organic,True,False
-T003469,C00006,2026-02-06 08:00:00,direct,,none,Bookmark Return,direct,True,False
+T000010,C00006,2026-06-19 16:00:00,organic,,organic,SEO Pillar RevOps,organic,True,False
+T000027,C00019,2025-10-16 11:30:00,webinar,,webinar,Pipeline Council Webinar,webinar,True,False
+T000060,C00042,2026-03-16 11:30:00,paid_social,,paid,LinkedIn Thought Leadership,paid_social,True,False
+T000062,C00046,2026-04-21 14:30:00,organic,Google,Organic,,organic,False,True
+T000147,C00097,2026-10-02 14:00:00,email,newsletter,email,,paid_search,False,True
+T000292,C00203,2025-10-02 11:30:00,paid_search,google,cpc,,paid_search,False,True
+T000306,C00223,2025-10-31 10:00:00,webinar,hs,webinar,,webinar,False,True
+T000309,C00218,2025-09-01 10:30:00,direct,,none,Bookmark Return,direct,True,False
+T000366,C00254,2025-07-04 12:00:00,paid_social,,paid-social,LinkedIn Thought Leadership,paid_social,True,False
+T000468,C00322,2025-09-26 09:00:00,paid_social,,paid-social,Paid Social Retargeting,paid_social,True,False
+T000515,C00346,2026-07-06 13:00:00,paid_social,,paid_social,LinkedIn ABM Midmarket,paid_social,True,False
+T000577,C00399,2026-07-08 11:00:00,organic,google,organic,,organic,False,True
+T000600,C00415,2025-10-31 17:15:00,paid_social,linkedin,paid_social,,paid_social,False,True
+T000633,C00433,2025-07-03 12:30:00,email,newsletter,email,,organic,False,True
+T000634,C00435,2025-05-09 09:00:00,paid_social,linkedin,paid_social,,paid_social,False,True
+T000644,C00438,2026-03-25 09:00:00,webinar,,webinar,Attribution Workshop Live,webinar,True,False
+T000672,C00465,2025-10-31 14:45:00,paid_social,linkedin,paid_social,,paid_social,False,True
+T000684,C00463,2025-12-26 11:15:00,paid_social,,PaidSocial,LinkedIn ABM Midmarket,paid_social,True,False
+T000702,C00475,2026-03-09 15:15:00,paid_social,,paid_social,Paid Social Retargeting,paid_social,True,False
+T000721,C00494,2026-07-22 11:00:00,webinar,Marketo,Webinar,,webinar,False,True
+T000750,C00509,2026-09-28 10:30:00,webinar,marketo,webinar,,webinar,False,True
+T000792,C00535,2026-07-17 14:45:00,paid_search,,cpc,FY26 Search Brand,paid_search,True,False
+T000866,C00045,2025-10-03 10:45:00,webinar,,webinar,Ops Leaders Roundtable,webinar,True,False
+T000877,C00051,2025-07-24 14:00:00,organic,,seo,Organic Demo Request,organic,True,False
+T000886,C00060,2026-09-10 14:00:00,events,events,event,,events,False,True
+T000945,C00106,2025-11-04 10:15:00,outbound,Outreach,outbound,,outbound_sdr,False,True
+T001015,C00141,2026-01-27 09:00:00,webinar,,Webinar,Attribution Workshop Live,webinar,True,False
+T001018,C00144,2026-07-10 09:45:00,events,,event,Regional Field Dinner,events,True,False
+T001026,C00148,2026-06-12 12:00:00,webinar,marketo,webinar,,webinar,False,True
+T001153,C00226,2025-12-05 15:45:00,organic,,organic,Organic Demo Request,organic,True,False
+T001162,C00233,2026-01-20 14:30:00,webinar,,webinar,Ops Leaders Roundtable,webinar,True,False
+T001206,C00257,2025-12-03 11:45:00,paid_search,,ppc,Competitor Conquest Search,paid_search,True,False
+T001253,C00290,2026-07-14 08:30:00,organic,,organic,,organic,True,True
+T001273,C00306,2026-05-08 12:45:00,paid_social,,social_paid,LinkedIn Thought Leadership,paid_social,True,False
+T001280,C00311,2026-04-20 15:30:00,paid_search,,cpc,Competitor Conquest Search,paid_search,True,False
+T001386,C00384,2025-12-26 17:00:00,paid_search,,cpc,FY26 Search Brand,paid_search,True,False
+T001420,C00414,2025-12-05 09:45:00,paid_search,,cpc,FY26 Search Brand,paid_search,True,False
+T001431,C00420,2026-09-01 17:00:00,direct,,none,Bookmark Return,direct,True,False
+T001447,C00426,2026-10-01 11:00:00,webinar,,Webinar,Pipeline Council Webinar,webinar,True,False
+T001455,C00432,2026-09-04 11:30:00,webinar,,webinar,Pipeline Council Webinar,webinar,True,False
+T001477,C00445,2026-05-22 09:15:00,webinar,marketo,webinar,,webinar,False,True
+T001492,C00456,2026-01-02 12:30:00,outbound,,outbound,,outbound_sdr,True,True
+T001499,C00458,2025-10-30 17:45:00,direct,,none,Bookmark Return,direct,True,False
+T001510,C00465,2026-01-05 12:30:00,webinar,,webinar,Post Opportunity Workshop,webinar,True,False
+T001520,C00472,2025-11-11 12:00:00,organic,,organic,Organic Demo Request,organic,True,False
+T001581,C00512,2025-09-03 13:15:00,direct,,none,Direct Type-in,direct,True,False
+T001585,C00519,2026-07-29 13:45:00,outbound,,Outbound,Named Account Outbound,outbound_sdr,True,False
+T001599,C00521,2026-07-17 17:45:00,paid_search,,CPC,FY26 Search Brand,paid_search,True,False
+T001635,C00012,2026-03-06 12:00:00,paid_search,,CPC,FY26 Search Nonbrand Pipeline,paid_search,True,False
+T001638,C00013,2025-10-17 14:15:00,webinar,,webinar,Ops Leaders Roundtable,webinar,True,False
+T001648,C00023,2026-09-14 09:00:00,organic,Google,Organic,,organic,False,True
+T001658,C00029,2026-04-10 16:15:00,paid_search,google,cpc,,paid_search,False,True
+T001670,C00032,2026-05-04 14:45:00,webinar,,webinar,Post Opportunity Workshop,webinar,True,False
+T001677,C00039,2026-07-17 10:45:00,organic,,organic,Content Hub Attribution,organic,True,False
+T001696,C00055,2026-07-24 11:00:00,partner,partner,referral,,partner,False,True
+T001704,C00054,2026-08-03 16:30:00,webinar,,webinar,Attribution Workshop Live,webinar,True,False
+T001749,C00083,2026-07-10 15:00:00,direct,,none,Bookmark Return,direct,True,False
+T001789,C00102,2025-09-26 15:15:00,organic,,organic,SEO Pillar RevOps,organic,True,False
+T001880,C00158,2026-10-06 08:00:00,paid_search,,CPC,Competitor Conquest Search,paid_search,True,False
+T001889,C00165,2025-10-02 11:00:00,paid_social,,social_paid,Paid Social Retargeting,paid_social,True,False
+T001925,C00190,2025-12-25 15:45:00,outbound,,outbound,Named Account Outbound,outbound_sdr,True,False
+T001936,C00201,2026-05-15 14:00:00,organic,,Organic,SEO Pillar RevOps,organic,True,False
+T001941,C00205,2026-06-30 16:00:00,organic,bing,organic,,organic,False,True
+T001955,C00220,2026-05-22 17:45:00,events,events,event,,events,False,True
+T001999,C00252,2026-07-01 09:45:00,webinar,,webinar,Ops Leaders Roundtable,webinar,True,False
+T002021,C00265,2026-02-20 12:15:00,organic,,seo,SEO Pillar RevOps,organic,True,False
+T002033,C00274,2026-03-04 09:45:00,organic,GOOGLE,seo,,organic,False,True
+T002045,C00285,2025-09-23 09:15:00,paid_social,,paid_social,Paid Social Retargeting,paid_social,True,False
+T002061,C00295,2026-07-30 14:00:00,paid_social,,paid_social,Paid Social Retargeting,paid_social,True,False
+T002188,C00382,2025-11-04 17:30:00,direct,,none,Bookmark Return,direct,True,False
+T002229,C00414,2026-04-30 16:15:00,outbound,salesloft,outbound,,outbound_sdr,False,True
+T002233,C00415,2026-05-01 08:45:00,webinar,,webinar,Ops Leaders Roundtable,webinar,True,False
+T002344,C00492,2026-08-18 13:00:00,email,newsletter,email,,webinar,False,True
+T002361,C00500,2026-02-20 10:45:00,webinar,,webinar,Attribution Workshop Live,webinar,True,False
+T002405,C00526,2026-01-02 13:15:00,paid_search,,cpc,FY26 Search Nonbrand Pipeline,paid_search,True,False
+T002414,C00004,2026-08-11 17:45:00,webinar,hs,webinar,,webinar,False,True
+T002461,C00032,2026-05-14 12:15:00,email,,email,LinkedIn Thought Leadership,paid_social,True,False
+T002498,C00057,2026-03-25 09:15:00,paid_search,,ppc,Competitor Conquest Search,paid_search,True,False
+T002546,C00095,2025-12-18 10:00:00,direct,direct,none,,direct,False,True
+T002551,C00096,2025-09-26 14:00:00,paid_social,,paid-social,Paid Social Retargeting,paid_social,True,False
+T002553,C00097,2025-11-18 09:00:00,paid_search,,cpc,FY26 Search Nonbrand Pipeline,paid_search,True,False
+T002580,C00111,2025-10-31 11:00:00,webinar,,webinar,Pipeline Council Webinar,webinar,True,False
+T002617,C00137,2026-06-12 11:30:00,outbound,,outbound,Named Account Outbound,outbound_sdr,True,False
+T002631,C00147,2026-03-27 08:15:00,paid_social,fb,paid,,paid_social,False,True
+T002644,C00156,2026-01-20 13:45:00,paid_search,,paidsearch,FY26 Search Brand,paid_search,True,False
+T002672,C00180,2025-11-14 15:00:00,organic,google,organic,,organic,False,True
+T002681,C00183,2026-06-19 08:00:00,paid_search,,ppc,FY26 Search Nonbrand Pipeline,paid_search,True,False
+T002683,C00184,2026-06-05 08:00:00,paid_social,,paid_social,LinkedIn Thought Leadership,paid_social,True,False
+T002722,C00210,2026-05-06 11:15:00,organic,,organic,Organic Demo Request,organic,True,False
+T002757,C00233,2025-10-15 14:30:00,webinar,,webinar,Attribution Workshop Live,webinar,True,False
+T002832,C00284,2026-02-13 13:45:00,organic,,organic,SEO Pillar RevOps,organic,True,False
+T002871,C00310,2026-08-10 17:30:00,direct,,none,Bookmark Return,direct,True,False
+T002889,C00316,2025-11-21 10:30:00,webinar,,webinar,Post Opportunity Workshop,webinar,True,False
+T002918,C00342,2025-09-16 08:00:00,outbound,salesloft,outbound,,outbound_sdr,False,True
+T002923,C00340,2025-08-06 09:15:00,webinar,,webinar,Ops Leaders Roundtable,webinar,True,False
+T002943,C00366,2025-10-10 13:30:00,webinar,,webinar,Attribution Workshop Live,webinar,True,False
+T002951,C00364,2025-08-14 16:30:00,organic,,organic,SEO Pillar RevOps,organic,True,False
+T002976,C00381,2026-03-20 16:45:00,paid_search,,CPC,FY26 Search Brand,paid_search,True,False
+T003005,C00398,2025-09-19 09:00:00,webinar,,webinar,Ops Leaders Roundtable,webinar,True,False
+T003011,C00400,2025-06-20 08:45:00,paid_search,google,cpc,,paid_search,False,True
+T003063,C00438,2026-06-10 09:00:00,paid_social,linkedin,paid_social,,paid_social,False,True
+T003101,C00459,2025-12-26 10:45:00,webinar,marketo,webinar,,webinar,False,True
+T003148,C00501,2026-07-03 14:30:00,paid_search,,cpc,Competitor Conquest Search,paid_search,True,False
+T003163,C00512,2025-11-21 15:30:00,paid_social,,paid_social,LinkedIn ABM Midmarket,paid_social,True,False
+T003185,C00527,2026-01-26 16:45:00,outbound,Salesloft,Outbound,,outbound_sdr,False,True
+T003191,C00529,2026-01-16 14:15:00,paid_social,,paid_social,LinkedIn Thought Leadership,paid_social,True,False
+T003194,C00531,2026-02-11 14:45:00,direct,,none,Direct Type-in,direct,True,False
+T003213,C00013,2026-07-24 13:15:00,webinar,marketo,webinar,,webinar,False,True
+T003331,C00084,2026-05-07 09:15:00,email,,email,Direct Type-in,direct,True,False
+T003374,C00119,2025-12-04 09:30:00,webinar,marketo,webinar,,webinar,False,True
+T003420,C00148,2026-01-30 17:15:00,webinar,Marketo,Webinar,,webinar,False,True

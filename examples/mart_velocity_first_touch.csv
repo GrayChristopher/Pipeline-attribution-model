@@ -1,9 +1,9 @@
 channel,attributed_opportunity_count,avg_days_first_touch_to_opp,median_days_first_touch_to_opp,min_days_first_touch_to_opp,max_days_first_touch_to_opp
-webinar,50,70.6,79.5,10,89
-Unmapped source (DQ),27,65.92592592592592,73.0,22,89
-partner,13,69.53846153846153,73.0,35,86
-organic_search,88,57.11363636363637,61.0,12,90
-events,14,41.642857142857146,42.5,4,89
-paid_search,91,58.362637362637365,66.0,2,90
-outbound,35,64.97142857142858,72.0,17,88
-paid_social,72,67.375,78.0,16,89
+organic_search,91,61.53846153846154,72.0,11,90
+events,17,55.88235294117647,67.0,3,90
+outbound,29,59.241379310344826,77.0,12,89
+paid_social,68,65.47058823529412,69.0,2,90
+paid_search,63,55.41269841269841,57.0,0,90
+Unmapped source (DQ),27,57.7037037037037,58.0,17,89
+partner,12,63.083333333333336,69.5,37,85
+webinar,67,68.85074626865672,77.0,0,89

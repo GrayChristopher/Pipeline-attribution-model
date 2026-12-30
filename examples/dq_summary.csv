@@ -1,6 +1,6 @@
 check_name,issue_count
-touches_after_opp_creation,1799
-missing_campaign_or_source,101
+touches_after_opp_creation,1837
+missing_campaign_or_source,111
 orphan_contacts,11
 duplicate_touch_groups,8
-unmapped_taxonomy,170
+unmapped_taxonomy,150

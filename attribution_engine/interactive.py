@@ -47,6 +47,7 @@ def build_payload(con: duckdb.DuckDBPyConnection) -> dict[str, Any]:
     journey = fetch_dicts(con, "SELECT * FROM mart_journey ORDER BY touched_at, touch_id")
     dq = fetch_dicts(con, "SELECT check_name, issue_count FROM dq_summary ORDER BY check_name")
     touch_count = int(con.execute("SELECT count(*) FROM stg_touches").fetchone()[0] or 0)
+    as_of = con.execute("SELECT max(created_at) FROM stg_opportunities").fetchone()[0]
     return {
         "labels": CHANNEL_LABELS,
         "defaultLookback": 90,
@@ -56,6 +57,7 @@ def build_payload(con: duckdb.DuckDBPyConnection) -> dict[str, Any]:
         "journey": journey,
         "dq": dq,
         "touchCount": touch_count,
+        "asOf": as_of,
         "synthetic": True,
     }
 
@@ -96,13 +98,15 @@ def render_interactive_html(payload: dict[str, Any]) -> str:
     table {{ width:100%; border-collapse:collapse; font-family:"Segoe UI", Arial, sans-serif; font-size:13px; }}
     th, td {{ border-bottom:1px solid var(--line); padding:8px 6px; text-align:left; }}
     th {{ color:var(--muted); font-weight:600; }}
-    .month {{ display:grid; grid-template-columns:72px 1fr 90px; gap:8px; align-items:center; margin:6px 0; font-family:"Segoe UI", Arial, sans-serif; font-size:13px; }}
+    .month {{ display:grid; grid-template-columns:148px 1fr 90px; gap:8px; align-items:center; margin:6px 0; font-family:"Segoe UI", Arial, sans-serif; font-size:13px; }}
+    .month.partial {{ opacity:0.48; }}
     .stack {{ display:flex; height:10px; overflow:hidden; background:#efe6d8; }}
-    .journey {{ margin:12px 0 8px; padding-left:16px; border-left:1px solid var(--teal); font-family:"Segoe UI", Arial, sans-serif; }}
-    .touch {{ margin:0 0 10px; }}
-    .touch.first {{ color:var(--teal); font-weight:700; }}
-    .touch.last {{ color:var(--clay); font-weight:700; }}
-    .touch.after {{ color:#8a8175; }}
+    .legend {{ display:flex; flex-wrap:wrap; gap:10px 16px; margin:0 0 12px; font-family:"Segoe UI", Arial, sans-serif; font-size:12px; }}
+    .legend span {{ display:flex; align-items:center; gap:6px; }}
+    .swatch {{ width:10px; height:10px; display:inline-block; }}
+    .axis {{ display:grid; grid-template-columns:148px 1fr 90px; gap:8px; color:var(--muted); font-family:"Segoe UI", Arial, sans-serif; font-size:12px; margin-bottom:4px; }}
+    .journey {{ margin:12px 0 8px; font-family:"Segoe UI", Arial, sans-serif; }}
+    .journey svg {{ width:100%; height:auto; display:block; }}
     footer {{ padding:0 48px 32px; color:var(--muted); font-family:"Segoe UI", Arial, sans-serif; font-size:13px; }}
     body.journey-only header, body.journey-only .defs, body.journey-only .filters, body.journey-only .kpis, body.journey-only .card:not(#journeyCard), body.journey-only .grid {{ display:none; }}
     @media print {{ .filters {{ display:none; }} body {{ background:#fff; }} }}
@@ -128,7 +132,11 @@ def render_interactive_html(payload: dict[str, Any]) -> str:
       <section class="card"><h2 id="leftTitle">First-touch pipeline by channel</h2><p class="note">Synthetic pipeline dollars.</p><div id="leftChart"></div></section>
       <section class="card"><h2 id="rightTitle">Last-touch pipeline by channel</h2><p class="note">Synthetic pipeline dollars.</p><div id="rightChart"></div></section>
     </div>
-    <section class="card"><h2>Monthly pipeline by created month</h2><p class="note">Stacked synthetic pipeline for the selected model view. Each month is an opportunity created month.</p><div id="trend"></div></section>
+    <section class="card"><h2>Monthly pipeline by created month</h2>
+    <p class="note">Stacked synthetic pipeline for the selected model view. Each month is an opportunity created month. The latest month is partial through the extract date.</p>
+    <div id="monthLegend" class="legend"></div>
+    <div class="axis"><div>Created month</div><div>Channel mix</div><div>Pipeline</div></div>
+    <div id="trend"></div></section>
     <section class="card"><h2>Channel shift table</h2><p class="note">Where first-touch and last-touch disagree, and by how much. Synthetic dollars.</p><div id="shift"></div></section>
     <div class="grid">
       <section class="card"><h2>Top campaigns, first touch</h2><div id="campFirst"></div></section>
@@ -214,6 +222,58 @@ def render_interactive_html(payload: dict[str, Any]) -> str:
       return sentences;
     }}
 
+    function parseStamp(value) {{
+      return new Date(String(value).replace(" ", "T"));
+    }}
+
+    function journeySvg(journey) {{
+      const created = parseStamp(journey[0].opportunity_created_at);
+      const lookback = Number(journey[0].lookback_days || payload.defaultLookback);
+      const windowStart = new Date(created.getTime() - lookback * 86400000);
+      const stamps = journey.map((touch) => parseStamp(touch.touched_at).getTime());
+      const minT = Math.min(windowStart.getTime(), ...stamps) - 3 * 86400000;
+      const maxT = Math.max(created.getTime(), ...stamps) + 3 * 86400000;
+      const width = 1040;
+      const height = 250;
+      const left = 36;
+      const right = 24;
+      const axisY = 168;
+      const x = (stamp) => left + (stamp - minT) / (maxT - minT) * (width - left - right);
+      const ticks = [];
+      const cursor = new Date(minT);
+      cursor.setDate(1);
+      while (cursor.getTime() <= maxT) {{
+        if (cursor.getTime() >= minT) {{
+          const tx = x(cursor.getTime());
+          ticks.push(`<line x1="${{tx}}" y1="${{axisY}}" x2="${{tx}}" y2="${{axisY + 6}}" stroke="#1c1915" /><text x="${{tx}}" y="${{axisY + 22}}" text-anchor="middle" font-size="11" fill="#6f675c">${{cursor.toISOString().slice(0, 7)}}</text>`);
+        }}
+        cursor.setMonth(cursor.getMonth() + 1);
+      }}
+      const dots = journey.map((touch, index) => {{
+        const stamp = parseStamp(touch.touched_at).getTime();
+        const cx = x(stamp);
+        const cy = 118 - (index % 3) * 16;
+        const after = touch.is_after_creation === true || touch.is_after_creation === "true";
+        const fill = after ? "#b7b1a8" : (colors[touch.channel] || "#1f8a70");
+        const ring = touch.is_first_touch || touch.is_last_touch ? `<circle cx="${{cx}}" cy="${{cy}}" r="9" fill="none" stroke="${{touch.is_first_touch ? "#0f5c56" : "#9a4a32"}}" stroke-width="2" />` : "";
+        const tag = touch.is_first_touch ? "First touch" : touch.is_last_touch ? "Last touch" : "";
+        const callout = tag ? `<text x="${{cx}}" y="${{cy - 16}}" text-anchor="middle" font-size="11" fill="${{touch.is_first_touch ? "#0f5c56" : "#9a4a32"}}">${{tag}}</text>` : "";
+        return `${{ring}}<circle cx="${{cx}}" cy="${{cy}}" r="5.5" fill="${{fill}}"><title>${{touch.touched_at}} · ${{label(touch.channel)}} · ${{touch.campaign || "No campaign"}}</title></circle>${{callout}}`;
+      }}).join("");
+      const lookX = x(windowStart.getTime());
+      const createdX = x(created.getTime());
+      return `<svg viewBox="0 0 ${{width}} ${{height}}" role="img" aria-label="Sample opportunity journey timeline">
+        <line x1="${{left}}" y1="${{axisY}}" x2="${{width - right}}" y2="${{axisY}}" stroke="#1c1915" />
+        ${{ticks.join("")}}
+        <line x1="${{lookX}}" y1="36" x2="${{lookX}}" y2="${{axisY}}" stroke="#0f5c56" stroke-dasharray="4 3" />
+        <text x="${{lookX + 6}}" y="28" font-size="11" fill="#0f5c56">Lookback start</text>
+        <line x1="${{createdX}}" y1="36" x2="${{createdX}}" y2="${{axisY}}" stroke="#9a4a32" />
+        <text x="${{createdX > width - 170 ? createdX - 6 : createdX + 6}}" y="48" text-anchor="${{createdX > width - 170 ? "end" : "start"}}" font-size="11" fill="#9a4a32">Opportunity created</text>
+        ${{dots}}
+        <text x="${{left}}" y="${{height - 8}}" font-size="11" fill="#6f675c">Touch date</text>
+      </svg>`;
+    }}
+
     function render() {{
       const rows = filtered();
       const model = document.getElementById("model").value;
@@ -244,12 +304,18 @@ def render_interactive_html(payload: dict[str, Any]) -> str:
 
       const months = [...new Set(rows.map((row) => row.created_month))].sort();
       const trendKey = model === "last_touch" ? "last_touch_channel" : "first_touch_channel";
+      const asOf = String(payload.asOf || "");
+      const partialMonth = asOf.slice(0, 7);
+      const legendChannels = [...new Set(rows.map((row) => row[trendKey]))];
+      document.getElementById("monthLegend").innerHTML = legendChannels.map((channel) => `<span><i class="swatch" style="background:${{colors[channel] || "#94a3b8"}}"></i>${{label(channel)}}</span>`).join("");
       document.getElementById("trend").innerHTML = months.map((month) => {{
         const monthRows = rows.filter((row) => row.created_month === month);
-        const total = monthRows.reduce((sum, row) => sum + Number(row.amount), 0) || 1;
+        const total = monthRows.reduce((sum, row) => sum + Number(row.amount), 0);
         const parts = group(monthRows, trendKey);
-        const stack = parts.map((part) => `<div style="width:${{part.pipeline / total * 100}}%;background:${{colors[part.channel] || "#94a3b8"}}"></div>`).join("");
-        return `<div class="month"><div>${{month}}</div><div class="stack">${{stack}}</div><div>${{moneyM(total === 1 && !monthRows.length ? 0 : monthRows.reduce((sum, row) => sum + Number(row.amount), 0))}}</div></div>`;
+        const stack = parts.map((part) => `<div style="width:${{total ? part.pipeline / total * 100 : 0}}%;background:${{colors[part.channel] || "#94a3b8"}}"></div>`).join("");
+        const partial = month === partialMonth;
+        const monthLabel = partial ? `${{month}} partial month` : month;
+        return `<div class="month${{partial ? " partial" : ""}}"><div>${{monthLabel}}</div><div class="stack">${{stack}}</div><div>${{moneyM(total)}}</div></div>`;
       }}).join("");
 
       const channels = [...new Set([...first.map((row) => row.channel), ...last.map((row) => row.channel)])];
@@ -276,12 +342,10 @@ def render_interactive_html(payload: dict[str, Any]) -> str:
       const journey = payload.journey || [];
       if (journey.length) {{
         const head = journey[0];
-        document.getElementById("journeyNote").textContent = `${{head.opportunity_name}} (${{head.opportunity_id}}, ${{head.segment}}) is a synthetic opportunity. First credit: ${{label(head.first_touch_channel)}}. Last credit: ${{label(head.last_touch_channel)}}.`;
-        document.getElementById("journey").innerHTML = journey.map((touch) => {{
-          const klass = touch.is_first_touch ? "first" : touch.is_last_touch ? "last" : touch.is_after_creation ? "after" : "";
-          const flag = touch.is_first_touch ? "First-touch credit" : touch.is_last_touch ? "Last-touch credit" : touch.is_after_creation ? "After opportunity creation, not credited" : touch.is_qualifying ? "Qualifying touch" : "Not credited";
-          return `<div class="touch ${{klass}}">${{touch.touched_at}} · ${{label(touch.channel)}} · ${{touch.campaign || "No campaign"}} · ${{flag}}</div>`;
-        }}).join("");
+        document.getElementById("journeyNote").textContent = `${{head.opportunity_name}} (${{head.opportunity_id}}, ${{head.segment}}) is a synthetic opportunity. `
+          + `First credit: ${{label(head.first_touch_channel)}}. Last credit: ${{label(head.last_touch_channel)}}. `
+          + "Gray dots are after opportunity creation and are not credited.";
+        document.getElementById("journey").innerHTML = journeySvg(journey);
       }}
 
       const unmapped = (payload.dq.find((row) => row.check_name === "unmapped_taxonomy") || {{issue_count:0}}).issue_count;

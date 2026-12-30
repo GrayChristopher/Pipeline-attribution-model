@@ -1,421 +1,421 @@
 opportunity_id,opportunity_amount,first_touch_credit,last_touch_credit,first_touch_channel,last_touch_channel,credit_conserved
-O0001,24000.0,24000.0,24000.0,paid_search,webinar,True
-O0002,18000.0,18000.0,18000.0,paid_search,paid_search,True
-O0003,96000.0,96000.0,96000.0,outbound,paid_search,True
-O0004,36000.0,36000.0,36000.0,webinar,webinar,True
-O0005,96000.0,96000.0,96000.0,organic_search,organic_search,True
-O0006,18000.0,18000.0,18000.0,Unmapped source (DQ),webinar,True
-O0007,240000.0,240000.0,240000.0,outbound,webinar,True
-O0008,240000.0,240000.0,240000.0,outbound,paid_search,True
-O0009,48000.0,48000.0,48000.0,paid_social,webinar,True
-O0010,320000.0,320000.0,320000.0,organic_search,events,True
-O0011,18000.0,18000.0,18000.0,webinar,paid_search,True
-O0012,72000.0,72000.0,72000.0,paid_social,webinar,True
-O0013,24000.0,24000.0,24000.0,paid_search,paid_search,True
-O0014,240000.0,240000.0,240000.0,outbound,outbound,True
-O0015,24000.0,24000.0,24000.0,paid_search,paid_search,True
-O0016,240000.0,240000.0,240000.0,events,events,True
-O0017,120000.0,120000.0,120000.0,outbound,outbound,True
-O0018,18000.0,18000.0,18000.0,paid_search,paid_search,True
-O0019,96000.0,96000.0,96000.0,organic_search,paid_search,True
-O0020,24000.0,24000.0,24000.0,outbound,webinar,True
-O0021,96000.0,96000.0,96000.0,Unmapped source (DQ),webinar,True
-O0022,48000.0,48000.0,48000.0,paid_social,organic_search,True
-O0023,24000.0,24000.0,24000.0,paid_search,paid_search,True
-O0024,36000.0,36000.0,36000.0,paid_social,Unmapped source (DQ),True
-O0025,96000.0,96000.0,96000.0,organic_search,webinar,True
-O0026,120000.0,120000.0,120000.0,events,paid_search,True
-O0027,72000.0,72000.0,72000.0,Unattributed,Unattributed,True
-O0028,18000.0,18000.0,18000.0,paid_search,paid_search,True
-O0029,72000.0,72000.0,72000.0,organic_search,webinar,True
-O0030,12000.0,12000.0,12000.0,organic_search,Unmapped source (DQ),True
-O0031,320000.0,320000.0,320000.0,outbound,outbound,True
-O0032,12000.0,12000.0,12000.0,webinar,paid_search,True
-O0033,48000.0,48000.0,48000.0,paid_social,Unmapped source (DQ),True
-O0034,320000.0,320000.0,320000.0,Unattributed,Unattributed,True
-O0035,12000.0,12000.0,12000.0,Unattributed,Unattributed,True
-O0036,48000.0,48000.0,48000.0,organic_search,paid_social,True
-O0037,72000.0,72000.0,72000.0,paid_social,webinar,True
-O0038,12000.0,12000.0,12000.0,organic_search,paid_search,True
-O0039,72000.0,72000.0,72000.0,paid_social,webinar,True
-O0040,8000.0,8000.0,8000.0,paid_search,paid_search,True
-O0041,72000.0,72000.0,72000.0,Unmapped source (DQ),paid_search,True
-O0042,180000.0,180000.0,180000.0,webinar,events,True
-O0043,320000.0,320000.0,320000.0,organic_search,organic_search,True
-O0044,36000.0,36000.0,36000.0,outbound,paid_search,True
-O0045,24000.0,24000.0,24000.0,paid_social,paid_search,True
-O0046,18000.0,18000.0,18000.0,organic_search,paid_search,True
-O0047,36000.0,36000.0,36000.0,paid_social,webinar,True
-O0048,180000.0,180000.0,180000.0,Unattributed,Unattributed,True
-O0049,24000.0,24000.0,24000.0,paid_search,paid_search,True
+O0001,24000.0,24000.0,24000.0,organic_search,organic_search,True
+O0002,24000.0,24000.0,24000.0,Unmapped source (DQ),Unmapped source (DQ),True
+O0003,36000.0,36000.0,36000.0,partner,webinar,True
+O0004,96000.0,96000.0,96000.0,outbound,organic_search,True
+O0005,96000.0,96000.0,96000.0,organic_search,paid_search,True
+O0006,24000.0,24000.0,24000.0,paid_social,webinar,True
+O0007,120000.0,120000.0,120000.0,Unmapped source (DQ),paid_social,True
+O0008,320000.0,320000.0,320000.0,webinar,organic_search,True
+O0009,96000.0,96000.0,96000.0,paid_social,webinar,True
+O0010,320000.0,320000.0,320000.0,webinar,events,True
+O0011,12000.0,12000.0,12000.0,paid_search,organic_search,True
+O0012,72000.0,72000.0,72000.0,Unmapped source (DQ),paid_social,True
+O0013,18000.0,18000.0,18000.0,paid_social,paid_search,True
+O0014,120000.0,120000.0,120000.0,outbound,webinar,True
+O0015,24000.0,24000.0,24000.0,Unmapped source (DQ),Unmapped source (DQ),True
+O0016,320000.0,320000.0,320000.0,paid_social,webinar,True
+O0017,180000.0,180000.0,180000.0,Unmapped source (DQ),webinar,True
+O0018,12000.0,12000.0,12000.0,webinar,paid_search,True
+O0019,48000.0,48000.0,48000.0,organic_search,paid_search,True
+O0020,24000.0,24000.0,24000.0,webinar,paid_search,True
+O0021,72000.0,72000.0,72000.0,webinar,outbound,True
+O0022,36000.0,36000.0,36000.0,organic_search,webinar,True
+O0023,8000.0,8000.0,8000.0,paid_search,paid_search,True
+O0024,48000.0,48000.0,48000.0,outbound,paid_search,True
+O0025,96000.0,96000.0,96000.0,Unmapped source (DQ),organic_search,True
+O0026,120000.0,120000.0,120000.0,organic_search,organic_search,True
+O0027,96000.0,96000.0,96000.0,organic_search,paid_search,True
+O0028,24000.0,24000.0,24000.0,Unmapped source (DQ),webinar,True
+O0029,72000.0,72000.0,72000.0,paid_search,paid_search,True
+O0030,18000.0,18000.0,18000.0,paid_search,webinar,True
+O0031,120000.0,120000.0,120000.0,events,events,True
+O0032,12000.0,12000.0,12000.0,Unmapped source (DQ),paid_search,True
+O0033,96000.0,96000.0,96000.0,webinar,organic_search,True
+O0034,120000.0,120000.0,120000.0,paid_social,paid_search,True
+O0035,18000.0,18000.0,18000.0,Unmapped source (DQ),webinar,True
+O0036,48000.0,48000.0,48000.0,paid_search,Unmapped source (DQ),True
+O0037,72000.0,72000.0,72000.0,organic_search,webinar,True
+O0038,12000.0,12000.0,12000.0,Unattributed,Unattributed,True
+O0039,36000.0,36000.0,36000.0,organic_search,paid_search,True
+O0040,18000.0,18000.0,18000.0,organic_search,paid_search,True
+O0041,96000.0,96000.0,96000.0,webinar,outbound,True
+O0042,320000.0,320000.0,320000.0,Unmapped source (DQ),paid_social,True
+O0043,120000.0,120000.0,120000.0,organic_search,paid_social,True
+O0044,96000.0,96000.0,96000.0,paid_search,paid_search,True
+O0045,12000.0,12000.0,12000.0,paid_search,paid_social,True
+O0046,8000.0,8000.0,8000.0,organic_search,paid_search,True
+O0047,48000.0,48000.0,48000.0,paid_search,webinar,True
+O0048,320000.0,320000.0,320000.0,Unattributed,Unattributed,True
+O0049,24000.0,24000.0,24000.0,organic_search,webinar,True
 O0050,18000.0,18000.0,18000.0,webinar,paid_search,True
-O0051,18000.0,18000.0,18000.0,organic_search,paid_search,True
+O0051,24000.0,24000.0,24000.0,organic_search,organic_search,True
 O0052,8000.0,8000.0,8000.0,paid_social,webinar,True
-O0053,24000.0,24000.0,24000.0,paid_social,paid_social,True
-O0054,24000.0,24000.0,24000.0,webinar,webinar,True
-O0055,120000.0,120000.0,120000.0,Unattributed,Unattributed,True
-O0056,36000.0,36000.0,36000.0,organic_search,webinar,True
-O0057,12000.0,12000.0,12000.0,paid_social,paid_search,True
-O0058,18000.0,18000.0,18000.0,paid_search,paid_search,True
-O0059,180000.0,180000.0,180000.0,paid_social,outbound,True
-O0060,72000.0,72000.0,72000.0,Unattributed,Unattributed,True
-O0061,120000.0,120000.0,120000.0,webinar,outbound,True
-O0062,24000.0,24000.0,24000.0,paid_search,paid_search,True
-O0063,18000.0,18000.0,18000.0,webinar,paid_search,True
-O0064,72000.0,72000.0,72000.0,paid_search,Unmapped source (DQ),True
+O0053,8000.0,8000.0,8000.0,webinar,paid_search,True
+O0054,24000.0,24000.0,24000.0,paid_social,webinar,True
+O0055,180000.0,180000.0,180000.0,outbound,events,True
+O0056,72000.0,72000.0,72000.0,paid_social,webinar,True
+O0057,24000.0,24000.0,24000.0,webinar,paid_social,True
+O0058,8000.0,8000.0,8000.0,organic_search,paid_search,True
+O0059,240000.0,240000.0,240000.0,events,organic_search,True
+O0060,48000.0,48000.0,48000.0,partner,paid_search,True
+O0061,180000.0,180000.0,180000.0,Unattributed,Unattributed,True
+O0062,24000.0,24000.0,24000.0,Unmapped source (DQ),paid_search,True
+O0063,24000.0,24000.0,24000.0,Unattributed,Unattributed,True
+O0064,72000.0,72000.0,72000.0,outbound,paid_search,True
 O0065,12000.0,12000.0,12000.0,paid_social,webinar,True
-O0066,24000.0,24000.0,24000.0,Unmapped source (DQ),webinar,True
-O0067,96000.0,96000.0,96000.0,paid_search,paid_search,True
-O0068,96000.0,96000.0,96000.0,organic_search,organic_search,True
-O0069,320000.0,320000.0,320000.0,webinar,organic_search,True
-O0070,72000.0,72000.0,72000.0,partner,paid_search,True
-O0071,320000.0,320000.0,320000.0,organic_search,organic_search,True
-O0072,120000.0,120000.0,120000.0,webinar,webinar,True
+O0066,12000.0,12000.0,12000.0,organic_search,webinar,True
+O0067,72000.0,72000.0,72000.0,organic_search,organic_search,True
+O0068,72000.0,72000.0,72000.0,paid_search,outbound,True
+O0069,240000.0,240000.0,240000.0,webinar,webinar,True
+O0070,72000.0,72000.0,72000.0,partner,webinar,True
+O0071,180000.0,180000.0,180000.0,Unattributed,Unattributed,True
+O0072,240000.0,240000.0,240000.0,paid_search,paid_search,True
 O0073,120000.0,120000.0,120000.0,Unattributed,Unattributed,True
-O0074,8000.0,8000.0,8000.0,paid_social,paid_search,True
-O0075,120000.0,120000.0,120000.0,paid_social,organic_search,True
-O0076,24000.0,24000.0,24000.0,paid_social,paid_search,True
-O0077,48000.0,48000.0,48000.0,partner,paid_search,True
-O0078,18000.0,18000.0,18000.0,webinar,paid_search,True
-O0079,72000.0,72000.0,72000.0,paid_search,paid_search,True
-O0080,72000.0,72000.0,72000.0,paid_search,paid_search,True
-O0081,120000.0,120000.0,120000.0,paid_social,partner,True
-O0082,180000.0,180000.0,180000.0,paid_social,webinar,True
-O0083,320000.0,320000.0,320000.0,events,events,True
-O0084,8000.0,8000.0,8000.0,paid_social,paid_search,True
-O0085,320000.0,320000.0,320000.0,webinar,organic_search,True
-O0086,320000.0,320000.0,320000.0,organic_search,paid_search,True
-O0087,36000.0,36000.0,36000.0,events,outbound,True
-O0088,72000.0,72000.0,72000.0,paid_social,paid_search,True
-O0089,12000.0,12000.0,12000.0,webinar,paid_search,True
-O0090,12000.0,12000.0,12000.0,Unmapped source (DQ),Unmapped source (DQ),True
+O0074,8000.0,8000.0,8000.0,webinar,paid_search,True
+O0075,320000.0,320000.0,320000.0,paid_search,paid_search,True
+O0076,12000.0,12000.0,12000.0,paid_search,Unmapped source (DQ),True
+O0077,72000.0,72000.0,72000.0,Unattributed,Unattributed,True
+O0078,18000.0,18000.0,18000.0,organic_search,paid_search,True
+O0079,48000.0,48000.0,48000.0,paid_social,webinar,True
+O0080,36000.0,36000.0,36000.0,paid_social,webinar,True
+O0081,120000.0,120000.0,120000.0,webinar,events,True
+O0082,320000.0,320000.0,320000.0,organic_search,paid_social,True
+O0083,320000.0,320000.0,320000.0,organic_search,organic_search,True
+O0084,8000.0,8000.0,8000.0,outbound,paid_search,True
+O0085,120000.0,120000.0,120000.0,Unattributed,Unattributed,True
+O0086,240000.0,240000.0,240000.0,webinar,paid_search,True
+O0087,36000.0,36000.0,36000.0,organic_search,paid_social,True
+O0088,96000.0,96000.0,96000.0,paid_social,paid_social,True
+O0089,18000.0,18000.0,18000.0,paid_search,paid_search,True
+O0090,8000.0,8000.0,8000.0,paid_social,webinar,True
 O0091,72000.0,72000.0,72000.0,outbound,paid_search,True
-O0092,12000.0,12000.0,12000.0,Unattributed,Unattributed,True
-O0093,72000.0,72000.0,72000.0,paid_search,paid_search,True
-O0094,240000.0,240000.0,240000.0,Unattributed,Unattributed,True
-O0095,8000.0,8000.0,8000.0,organic_search,webinar,True
-O0096,120000.0,120000.0,120000.0,organic_search,organic_search,True
-O0097,12000.0,12000.0,12000.0,webinar,webinar,True
-O0098,12000.0,12000.0,12000.0,paid_social,webinar,True
-O0099,72000.0,72000.0,72000.0,paid_search,paid_social,True
-O0100,96000.0,96000.0,96000.0,paid_social,paid_search,True
-O0101,72000.0,72000.0,72000.0,organic_search,paid_search,True
+O0092,24000.0,24000.0,24000.0,organic_search,webinar,True
+O0093,96000.0,96000.0,96000.0,events,outbound,True
+O0094,320000.0,320000.0,320000.0,paid_social,paid_social,True
+O0095,24000.0,24000.0,24000.0,webinar,webinar,True
+O0096,180000.0,180000.0,180000.0,webinar,events,True
+O0097,18000.0,18000.0,18000.0,organic_search,paid_search,True
+O0098,8000.0,8000.0,8000.0,paid_search,paid_search,True
+O0099,96000.0,96000.0,96000.0,organic_search,paid_search,True
+O0100,72000.0,72000.0,72000.0,organic_search,organic_search,True
+O0101,36000.0,36000.0,36000.0,webinar,paid_social,True
 O0102,18000.0,18000.0,18000.0,paid_search,paid_search,True
-O0103,240000.0,240000.0,240000.0,organic_search,paid_search,True
-O0104,180000.0,180000.0,180000.0,webinar,paid_search,True
-O0105,36000.0,36000.0,36000.0,paid_social,paid_search,True
-O0106,120000.0,120000.0,120000.0,Unmapped source (DQ),outbound,True
-O0107,18000.0,18000.0,18000.0,organic_search,webinar,True
-O0108,48000.0,48000.0,48000.0,organic_search,outbound,True
-O0109,24000.0,24000.0,24000.0,paid_social,webinar,True
-O0110,320000.0,320000.0,320000.0,partner,paid_social,True
-O0111,18000.0,18000.0,18000.0,paid_social,paid_social,True
-O0112,180000.0,180000.0,180000.0,Unattributed,Unattributed,True
-O0113,180000.0,180000.0,180000.0,paid_social,organic_search,True
-O0114,8000.0,8000.0,8000.0,paid_search,paid_search,True
-O0115,36000.0,36000.0,36000.0,Unmapped source (DQ),organic_search,True
-O0116,12000.0,12000.0,12000.0,paid_search,paid_social,True
-O0117,36000.0,36000.0,36000.0,Unmapped source (DQ),paid_search,True
-O0118,36000.0,36000.0,36000.0,paid_search,paid_search,True
-O0119,8000.0,8000.0,8000.0,organic_search,organic_search,True
-O0120,48000.0,48000.0,48000.0,webinar,partner,True
-O0121,36000.0,36000.0,36000.0,paid_social,paid_social,True
-O0122,180000.0,180000.0,180000.0,paid_social,organic_search,True
-O0123,36000.0,36000.0,36000.0,partner,paid_search,True
-O0124,24000.0,24000.0,24000.0,Unattributed,Unattributed,True
-O0125,96000.0,96000.0,96000.0,paid_search,Unmapped source (DQ),True
-O0126,12000.0,12000.0,12000.0,organic_search,webinar,True
-O0127,320000.0,320000.0,320000.0,webinar,webinar,True
-O0128,24000.0,24000.0,24000.0,organic_search,paid_search,True
-O0129,96000.0,96000.0,96000.0,organic_search,webinar,True
-O0130,320000.0,320000.0,320000.0,Unattributed,Unattributed,True
-O0131,24000.0,24000.0,24000.0,Unmapped source (DQ),webinar,True
-O0132,48000.0,48000.0,48000.0,partner,paid_search,True
-O0133,72000.0,72000.0,72000.0,organic_search,paid_search,True
-O0134,24000.0,24000.0,24000.0,Unmapped source (DQ),paid_search,True
-O0135,36000.0,36000.0,36000.0,organic_search,paid_search,True
-O0136,12000.0,12000.0,12000.0,paid_social,paid_search,True
-O0137,36000.0,36000.0,36000.0,paid_search,paid_search,True
-O0138,240000.0,240000.0,240000.0,paid_social,events,True
-O0139,180000.0,180000.0,180000.0,webinar,Unmapped source (DQ),True
-O0140,48000.0,48000.0,48000.0,outbound,paid_search,True
-O0141,18000.0,18000.0,18000.0,paid_social,paid_social,True
-O0142,8000.0,8000.0,8000.0,paid_search,webinar,True
-O0143,72000.0,72000.0,72000.0,paid_search,paid_search,True
-O0144,240000.0,240000.0,240000.0,Unattributed,Unattributed,True
-O0145,8000.0,8000.0,8000.0,paid_search,paid_search,True
-O0146,24000.0,24000.0,24000.0,Unattributed,Unattributed,True
-O0147,12000.0,12000.0,12000.0,organic_search,paid_search,True
-O0148,12000.0,12000.0,12000.0,paid_social,webinar,True
-O0149,8000.0,8000.0,8000.0,organic_search,paid_search,True
-O0150,24000.0,24000.0,24000.0,organic_search,paid_search,True
-O0151,240000.0,240000.0,240000.0,outbound,organic_search,True
-O0152,96000.0,96000.0,96000.0,organic_search,paid_search,True
-O0153,18000.0,18000.0,18000.0,Unmapped source (DQ),webinar,True
-O0154,18000.0,18000.0,18000.0,paid_social,webinar,True
-O0155,240000.0,240000.0,240000.0,organic_search,outbound,True
-O0156,48000.0,48000.0,48000.0,organic_search,webinar,True
-O0157,240000.0,240000.0,240000.0,events,events,True
-O0158,24000.0,24000.0,24000.0,organic_search,webinar,True
-O0159,8000.0,8000.0,8000.0,paid_search,paid_search,True
-O0160,36000.0,36000.0,36000.0,paid_search,paid_social,True
-O0161,8000.0,8000.0,8000.0,paid_social,paid_search,True
-O0162,24000.0,24000.0,24000.0,outbound,paid_search,True
-O0163,48000.0,48000.0,48000.0,Unmapped source (DQ),webinar,True
-O0164,48000.0,48000.0,48000.0,Unattributed,Unattributed,True
-O0165,320000.0,320000.0,320000.0,Unattributed,Unattributed,True
-O0166,72000.0,72000.0,72000.0,paid_social,paid_social,True
-O0167,240000.0,240000.0,240000.0,Unattributed,Unattributed,True
-O0168,240000.0,240000.0,240000.0,paid_search,outbound,True
-O0169,180000.0,180000.0,180000.0,Unattributed,Unattributed,True
-O0170,18000.0,18000.0,18000.0,organic_search,organic_search,True
-O0171,120000.0,120000.0,120000.0,paid_social,paid_search,True
-O0172,8000.0,8000.0,8000.0,paid_social,paid_search,True
-O0173,36000.0,36000.0,36000.0,outbound,paid_search,True
-O0174,12000.0,12000.0,12000.0,organic_search,paid_search,True
+O0103,180000.0,180000.0,180000.0,paid_social,paid_social,True
+O0104,180000.0,180000.0,180000.0,Unattributed,Unattributed,True
+O0105,72000.0,72000.0,72000.0,events,outbound,True
+O0106,180000.0,180000.0,180000.0,outbound,events,True
+O0107,18000.0,18000.0,18000.0,organic_search,paid_search,True
+O0108,36000.0,36000.0,36000.0,webinar,Unmapped source (DQ),True
+O0109,8000.0,8000.0,8000.0,Unmapped source (DQ),paid_search,True
+O0110,120000.0,120000.0,120000.0,webinar,paid_search,True
+O0111,8000.0,8000.0,8000.0,webinar,paid_search,True
+O0112,180000.0,180000.0,180000.0,webinar,webinar,True
+O0113,120000.0,120000.0,120000.0,organic_search,paid_search,True
+O0114,8000.0,8000.0,8000.0,Unmapped source (DQ),paid_search,True
+O0115,96000.0,96000.0,96000.0,organic_search,paid_social,True
+O0116,18000.0,18000.0,18000.0,paid_search,webinar,True
+O0117,36000.0,36000.0,36000.0,paid_social,paid_search,True
+O0118,48000.0,48000.0,48000.0,Unattributed,Unattributed,True
+O0119,8000.0,8000.0,8000.0,paid_social,paid_search,True
+O0120,96000.0,96000.0,96000.0,paid_search,outbound,True
+O0121,96000.0,96000.0,96000.0,webinar,paid_search,True
+O0122,240000.0,240000.0,240000.0,paid_social,events,True
+O0123,36000.0,36000.0,36000.0,outbound,paid_search,True
+O0124,18000.0,18000.0,18000.0,organic_search,paid_search,True
+O0125,96000.0,96000.0,96000.0,Unattributed,Unattributed,True
+O0126,18000.0,18000.0,18000.0,paid_social,webinar,True
+O0127,180000.0,180000.0,180000.0,Unmapped source (DQ),Unmapped source (DQ),True
+O0128,18000.0,18000.0,18000.0,Unattributed,Unattributed,True
+O0129,48000.0,48000.0,48000.0,Unattributed,Unattributed,True
+O0130,120000.0,120000.0,120000.0,paid_social,paid_social,True
+O0131,12000.0,12000.0,12000.0,paid_social,paid_social,True
+O0132,72000.0,72000.0,72000.0,Unattributed,Unattributed,True
+O0133,36000.0,36000.0,36000.0,Unattributed,Unattributed,True
+O0134,8000.0,8000.0,8000.0,webinar,webinar,True
+O0135,48000.0,48000.0,48000.0,paid_search,paid_search,True
+O0136,24000.0,24000.0,24000.0,paid_search,Unmapped source (DQ),True
+O0137,48000.0,48000.0,48000.0,paid_social,webinar,True
+O0138,120000.0,120000.0,120000.0,Unattributed,Unattributed,True
+O0139,180000.0,180000.0,180000.0,events,events,True
+O0140,72000.0,72000.0,72000.0,paid_social,webinar,True
+O0141,18000.0,18000.0,18000.0,paid_search,paid_search,True
+O0142,8000.0,8000.0,8000.0,organic_search,paid_search,True
+O0143,36000.0,36000.0,36000.0,organic_search,partner,True
+O0144,180000.0,180000.0,180000.0,webinar,webinar,True
+O0145,8000.0,8000.0,8000.0,organic_search,paid_search,True
+O0146,24000.0,24000.0,24000.0,organic_search,paid_search,True
+O0147,24000.0,24000.0,24000.0,paid_social,webinar,True
+O0148,12000.0,12000.0,12000.0,paid_social,paid_search,True
+O0149,24000.0,24000.0,24000.0,paid_social,paid_search,True
+O0150,12000.0,12000.0,12000.0,webinar,webinar,True
+O0151,180000.0,180000.0,180000.0,webinar,webinar,True
+O0152,36000.0,36000.0,36000.0,organic_search,paid_social,True
+O0153,12000.0,12000.0,12000.0,webinar,paid_social,True
+O0154,12000.0,12000.0,12000.0,paid_search,organic_search,True
+O0155,120000.0,120000.0,120000.0,paid_social,outbound,True
+O0156,72000.0,72000.0,72000.0,webinar,paid_search,True
+O0157,320000.0,320000.0,320000.0,Unattributed,Unattributed,True
+O0158,24000.0,24000.0,24000.0,Unmapped source (DQ),Unmapped source (DQ),True
+O0159,12000.0,12000.0,12000.0,organic_search,webinar,True
+O0160,36000.0,36000.0,36000.0,outbound,paid_search,True
+O0161,12000.0,12000.0,12000.0,webinar,paid_search,True
+O0162,8000.0,8000.0,8000.0,paid_social,paid_search,True
+O0163,72000.0,72000.0,72000.0,Unattributed,Unattributed,True
+O0164,96000.0,96000.0,96000.0,Unmapped source (DQ),paid_search,True
+O0165,120000.0,120000.0,120000.0,events,outbound,True
+O0166,72000.0,72000.0,72000.0,organic_search,paid_search,True
+O0167,120000.0,120000.0,120000.0,paid_search,paid_search,True
+O0168,180000.0,180000.0,180000.0,outbound,outbound,True
+O0169,120000.0,120000.0,120000.0,Unattributed,Unattributed,True
+O0170,18000.0,18000.0,18000.0,paid_social,Unmapped source (DQ),True
+O0171,240000.0,240000.0,240000.0,organic_search,paid_search,True
+O0172,8000.0,8000.0,8000.0,paid_social,webinar,True
+O0173,96000.0,96000.0,96000.0,webinar,webinar,True
+O0174,18000.0,18000.0,18000.0,organic_search,webinar,True
 O0175,36000.0,36000.0,36000.0,organic_search,paid_search,True
-O0176,72000.0,72000.0,72000.0,Unmapped source (DQ),paid_search,True
-O0177,320000.0,320000.0,320000.0,organic_search,organic_search,True
-O0178,120000.0,120000.0,120000.0,paid_search,paid_search,True
-O0179,180000.0,180000.0,180000.0,Unmapped source (DQ),Unmapped source (DQ),True
-O0180,12000.0,12000.0,12000.0,paid_search,paid_social,True
-O0181,120000.0,120000.0,120000.0,organic_search,organic_search,True
-O0182,320000.0,320000.0,320000.0,outbound,outbound,True
-O0183,36000.0,36000.0,36000.0,Unmapped source (DQ),paid_social,True
-O0184,72000.0,72000.0,72000.0,organic_search,paid_social,True
-O0185,12000.0,12000.0,12000.0,organic_search,webinar,True
-O0186,24000.0,24000.0,24000.0,paid_search,paid_search,True
-O0187,48000.0,48000.0,48000.0,organic_search,paid_search,True
-O0188,12000.0,12000.0,12000.0,organic_search,webinar,True
-O0189,72000.0,72000.0,72000.0,organic_search,paid_social,True
-O0190,240000.0,240000.0,240000.0,organic_search,paid_search,True
-O0191,12000.0,12000.0,12000.0,organic_search,webinar,True
-O0192,120000.0,120000.0,120000.0,events,webinar,True
-O0193,24000.0,24000.0,24000.0,paid_search,paid_search,True
-O0194,8000.0,8000.0,8000.0,paid_search,paid_search,True
-O0195,48000.0,48000.0,48000.0,webinar,paid_search,True
-O0196,48000.0,48000.0,48000.0,organic_search,paid_search,True
-O0197,36000.0,36000.0,36000.0,paid_search,paid_social,True
-O0198,24000.0,24000.0,24000.0,paid_search,webinar,True
-O0199,240000.0,240000.0,240000.0,paid_social,outbound,True
-O0200,240000.0,240000.0,240000.0,organic_search,paid_social,True
-O0201,48000.0,48000.0,48000.0,organic_search,paid_search,True
-O0202,320000.0,320000.0,320000.0,paid_social,paid_social,True
-O0203,8000.0,8000.0,8000.0,organic_search,paid_search,True
-O0204,36000.0,36000.0,36000.0,partner,paid_social,True
-O0205,18000.0,18000.0,18000.0,webinar,paid_search,True
-O0206,120000.0,120000.0,120000.0,organic_search,paid_social,True
-O0207,24000.0,24000.0,24000.0,paid_search,paid_search,True
-O0208,120000.0,120000.0,120000.0,organic_search,webinar,True
-O0209,120000.0,120000.0,120000.0,outbound,paid_search,True
-O0210,12000.0,12000.0,12000.0,paid_search,webinar,True
-O0211,48000.0,48000.0,48000.0,outbound,paid_search,True
-O0212,12000.0,12000.0,12000.0,paid_search,paid_search,True
-O0213,36000.0,36000.0,36000.0,paid_search,paid_search,True
-O0214,96000.0,96000.0,96000.0,Unattributed,Unattributed,True
-O0215,18000.0,18000.0,18000.0,organic_search,paid_search,True
-O0216,36000.0,36000.0,36000.0,paid_social,webinar,True
-O0217,72000.0,72000.0,72000.0,Unattributed,Unattributed,True
-O0218,120000.0,120000.0,120000.0,paid_search,events,True
-O0219,36000.0,36000.0,36000.0,organic_search,organic_search,True
+O0176,96000.0,96000.0,96000.0,organic_search,paid_social,True
+O0177,320000.0,320000.0,320000.0,webinar,Unmapped source (DQ),True
+O0178,320000.0,320000.0,320000.0,paid_search,paid_search,True
+O0179,180000.0,180000.0,180000.0,events,events,True
+O0180,24000.0,24000.0,24000.0,Unmapped source (DQ),webinar,True
+O0181,120000.0,120000.0,120000.0,Unattributed,Unattributed,True
+O0182,320000.0,320000.0,320000.0,Unmapped source (DQ),Unmapped source (DQ),True
+O0183,96000.0,96000.0,96000.0,paid_social,paid_search,True
+O0184,72000.0,72000.0,72000.0,partner,paid_search,True
+O0185,24000.0,24000.0,24000.0,organic_search,paid_search,True
+O0186,24000.0,24000.0,24000.0,outbound,paid_search,True
+O0187,72000.0,72000.0,72000.0,Unattributed,Unattributed,True
+O0188,18000.0,18000.0,18000.0,paid_social,webinar,True
+O0189,96000.0,96000.0,96000.0,outbound,paid_search,True
+O0190,120000.0,120000.0,120000.0,paid_search,paid_search,True
+O0191,8000.0,8000.0,8000.0,paid_search,Unmapped source (DQ),True
+O0192,180000.0,180000.0,180000.0,outbound,events,True
+O0193,18000.0,18000.0,18000.0,paid_social,paid_search,True
+O0194,24000.0,24000.0,24000.0,webinar,Unmapped source (DQ),True
+O0195,96000.0,96000.0,96000.0,partner,paid_search,True
+O0196,72000.0,72000.0,72000.0,paid_social,paid_social,True
+O0197,96000.0,96000.0,96000.0,organic_search,paid_search,True
+O0198,24000.0,24000.0,24000.0,paid_search,paid_search,True
+O0199,320000.0,320000.0,320000.0,webinar,webinar,True
+O0200,240000.0,240000.0,240000.0,webinar,Unmapped source (DQ),True
+O0201,72000.0,72000.0,72000.0,partner,paid_search,True
+O0202,180000.0,180000.0,180000.0,organic_search,paid_search,True
+O0203,12000.0,12000.0,12000.0,paid_social,paid_search,True
+O0204,96000.0,96000.0,96000.0,outbound,paid_search,True
+O0205,18000.0,18000.0,18000.0,Unattributed,Unattributed,True
+O0206,120000.0,120000.0,120000.0,paid_search,events,True
+O0207,12000.0,12000.0,12000.0,paid_search,paid_search,True
+O0208,240000.0,240000.0,240000.0,Unattributed,Unattributed,True
+O0209,180000.0,180000.0,180000.0,webinar,outbound,True
+O0210,8000.0,8000.0,8000.0,organic_search,paid_search,True
+O0211,72000.0,72000.0,72000.0,organic_search,paid_social,True
+O0212,8000.0,8000.0,8000.0,paid_social,webinar,True
+O0213,72000.0,72000.0,72000.0,paid_social,paid_search,True
+O0214,36000.0,36000.0,36000.0,organic_search,paid_search,True
+O0215,12000.0,12000.0,12000.0,paid_search,paid_search,True
+O0216,72000.0,72000.0,72000.0,paid_search,webinar,True
+O0217,48000.0,48000.0,48000.0,organic_search,webinar,True
+O0218,120000.0,120000.0,120000.0,organic_search,organic_search,True
+O0219,36000.0,36000.0,36000.0,outbound,paid_search,True
 O0220,18000.0,18000.0,18000.0,paid_search,paid_search,True
-O0221,48000.0,48000.0,48000.0,paid_social,webinar,True
-O0222,18000.0,18000.0,18000.0,paid_social,webinar,True
-O0223,240000.0,240000.0,240000.0,outbound,partner,True
-O0224,12000.0,12000.0,12000.0,paid_social,paid_search,True
-O0225,96000.0,96000.0,96000.0,organic_search,webinar,True
-O0226,240000.0,240000.0,240000.0,webinar,paid_search,True
-O0227,24000.0,24000.0,24000.0,paid_search,webinar,True
-O0228,48000.0,48000.0,48000.0,partner,paid_search,True
-O0229,96000.0,96000.0,96000.0,Unmapped source (DQ),paid_search,True
-O0230,12000.0,12000.0,12000.0,organic_search,webinar,True
-O0231,72000.0,72000.0,72000.0,paid_social,webinar,True
-O0232,18000.0,18000.0,18000.0,Unattributed,Unattributed,True
-O0233,96000.0,96000.0,96000.0,outbound,paid_search,True
-O0234,180000.0,180000.0,180000.0,paid_social,organic_search,True
-O0235,320000.0,320000.0,320000.0,webinar,paid_social,True
-O0236,36000.0,36000.0,36000.0,organic_search,paid_search,True
-O0237,24000.0,24000.0,24000.0,paid_search,webinar,True
-O0238,24000.0,24000.0,24000.0,Unmapped source (DQ),paid_search,True
-O0239,96000.0,96000.0,96000.0,organic_search,paid_social,True
-O0240,320000.0,320000.0,320000.0,Unattributed,Unattributed,True
-O0241,18000.0,18000.0,18000.0,webinar,paid_search,True
-O0242,12000.0,12000.0,12000.0,paid_search,paid_search,True
-O0243,12000.0,12000.0,12000.0,paid_search,paid_search,True
-O0244,8000.0,8000.0,8000.0,outbound,paid_search,True
-O0245,12000.0,12000.0,12000.0,webinar,paid_search,True
-O0246,12000.0,12000.0,12000.0,webinar,webinar,True
-O0247,180000.0,180000.0,180000.0,webinar,Unmapped source (DQ),True
-O0248,96000.0,96000.0,96000.0,partner,paid_search,True
-O0249,18000.0,18000.0,18000.0,webinar,paid_search,True
-O0250,18000.0,18000.0,18000.0,paid_search,paid_search,True
-O0251,240000.0,240000.0,240000.0,paid_social,organic_search,True
-O0252,48000.0,48000.0,48000.0,outbound,paid_search,True
-O0253,240000.0,240000.0,240000.0,paid_social,outbound,True
-O0254,12000.0,12000.0,12000.0,organic_search,Unmapped source (DQ),True
-O0255,24000.0,24000.0,24000.0,outbound,paid_search,True
-O0256,36000.0,36000.0,36000.0,paid_search,paid_search,True
-O0257,18000.0,18000.0,18000.0,organic_search,paid_search,True
-O0258,8000.0,8000.0,8000.0,outbound,paid_search,True
-O0259,36000.0,36000.0,36000.0,organic_search,paid_search,True
-O0260,72000.0,72000.0,72000.0,partner,paid_search,True
-O0261,180000.0,180000.0,180000.0,paid_social,Unmapped source (DQ),True
-O0262,36000.0,36000.0,36000.0,paid_search,webinar,True
-O0263,180000.0,180000.0,180000.0,webinar,webinar,True
-O0264,240000.0,240000.0,240000.0,Unattributed,Unattributed,True
-O0265,180000.0,180000.0,180000.0,organic_search,webinar,True
-O0266,12000.0,12000.0,12000.0,Unattributed,Unattributed,True
-O0267,240000.0,240000.0,240000.0,paid_search,webinar,True
-O0268,12000.0,12000.0,12000.0,Unattributed,Unattributed,True
-O0269,96000.0,96000.0,96000.0,partner,webinar,True
-O0270,8000.0,8000.0,8000.0,organic_search,paid_search,True
-O0271,36000.0,36000.0,36000.0,Unmapped source (DQ),organic_search,True
-O0272,96000.0,96000.0,96000.0,Unattributed,Unattributed,True
-O0273,320000.0,320000.0,320000.0,webinar,organic_search,True
-O0274,320000.0,320000.0,320000.0,paid_social,organic_search,True
-O0275,240000.0,240000.0,240000.0,paid_social,webinar,True
-O0276,8000.0,8000.0,8000.0,organic_search,organic_search,True
-O0277,240000.0,240000.0,240000.0,outbound,events,True
-O0278,120000.0,120000.0,120000.0,webinar,outbound,True
-O0279,48000.0,48000.0,48000.0,paid_search,webinar,True
-O0280,96000.0,96000.0,96000.0,Unmapped source (DQ),organic_search,True
-O0281,24000.0,24000.0,24000.0,Unmapped source (DQ),paid_social,True
-O0282,24000.0,24000.0,24000.0,paid_search,organic_search,True
-O0283,96000.0,96000.0,96000.0,outbound,paid_search,True
-O0284,24000.0,24000.0,24000.0,paid_search,paid_search,True
-O0285,96000.0,96000.0,96000.0,webinar,paid_search,True
-O0286,180000.0,180000.0,180000.0,paid_search,paid_search,True
-O0287,8000.0,8000.0,8000.0,organic_search,organic_search,True
-O0288,240000.0,240000.0,240000.0,outbound,paid_search,True
-O0289,8000.0,8000.0,8000.0,organic_search,webinar,True
-O0290,24000.0,24000.0,24000.0,organic_search,paid_search,True
-O0291,36000.0,36000.0,36000.0,Unmapped source (DQ),webinar,True
-O0292,72000.0,72000.0,72000.0,paid_social,paid_search,True
-O0293,96000.0,96000.0,96000.0,webinar,webinar,True
+O0221,96000.0,96000.0,96000.0,Unattributed,Unattributed,True
+O0222,24000.0,24000.0,24000.0,organic_search,organic_search,True
+O0223,320000.0,320000.0,320000.0,webinar,paid_search,True
+O0224,8000.0,8000.0,8000.0,paid_social,paid_search,True
+O0225,72000.0,72000.0,72000.0,Unattributed,Unattributed,True
+O0226,180000.0,180000.0,180000.0,webinar,paid_social,True
+O0227,12000.0,12000.0,12000.0,organic_search,paid_search,True
+O0228,36000.0,36000.0,36000.0,Unmapped source (DQ),Unmapped source (DQ),True
+O0229,48000.0,48000.0,48000.0,paid_search,Unmapped source (DQ),True
+O0230,8000.0,8000.0,8000.0,webinar,paid_search,True
+O0231,36000.0,36000.0,36000.0,events,outbound,True
+O0232,24000.0,24000.0,24000.0,organic_search,paid_social,True
+O0233,96000.0,96000.0,96000.0,webinar,organic_search,True
+O0234,180000.0,180000.0,180000.0,webinar,paid_social,True
+O0235,180000.0,180000.0,180000.0,organic_search,Unmapped source (DQ),True
+O0236,48000.0,48000.0,48000.0,paid_search,paid_search,True
+O0237,18000.0,18000.0,18000.0,paid_search,webinar,True
+O0238,8000.0,8000.0,8000.0,webinar,webinar,True
+O0239,48000.0,48000.0,48000.0,webinar,paid_search,True
+O0240,120000.0,120000.0,120000.0,webinar,Unmapped source (DQ),True
+O0241,8000.0,8000.0,8000.0,paid_search,paid_search,True
+O0242,24000.0,24000.0,24000.0,webinar,paid_search,True
+O0243,24000.0,24000.0,24000.0,paid_social,organic_search,True
+O0244,8000.0,8000.0,8000.0,webinar,paid_search,True
+O0245,24000.0,24000.0,24000.0,paid_search,paid_social,True
+O0246,8000.0,8000.0,8000.0,paid_search,paid_search,True
+O0247,120000.0,120000.0,120000.0,Unmapped source (DQ),paid_search,True
+O0248,48000.0,48000.0,48000.0,paid_social,webinar,True
+O0249,24000.0,24000.0,24000.0,outbound,paid_search,True
+O0250,12000.0,12000.0,12000.0,paid_search,Unmapped source (DQ),True
+O0251,120000.0,120000.0,120000.0,paid_search,organic_search,True
+O0252,36000.0,36000.0,36000.0,Unmapped source (DQ),paid_search,True
+O0253,180000.0,180000.0,180000.0,paid_social,paid_social,True
+O0254,24000.0,24000.0,24000.0,Unmapped source (DQ),paid_search,True
+O0255,8000.0,8000.0,8000.0,Unattributed,Unattributed,True
+O0256,72000.0,72000.0,72000.0,Unattributed,Unattributed,True
+O0257,18000.0,18000.0,18000.0,paid_social,webinar,True
+O0258,18000.0,18000.0,18000.0,Unattributed,Unattributed,True
+O0259,96000.0,96000.0,96000.0,organic_search,organic_search,True
+O0260,48000.0,48000.0,48000.0,events,Unmapped source (DQ),True
+O0261,320000.0,320000.0,320000.0,events,webinar,True
+O0262,96000.0,96000.0,96000.0,organic_search,organic_search,True
+O0263,240000.0,240000.0,240000.0,outbound,paid_search,True
+O0264,120000.0,120000.0,120000.0,paid_social,outbound,True
+O0265,120000.0,120000.0,120000.0,Unattributed,Unattributed,True
+O0266,12000.0,12000.0,12000.0,webinar,paid_search,True
+O0267,320000.0,320000.0,320000.0,events,outbound,True
+O0268,18000.0,18000.0,18000.0,paid_search,paid_search,True
+O0269,36000.0,36000.0,36000.0,paid_social,webinar,True
+O0270,12000.0,12000.0,12000.0,paid_search,paid_social,True
+O0271,36000.0,36000.0,36000.0,Unattributed,Unattributed,True
+O0272,96000.0,96000.0,96000.0,organic_search,webinar,True
+O0273,240000.0,240000.0,240000.0,paid_social,Unmapped source (DQ),True
+O0274,180000.0,180000.0,180000.0,Unattributed,Unattributed,True
+O0275,320000.0,320000.0,320000.0,events,events,True
+O0276,12000.0,12000.0,12000.0,paid_search,webinar,True
+O0277,320000.0,320000.0,320000.0,Unattributed,Unattributed,True
+O0278,320000.0,320000.0,320000.0,partner,Unmapped source (DQ),True
+O0279,96000.0,96000.0,96000.0,paid_social,organic_search,True
+O0280,72000.0,72000.0,72000.0,paid_search,Unmapped source (DQ),True
+O0281,8000.0,8000.0,8000.0,webinar,webinar,True
+O0282,8000.0,8000.0,8000.0,organic_search,webinar,True
+O0283,48000.0,48000.0,48000.0,outbound,paid_search,True
+O0284,8000.0,8000.0,8000.0,paid_search,paid_search,True
+O0285,36000.0,36000.0,36000.0,partner,paid_search,True
+O0286,240000.0,240000.0,240000.0,webinar,outbound,True
+O0287,12000.0,12000.0,12000.0,paid_search,paid_search,True
+O0288,240000.0,240000.0,240000.0,Unmapped source (DQ),events,True
+O0289,18000.0,18000.0,18000.0,webinar,paid_social,True
+O0290,24000.0,24000.0,24000.0,organic_search,webinar,True
+O0291,36000.0,36000.0,36000.0,webinar,paid_search,True
+O0292,72000.0,72000.0,72000.0,organic_search,paid_search,True
+O0293,96000.0,96000.0,96000.0,organic_search,webinar,True
 O0294,18000.0,18000.0,18000.0,organic_search,paid_search,True
-O0295,320000.0,320000.0,320000.0,paid_social,outbound,True
-O0296,320000.0,320000.0,320000.0,Unattributed,Unattributed,True
-O0297,36000.0,36000.0,36000.0,outbound,paid_search,True
-O0298,240000.0,240000.0,240000.0,paid_social,events,True
-O0299,12000.0,12000.0,12000.0,paid_search,webinar,True
-O0300,36000.0,36000.0,36000.0,webinar,webinar,True
-O0301,12000.0,12000.0,12000.0,organic_search,paid_search,True
-O0302,240000.0,240000.0,240000.0,webinar,webinar,True
-O0303,24000.0,24000.0,24000.0,paid_search,paid_search,True
-O0304,240000.0,240000.0,240000.0,paid_search,paid_search,True
-O0305,180000.0,180000.0,180000.0,webinar,paid_search,True
+O0295,120000.0,120000.0,120000.0,webinar,webinar,True
+O0296,120000.0,120000.0,120000.0,organic_search,organic_search,True
+O0297,48000.0,48000.0,48000.0,organic_search,webinar,True
+O0298,320000.0,320000.0,320000.0,Unattributed,Unattributed,True
+O0299,12000.0,12000.0,12000.0,organic_search,paid_search,True
+O0300,96000.0,96000.0,96000.0,Unattributed,Unattributed,True
+O0301,8000.0,8000.0,8000.0,paid_social,paid_search,True
+O0302,320000.0,320000.0,320000.0,paid_search,events,True
+O0303,18000.0,18000.0,18000.0,Unattributed,Unattributed,True
+O0304,240000.0,240000.0,240000.0,Unattributed,Unattributed,True
+O0305,320000.0,320000.0,320000.0,Unattributed,Unattributed,True
 O0306,8000.0,8000.0,8000.0,paid_search,paid_search,True
-O0307,48000.0,48000.0,48000.0,paid_social,paid_search,True
-O0308,24000.0,24000.0,24000.0,paid_search,paid_search,True
-O0309,48000.0,48000.0,48000.0,paid_search,webinar,True
-O0310,48000.0,48000.0,48000.0,paid_search,paid_social,True
-O0311,18000.0,18000.0,18000.0,paid_search,paid_search,True
-O0312,72000.0,72000.0,72000.0,outbound,paid_search,True
-O0313,36000.0,36000.0,36000.0,paid_search,webinar,True
-O0314,240000.0,240000.0,240000.0,paid_social,outbound,True
-O0315,96000.0,96000.0,96000.0,webinar,webinar,True
-O0316,8000.0,8000.0,8000.0,webinar,paid_search,True
-O0317,96000.0,96000.0,96000.0,outbound,paid_search,True
-O0318,8000.0,8000.0,8000.0,paid_social,paid_search,True
-O0319,120000.0,120000.0,120000.0,webinar,webinar,True
-O0320,12000.0,12000.0,12000.0,paid_search,webinar,True
-O0321,96000.0,96000.0,96000.0,webinar,paid_search,True
-O0322,320000.0,320000.0,320000.0,outbound,Unmapped source (DQ),True
+O0307,72000.0,72000.0,72000.0,organic_search,paid_search,True
+O0308,24000.0,24000.0,24000.0,outbound,paid_search,True
+O0309,48000.0,48000.0,48000.0,organic_search,webinar,True
+O0310,36000.0,36000.0,36000.0,outbound,paid_search,True
+O0311,18000.0,18000.0,18000.0,paid_social,organic_search,True
+O0312,48000.0,48000.0,48000.0,paid_social,paid_search,True
+O0313,72000.0,72000.0,72000.0,webinar,webinar,True
+O0314,120000.0,120000.0,120000.0,organic_search,webinar,True
+O0315,48000.0,48000.0,48000.0,outbound,paid_search,True
+O0316,8000.0,8000.0,8000.0,outbound,outbound,True
+O0317,96000.0,96000.0,96000.0,paid_search,paid_search,True
+O0318,18000.0,18000.0,18000.0,paid_social,paid_search,True
+O0319,240000.0,240000.0,240000.0,webinar,webinar,True
+O0320,24000.0,24000.0,24000.0,paid_social,Unmapped source (DQ),True
+O0321,96000.0,96000.0,96000.0,partner,paid_search,True
+O0322,240000.0,240000.0,240000.0,paid_social,outbound,True
 O0323,8000.0,8000.0,8000.0,paid_search,paid_search,True
-O0324,48000.0,48000.0,48000.0,paid_search,webinar,True
-O0325,36000.0,36000.0,36000.0,webinar,paid_social,True
-O0326,24000.0,24000.0,24000.0,organic_search,paid_search,True
-O0327,48000.0,48000.0,48000.0,organic_search,paid_search,True
-O0328,12000.0,12000.0,12000.0,paid_social,webinar,True
-O0329,96000.0,96000.0,96000.0,paid_search,paid_search,True
-O0330,120000.0,120000.0,120000.0,organic_search,organic_search,True
-O0331,120000.0,120000.0,120000.0,paid_search,organic_search,True
-O0332,36000.0,36000.0,36000.0,events,outbound,True
-O0333,12000.0,12000.0,12000.0,paid_social,webinar,True
-O0334,12000.0,12000.0,12000.0,paid_search,organic_search,True
-O0335,36000.0,36000.0,36000.0,paid_search,paid_search,True
-O0336,320000.0,320000.0,320000.0,webinar,paid_search,True
-O0337,18000.0,18000.0,18000.0,paid_search,paid_search,True
-O0338,18000.0,18000.0,18000.0,paid_search,organic_search,True
-O0339,18000.0,18000.0,18000.0,organic_search,paid_search,True
-O0340,8000.0,8000.0,8000.0,paid_social,organic_search,True
-O0341,24000.0,24000.0,24000.0,webinar,paid_search,True
-O0342,18000.0,18000.0,18000.0,paid_search,Unmapped source (DQ),True
-O0343,240000.0,240000.0,240000.0,events,events,True
-O0344,36000.0,36000.0,36000.0,paid_social,paid_search,True
-O0345,12000.0,12000.0,12000.0,paid_search,webinar,True
-O0346,12000.0,12000.0,12000.0,paid_search,paid_search,True
-O0347,320000.0,320000.0,320000.0,events,outbound,True
-O0348,48000.0,48000.0,48000.0,paid_social,paid_social,True
-O0349,320000.0,320000.0,320000.0,outbound,organic_search,True
-O0350,24000.0,24000.0,24000.0,organic_search,paid_search,True
-O0351,8000.0,8000.0,8000.0,Unattributed,Unattributed,True
-O0352,72000.0,72000.0,72000.0,partner,paid_search,True
-O0353,12000.0,12000.0,12000.0,paid_social,paid_social,True
-O0354,8000.0,8000.0,8000.0,Unmapped source (DQ),organic_search,True
-O0355,48000.0,48000.0,48000.0,organic_search,paid_search,True
-O0356,72000.0,72000.0,72000.0,organic_search,paid_search,True
-O0357,120000.0,120000.0,120000.0,organic_search,paid_social,True
-O0358,96000.0,96000.0,96000.0,outbound,paid_social,True
-O0359,240000.0,240000.0,240000.0,webinar,outbound,True
-O0360,180000.0,180000.0,180000.0,events,events,True
-O0361,320000.0,320000.0,320000.0,events,paid_search,True
-O0362,18000.0,18000.0,18000.0,organic_search,webinar,True
-O0363,240000.0,240000.0,240000.0,organic_search,paid_social,True
-O0364,8000.0,8000.0,8000.0,paid_search,paid_search,True
-O0365,96000.0,96000.0,96000.0,Unmapped source (DQ),paid_search,True
-O0366,8000.0,8000.0,8000.0,organic_search,paid_search,True
-O0367,48000.0,48000.0,48000.0,paid_search,paid_search,True
-O0368,72000.0,72000.0,72000.0,outbound,webinar,True
-O0369,120000.0,120000.0,120000.0,paid_search,webinar,True
-O0370,320000.0,320000.0,320000.0,paid_search,paid_search,True
-O0371,180000.0,180000.0,180000.0,events,events,True
-O0372,8000.0,8000.0,8000.0,paid_search,paid_search,True
-O0373,240000.0,240000.0,240000.0,paid_social,organic_search,True
-O0374,240000.0,240000.0,240000.0,paid_social,outbound,True
-O0375,48000.0,48000.0,48000.0,paid_search,webinar,True
-O0376,48000.0,48000.0,48000.0,Unmapped source (DQ),organic_search,True
-O0377,8000.0,8000.0,8000.0,paid_social,webinar,True
-O0378,24000.0,24000.0,24000.0,paid_search,paid_social,True
-O0379,36000.0,36000.0,36000.0,events,outbound,True
-O0380,12000.0,12000.0,12000.0,paid_search,paid_search,True
-O0381,72000.0,72000.0,72000.0,Unmapped source (DQ),paid_search,True
-O0382,120000.0,120000.0,120000.0,paid_social,webinar,True
-O0383,18000.0,18000.0,18000.0,paid_search,webinar,True
-O0384,320000.0,320000.0,320000.0,webinar,webinar,True
-O0385,24000.0,24000.0,24000.0,webinar,paid_search,True
-O0386,12000.0,12000.0,12000.0,paid_social,paid_search,True
-O0387,96000.0,96000.0,96000.0,events,outbound,True
-O0388,48000.0,48000.0,48000.0,partner,paid_search,True
-O0389,36000.0,36000.0,36000.0,outbound,paid_social,True
-O0390,8000.0,8000.0,8000.0,paid_social,organic_search,True
-O0391,120000.0,120000.0,120000.0,paid_social,webinar,True
-O0392,320000.0,320000.0,320000.0,paid_search,paid_search,True
-O0393,48000.0,48000.0,48000.0,Unattributed,Unattributed,True
-O0394,180000.0,180000.0,180000.0,webinar,events,True
-O0395,12000.0,12000.0,12000.0,webinar,paid_search,True
-O0396,96000.0,96000.0,96000.0,outbound,paid_social,True
-O0397,8000.0,8000.0,8000.0,organic_search,paid_search,True
-O0398,240000.0,240000.0,240000.0,Unattributed,Unattributed,True
-O0399,18000.0,18000.0,18000.0,webinar,paid_search,True
-O0400,240000.0,240000.0,240000.0,paid_search,paid_search,True
-O0401,180000.0,180000.0,180000.0,organic_search,webinar,True
-O0402,18000.0,18000.0,18000.0,paid_search,organic_search,True
-O0403,48000.0,48000.0,48000.0,paid_search,webinar,True
-O0404,12000.0,12000.0,12000.0,paid_search,paid_search,True
-O0405,48000.0,48000.0,48000.0,paid_search,webinar,True
-O0406,96000.0,96000.0,96000.0,webinar,Unmapped source (DQ),True
-O0407,18000.0,18000.0,18000.0,outbound,paid_search,True
-O0408,48000.0,48000.0,48000.0,organic_search,paid_search,True
-O0409,96000.0,96000.0,96000.0,paid_social,webinar,True
-O0410,180000.0,180000.0,180000.0,paid_social,events,True
-O0411,72000.0,72000.0,72000.0,organic_search,paid_search,True
-O0412,24000.0,24000.0,24000.0,organic_search,paid_search,True
-O0413,96000.0,96000.0,96000.0,Unmapped source (DQ),organic_search,True
-O0414,18000.0,18000.0,18000.0,webinar,webinar,True
-O0415,120000.0,120000.0,120000.0,Unmapped source (DQ),webinar,True
-O0416,8000.0,8000.0,8000.0,organic_search,webinar,True
-O0417,96000.0,96000.0,96000.0,organic_search,paid_social,True
-O0418,180000.0,180000.0,180000.0,organic_search,paid_search,True
-O0419,12000.0,12000.0,12000.0,paid_search,paid_search,True
-O0420,36000.0,36000.0,36000.0,partner,paid_search,True
+O0324,48000.0,48000.0,48000.0,Unattributed,Unattributed,True
+O0325,96000.0,96000.0,96000.0,paid_social,webinar,True
+O0326,12000.0,12000.0,12000.0,organic_search,webinar,True
+O0327,48000.0,48000.0,48000.0,organic_search,webinar,True
+O0328,8000.0,8000.0,8000.0,paid_search,paid_search,True
+O0329,72000.0,72000.0,72000.0,paid_social,webinar,True
+O0330,120000.0,120000.0,120000.0,webinar,webinar,True
+O0331,180000.0,180000.0,180000.0,paid_search,paid_search,True
+O0332,48000.0,48000.0,48000.0,Unattributed,Unattributed,True
+O0333,18000.0,18000.0,18000.0,paid_social,paid_social,True
+O0334,8000.0,8000.0,8000.0,organic_search,paid_social,True
+O0335,36000.0,36000.0,36000.0,paid_search,paid_social,True
+O0336,120000.0,120000.0,120000.0,events,outbound,True
+O0337,18000.0,18000.0,18000.0,organic_search,paid_search,True
+O0338,24000.0,24000.0,24000.0,webinar,paid_search,True
+O0339,12000.0,12000.0,12000.0,paid_search,webinar,True
+O0340,8000.0,8000.0,8000.0,Unattributed,Unattributed,True
+O0341,12000.0,12000.0,12000.0,paid_search,paid_search,True
+O0342,12000.0,12000.0,12000.0,paid_search,paid_search,True
+O0343,180000.0,180000.0,180000.0,Unattributed,Unattributed,True
+O0344,96000.0,96000.0,96000.0,paid_social,webinar,True
+O0345,12000.0,12000.0,12000.0,organic_search,webinar,True
+O0346,8000.0,8000.0,8000.0,organic_search,paid_search,True
+O0347,120000.0,120000.0,120000.0,paid_search,events,True
+O0348,72000.0,72000.0,72000.0,webinar,paid_social,True
+O0349,240000.0,240000.0,240000.0,organic_search,paid_social,True
+O0350,8000.0,8000.0,8000.0,paid_search,paid_search,True
+O0351,12000.0,12000.0,12000.0,organic_search,Unmapped source (DQ),True
+O0352,96000.0,96000.0,96000.0,webinar,paid_search,True
+O0353,12000.0,12000.0,12000.0,organic_search,paid_search,True
+O0354,24000.0,24000.0,24000.0,organic_search,webinar,True
+O0355,96000.0,96000.0,96000.0,organic_search,paid_social,True
+O0356,72000.0,72000.0,72000.0,Unmapped source (DQ),organic_search,True
+O0357,180000.0,180000.0,180000.0,outbound,outbound,True
+O0358,72000.0,72000.0,72000.0,partner,webinar,True
+O0359,120000.0,120000.0,120000.0,paid_search,paid_search,True
+O0360,320000.0,320000.0,320000.0,webinar,webinar,True
+O0361,120000.0,120000.0,120000.0,Unattributed,Unattributed,True
+O0362,12000.0,12000.0,12000.0,paid_social,paid_search,True
+O0363,120000.0,120000.0,120000.0,organic_search,events,True
+O0364,24000.0,24000.0,24000.0,webinar,paid_search,True
+O0365,48000.0,48000.0,48000.0,organic_search,paid_search,True
+O0366,12000.0,12000.0,12000.0,webinar,Unmapped source (DQ),True
+O0367,36000.0,36000.0,36000.0,outbound,paid_search,True
+O0368,48000.0,48000.0,48000.0,webinar,paid_social,True
+O0369,180000.0,180000.0,180000.0,organic_search,paid_social,True
+O0370,180000.0,180000.0,180000.0,Unattributed,Unattributed,True
+O0371,120000.0,120000.0,120000.0,events,events,True
+O0372,18000.0,18000.0,18000.0,outbound,paid_search,True
+O0373,180000.0,180000.0,180000.0,events,paid_search,True
+O0374,120000.0,120000.0,120000.0,organic_search,Unmapped source (DQ),True
+O0375,48000.0,48000.0,48000.0,organic_search,paid_search,True
+O0376,72000.0,72000.0,72000.0,paid_search,paid_search,True
+O0377,18000.0,18000.0,18000.0,paid_search,paid_search,True
+O0378,24000.0,24000.0,24000.0,paid_search,paid_search,True
+O0379,72000.0,72000.0,72000.0,Unattributed,Unattributed,True
+O0380,18000.0,18000.0,18000.0,paid_social,paid_search,True
+O0381,72000.0,72000.0,72000.0,paid_social,webinar,True
+O0382,240000.0,240000.0,240000.0,paid_social,events,True
+O0383,8000.0,8000.0,8000.0,webinar,paid_search,True
+O0384,180000.0,180000.0,180000.0,Unattributed,Unattributed,True
+O0385,12000.0,12000.0,12000.0,paid_social,paid_search,True
+O0386,8000.0,8000.0,8000.0,Unmapped source (DQ),webinar,True
+O0387,72000.0,72000.0,72000.0,organic_search,paid_search,True
+O0388,72000.0,72000.0,72000.0,organic_search,paid_search,True
+O0389,48000.0,48000.0,48000.0,organic_search,webinar,True
+O0390,8000.0,8000.0,8000.0,webinar,paid_search,True
+O0391,320000.0,320000.0,320000.0,paid_social,webinar,True
+O0392,180000.0,180000.0,180000.0,organic_search,organic_search,True
+O0393,96000.0,96000.0,96000.0,partner,paid_search,True
+O0394,240000.0,240000.0,240000.0,outbound,webinar,True
+O0395,18000.0,18000.0,18000.0,organic_search,Unmapped source (DQ),True
+O0396,72000.0,72000.0,72000.0,paid_social,paid_search,True
+O0397,8000.0,8000.0,8000.0,paid_social,webinar,True
+O0398,240000.0,240000.0,240000.0,paid_social,paid_social,True
+O0399,24000.0,24000.0,24000.0,Unmapped source (DQ),paid_search,True
+O0400,320000.0,320000.0,320000.0,outbound,paid_social,True
+O0401,240000.0,240000.0,240000.0,organic_search,paid_search,True
+O0402,12000.0,12000.0,12000.0,organic_search,paid_social,True
+O0403,72000.0,72000.0,72000.0,webinar,paid_search,True
+O0404,18000.0,18000.0,18000.0,webinar,organic_search,True
+O0405,48000.0,48000.0,48000.0,paid_social,paid_search,True
+O0406,48000.0,48000.0,48000.0,organic_search,webinar,True
+O0407,24000.0,24000.0,24000.0,paid_social,paid_search,True
+O0408,96000.0,96000.0,96000.0,events,paid_search,True
+O0409,36000.0,36000.0,36000.0,Unmapped source (DQ),organic_search,True
+O0410,120000.0,120000.0,120000.0,Unattributed,Unattributed,True
+O0411,72000.0,72000.0,72000.0,events,outbound,True
+O0412,24000.0,24000.0,24000.0,outbound,paid_search,True
+O0413,48000.0,48000.0,48000.0,paid_social,paid_social,True
+O0414,24000.0,24000.0,24000.0,organic_search,paid_search,True
+O0415,180000.0,180000.0,180000.0,paid_search,events,True
+O0416,18000.0,18000.0,18000.0,webinar,paid_search,True
+O0417,36000.0,36000.0,36000.0,organic_search,Unmapped source (DQ),True
+O0418,180000.0,180000.0,180000.0,paid_search,paid_search,True
+O0419,12000.0,12000.0,12000.0,webinar,organic_search,True
+O0420,96000.0,96000.0,96000.0,partner,paid_search,True

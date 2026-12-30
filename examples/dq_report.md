@@ -5,10 +5,10 @@ All records in this repository are synthetic.
 | Check | Issue count |
 | --- | ---: |
 | duplicate_touch_groups | 8 |
-| missing_campaign_or_source | 101 |
+| missing_campaign_or_source | 111 |
 | orphan_contacts | 11 |
-| touches_after_opp_creation | 1799 |
-| unmapped_taxonomy | 170 |
+| touches_after_opp_creation | 1837 |
+| unmapped_taxonomy | 150 |
 
 Touches at or after opportunity creation stay in the quality report and stay out of first-touch and last-touch credit.
 Missing campaign or source is reported as-is. The model does not invent a campaign name.

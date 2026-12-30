@@ -1,3 +1,3 @@
 model,opportunities_in,opportunities_out,pipeline_in,pipeline_out,pipeline_delta,closed_won_in,closed_won_out,closed_won_delta,reconciled
-first_touch,420,420,37114000.0,37114000.0,0.0,6738000.0,6738000.0,0.0,True
-last_touch,420,420,37114000.0,37114000.0,0.0,6738000.0,6738000.0,0.0,True
+first_touch,420,420,35540000.0,35540000.0,0.0,6236000.0,6236000.0,0.0,True
+last_touch,420,420,35540000.0,35540000.0,0.0,6236000.0,6236000.0,0.0,True

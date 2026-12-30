@@ -1,78 +1,81 @@
 model,campaign,channel,opportunity_count,pipeline_amount,closed_won_amount
-first_touch,Expansion Outbound,outbound,10,1692000.0,108000.0
-first_touch,Competitor Conquest Search,paid_search,28,1594000.0,252000.0
-first_touch,User Conference Booth,events,4,716000.0,0.0
-first_touch,Post Opportunity Workshop,webinar,10,1372000.0,644000.0
-first_touch,SI Partner Referral,partner,3,440000.0,72000.0
-first_touch,Bookmark Return,Unmapped source (DQ),2,36000.0,24000.0
-first_touch,LinkedIn ABM Midmarket,Unmapped source (DQ),1,120000.0,0.0
-first_touch,FY26 Search Brand,Unmapped source (DQ),3,180000.0,0.0
-first_touch,Unattributed,organic_search,3,240000.0,0.0
-first_touch,LinkedIn Thought Leadership,Unmapped source (DQ),3,324000.0,0.0
-first_touch,Named Account Outbound,Unmapped source (DQ),2,72000.0,0.0
-first_touch,Unattributed,events,2,336000.0,0.0
-first_touch,FY26 Search Nonbrand Pipeline,Unmapped source (DQ),4,150000.0,36000.0
-first_touch,SDR Outbound Sequence A,outbound,9,1106000.0,320000.0
-first_touch,Paid Social Retargeting,paid_social,22,2062000.0,252000.0
-first_touch,Pipeline Council Webinar,webinar,13,1998000.0,344000.0
-first_touch,Unattributed,Unmapped source (DQ),2,32000.0,0.0
-first_touch,Cloud Marketplace Co-sell,partner,5,276000.0,36000.0
-first_touch,Unattributed,webinar,1,180000.0,0.0
-first_touch,Agency Partner Intro,partner,4,276000.0,0.0
-first_touch,Unattributed,partner,1,36000.0,0.0
-first_touch,User Conference Booth,Unmapped source (DQ),1,120000.0,120000.0
-first_touch,FY26 Search Brand,paid_search,32,1528000.0,380000.0
-first_touch,Ops Leaders Roundtable,webinar,12,912000.0,132000.0
-first_touch,Content Hub Attribution,organic_search,25,1410000.0,198000.0
-first_touch,Named Account Outbound,outbound,13,1268000.0,480000.0
-first_touch,LinkedIn ABM Midmarket,paid_social,30,1968000.0,88000.0
-first_touch,Organic Demo Request,organic_search,26,2030000.0,144000.0
-first_touch,Regional Field Dinner,events,3,620000.0,120000.0
-first_touch,LinkedIn Thought Leadership,paid_social,20,2510000.0,840000.0
-first_touch,SEO Pillar RevOps,Unmapped source (DQ),2,60000.0,24000.0
-first_touch,FY26 Search Nonbrand Pipeline,paid_search,30,1444000.0,190000.0
-first_touch,SEO Pillar RevOps,organic_search,34,2946000.0,800000.0
-first_touch,Organic Demo Request,Unmapped source (DQ),4,312000.0,0.0
-first_touch,Unattributed,Unattributed,30,4206000.0,474000.0
-first_touch,Attribution Workshop Live,webinar,14,1236000.0,240000.0
-first_touch,Ops Summit 2026,events,5,812000.0,420000.0
-first_touch,Content Hub Attribution,Unmapped source (DQ),2,66000.0,0.0
-first_touch,Unattributed,paid_search,1,12000.0,0.0
-first_touch,Unattributed,outbound,3,320000.0,0.0
-first_touch,Attribution Workshop Live,Unmapped source (DQ),1,96000.0,0.0
-last_touch,Post Opportunity Workshop,webinar,14,1298000.0,300000.0
-last_touch,Competitor Conquest Search,paid_search,60,4444000.0,1318000.0
-last_touch,User Conference Booth,events,5,1160000.0,0.0
-last_touch,Expansion Outbound,outbound,5,1088000.0,0.0
-last_touch,FY26 Search Brand,Unmapped source (DQ),2,84000.0,0.0
-last_touch,Bookmark Return,Unmapped source (DQ),1,12000.0,0.0
-last_touch,SI Partner Referral,partner,1,48000.0,0.0
-last_touch,LinkedIn Thought Leadership,Unmapped source (DQ),1,180000.0,0.0
-last_touch,Post Opportunity Workshop,Unmapped source (DQ),1,180000.0,180000.0
-last_touch,Unattributed,events,1,240000.0,0.0
-last_touch,Pipeline Council Webinar,webinar,25,1696000.0,680000.0
-last_touch,Unattributed,webinar,2,144000.0,0.0
-last_touch,Paid Social Retargeting,paid_social,10,908000.0,48000.0
-last_touch,SDR Outbound Sequence A,outbound,12,2496000.0,320000.0
-last_touch,Cloud Marketplace Co-sell,partner,2,360000.0,0.0
-last_touch,Content Hub Attribution,organic_search,10,1106000.0,216000.0
-last_touch,Ops Leaders Roundtable,webinar,26,1460000.0,504000.0
-last_touch,FY26 Search Brand,paid_search,55,2732000.0,382000.0
-last_touch,Named Account Outbound,outbound,5,528000.0,0.0
-last_touch,Organic Demo Request,organic_search,11,1310000.0,408000.0
-last_touch,Competitor Conquest Search,Unmapped source (DQ),2,216000.0,0.0
-last_touch,Regional Field Dinner,events,5,1040000.0,240000.0
-last_touch,LinkedIn Thought Leadership,paid_social,7,488000.0,24000.0
-last_touch,LinkedIn ABM Midmarket,paid_social,15,1460000.0,324000.0
-last_touch,Direct Type-in,Unmapped source (DQ),3,512000.0,96000.0
-last_touch,SEO Pillar RevOps,Unmapped source (DQ),1,180000.0,0.0
-last_touch,FY26 Search Nonbrand Pipeline,paid_search,56,2680000.0,72000.0
-last_touch,Attribution Workshop Live,webinar,23,1274000.0,0.0
-last_touch,Unattributed,Unattributed,30,4206000.0,474000.0
-last_touch,Organic Demo Request,Unmapped source (DQ),1,12000.0,0.0
+first_touch,Post Opportunity Workshop,Unmapped source (DQ),3,56000.0,0.0
+first_touch,SI Partner Referral,partner,3,180000.0,96000.0
+first_touch,Expansion Outbound,outbound,10,1424000.0,420000.0
+first_touch,LinkedIn Thought Leadership,Unmapped source (DQ),1,72000.0,0.0
+first_touch,Competitor Conquest Search,paid_search,18,1542000.0,360000.0
+first_touch,User Conference Booth,events,5,672000.0,240000.0
+first_touch,Post Opportunity Workshop,webinar,12,836000.0,264000.0
+first_touch,FY26 Search Brand,Unmapped source (DQ),5,844000.0,320000.0
+first_touch,Unattributed,organic_search,2,104000.0,0.0
+first_touch,Bookmark Return,Unmapped source (DQ),2,156000.0,0.0
+first_touch,Unattributed,events,1,36000.0,0.0
+first_touch,Attribution Workshop Live,webinar,20,2380000.0,428000.0
+first_touch,SEO Pillar RevOps,organic_search,27,1846000.0,224000.0
+first_touch,FY26 Search Nonbrand Pipeline,paid_search,21,1382000.0,200000.0
+first_touch,Attribution Workshop Live,Unmapped source (DQ),1,12000.0,12000.0
+first_touch,Unattributed,paid_search,2,72000.0,0.0
+first_touch,Unattributed,Unattributed,46,5480000.0,940000.0
+first_touch,SDR Outbound Sequence A,Unmapped source (DQ),2,48000.0,0.0
+first_touch,Ops Summit 2026,events,8,1492000.0,252000.0
+first_touch,Unattributed,paid_social,1,18000.0,18000.0
+first_touch,Organic Demo Request,Unmapped source (DQ),1,24000.0,0.0
+first_touch,Paid Social Retargeting,Unmapped source (DQ),1,72000.0,0.0
+first_touch,Pipeline Council Webinar,Unmapped source (DQ),3,476000.0,0.0
+first_touch,Paid Social Retargeting,paid_social,23,1424000.0,32000.0
+first_touch,Pipeline Council Webinar,webinar,17,1024000.0,102000.0
+first_touch,Cloud Marketplace Co-sell,Unmapped source (DQ),2,132000.0,36000.0
+first_touch,SDR Outbound Sequence A,outbound,10,566000.0,216000.0
+first_touch,Cloud Marketplace Co-sell,partner,7,764000.0,0.0
+first_touch,Unattributed,partner,2,168000.0,96000.0
+first_touch,Unattributed,webinar,1,36000.0,0.0
+first_touch,Content Hub Attribution,organic_search,33,2178000.0,264000.0
+first_touch,LinkedIn ABM Midmarket,paid_social,21,1842000.0,560000.0
+first_touch,Ops Leaders Roundtable,webinar,17,2248000.0,320000.0
+first_touch,LinkedIn Thought Leadership,paid_social,23,1684000.0,102000.0
+first_touch,FY26 Search Brand,paid_search,22,882000.0,12000.0
+first_touch,Named Account Outbound,outbound,9,716000.0,24000.0
+first_touch,Competitor Conquest Search,Unmapped source (DQ),2,48000.0,0.0
+first_touch,Ops Leaders Roundtable,Unmapped source (DQ),2,204000.0,24000.0
+first_touch,Organic Demo Request,organic_search,29,1934000.0,354000.0
+first_touch,SEO Pillar RevOps,Unmapped source (DQ),1,18000.0,0.0
+first_touch,Direct Type-in,Unmapped source (DQ),1,8000.0,0.0
+first_touch,Regional Field Dinner,events,3,440000.0,320000.0
+last_touch,Post Opportunity Workshop,Unmapped source (DQ),1,24000.0,0.0
+last_touch,Unattributed,events,2,500000.0,0.0
+last_touch,Post Opportunity Workshop,webinar,13,782000.0,120000.0
+last_touch,Competitor Conquest Search,paid_search,59,3624000.0,1022000.0
+last_touch,User Conference Booth,events,3,540000.0,0.0
+last_touch,Bookmark Return,Unmapped source (DQ),2,216000.0,0.0
+last_touch,SI Partner Referral,partner,1,36000.0,0.0
+last_touch,Expansion Outbound,outbound,5,728000.0,180000.0
+last_touch,FY26 Search Brand,Unmapped source (DQ),3,350000.0,338000.0
+last_touch,LinkedIn Thought Leadership,Unmapped source (DQ),1,240000.0,0.0
+last_touch,Unattributed,organic_search,1,180000.0,0.0
+last_touch,SEO Pillar RevOps,organic_search,13,1076000.0,644000.0
+last_touch,Attribution Workshop Live,webinar,21,1798000.0,652000.0
+last_touch,FY26 Search Nonbrand Pipeline,paid_search,40,2140000.0,182000.0
+last_touch,Unattributed,Unattributed,46,5480000.0,940000.0
+last_touch,Ops Summit 2026,events,7,1420000.0,0.0
+last_touch,Content Hub Attribution,Unmapped source (DQ),1,24000.0,0.0
+last_touch,SDR Outbound Sequence A,Unmapped source (DQ),1,24000.0,0.0
+last_touch,Regional Field Dinner,Unmapped source (DQ),1,120000.0,120000.0
 last_touch,Paid Social Retargeting,Unmapped source (DQ),1,48000.0,0.0
-last_touch,Unattributed,paid_search,4,80000.0,18000.0
-last_touch,SEO Pillar RevOps,organic_search,18,2730000.0,714000.0
-last_touch,Ops Summit 2026,events,3,660000.0,420000.0
-last_touch,Unattributed,paid_social,1,36000.0,0.0
-last_touch,Content Hub Attribution,Unmapped source (DQ),1,18000.0,0.0
+last_touch,Attribution Workshop Live,Unmapped source (DQ),2,36000.0,0.0
+last_touch,Ops Leaders Roundtable,webinar,21,1900000.0,216000.0
+last_touch,FY26 Search Brand,paid_search,59,2892000.0,542000.0
+last_touch,LinkedIn Thought Leadership,paid_social,10,858000.0,0.0
+last_touch,Content Hub Attribution,organic_search,10,1064000.0,36000.0
+last_touch,LinkedIn ABM Midmarket,paid_social,14,1560000.0,24000.0
+last_touch,Named Account Outbound,outbound,5,624000.0,0.0
+last_touch,Organic Demo Request,organic_search,4,312000.0,120000.0
+last_touch,Competitor Conquest Search,Unmapped source (DQ),1,48000.0,0.0
+last_touch,Regional Field Dinner,events,7,1200000.0,420000.0
+last_touch,Ops Leaders Roundtable,Unmapped source (DQ),2,54000.0,0.0
+last_touch,Direct Type-in,Unmapped source (DQ),3,212000.0,180000.0
+last_touch,Pipeline Council Webinar,webinar,26,1448000.0,12000.0
+last_touch,Unattributed,Unmapped source (DQ),4,656000.0,0.0
+last_touch,Paid Social Retargeting,paid_social,15,1690000.0,84000.0
+last_touch,SDR Outbound Sequence A,outbound,9,1088000.0,392000.0
+last_touch,FY26 Search Nonbrand Pipeline,Unmapped source (DQ),4,464000.0,12000.0
+last_touch,Pipeline Council Webinar,Unmapped source (DQ),2,84000.0,0.0

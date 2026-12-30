@@ -19,6 +19,8 @@ def test_dashboard_and_exports(tiny_config, tmp_path):
     assert "Executive readout" in interactive
     assert "Avg days to opp" in interactive
     assert "Sample opportunity journey" in interactive
+    assert "Lookback start" in interactive
+    assert "partial" in interactive
     assert out.exists()
     counts = export_all(con, tmp_path / "out")
     assert counts["mart_opp_attribution"] == 5

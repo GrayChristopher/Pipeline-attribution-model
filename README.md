@@ -10,7 +10,7 @@ This repo is the first-touch and last-touch cut I use when that argument shows u
 
 ![Sample deal journey](docs/journey.png)
 
-The journey above is one synthetic Enterprise opportunity, A0069 Content To Search. Pipeline Council Webinar is the first qualifying touch in the window. Content Hub Attribution, an organic search touch, is the last qualifying touch before the opportunity exists. Same deal, two credits.
+The journey above is one synthetic Enterprise opportunity, A0071 Outbound Sourced. Expansion Outbound is the first qualifying touch in the window. Competitor Conquest Search, a paid search touch, is the last qualifying touch before the opportunity exists. Same deal, two credits.
 
 All records, amounts, and channel figures here are synthetic. They are not results from a live book.
 
@@ -61,17 +61,17 @@ Direct and sales email are out of the qualifying set. Unmapped source values sta
 
 Seed 2038, 90-day lookback, 420 opportunities, 15 created months from 2025-10 through 2026-12.
 
-Created pipeline is $37,114,000. Closed-won is $6,738,000. Both models reconcile to those totals. 30 opportunities are Unattributed. First touch and last touch name the same channel on 31.2% of opportunities.
+Created pipeline is $35,540,000. Closed-won is $6,236,000. Both models reconcile to those totals. 46 opportunities are Unattributed. First touch and last touch name the same channel on 31.9% of opportunities.
 
 | Segment | Opportunities | Pipeline | Average deal | Average days, first touch to opp |
 | --- | ---: | ---: | ---: | ---: |
-| SMB | 161 | $2,518,000 | $15,640 | 54.5 |
-| Mid-Market | 142 | $8,796,000 | $61,944 | 63.6 |
-| Enterprise | 117 | $25,800,000 | $220,513 | 71.8 |
+| SMB | 161 | $2,488,000 | $15,453 | 53.9 |
+| Mid-Market | 142 | $9,432,000 | $66,423 | 68.5 |
+| Enterprise | 117 | $23,620,000 | $201,880 | 65.9 |
 
-Paid search picks up $5,358,000 when the book moves from first touch to last touch. Paid social gives back $3,648,000. Organic search gives back $1,480,000. Those are the same dollars moving, not extra pipeline.
+Paid search picks up $4,778,000 when the book moves from first touch to last touch. Organic search gives back $3,430,000. Partner gives back $1,076,000. Those are the same dollars moving, not extra pipeline.
 
-On Enterprise, first-touch pipeline is led by paid social and webinar. SMB leans harder on search. That is why the segment filter matters before anyone talks about channel mix.
+On Enterprise, first-touch pipeline is led by webinar. SMB leans on organic search and paid search. That is why the segment filter matters before anyone talks about channel mix.
 
 ## Wiring it to a CRM
 
