@@ -24,3 +24,16 @@ def test_generate_includes_quality_issues(tiny_config):
     touches = (data_dir / "touches.csv").read_text(encoding="utf-8")
     assert "Orphan" in contacts
     assert "sales_email" in touches
+    hours = []
+    weekdays = 0
+    rows = 0
+    for line in touches.splitlines()[1:]:
+        stamp = line.split(",")[2]
+        hour = int(stamp[11:13])
+        hours.append(hour)
+        rows += 1
+        weekday = __import__("datetime").datetime.strptime(stamp[:10], "%Y-%m-%d").weekday()
+        if weekday < 5:
+            weekdays += 1
+    assert hours and min(hours) >= 8 and max(hours) <= 18
+    assert weekdays / rows >= 0.9

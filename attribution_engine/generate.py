@@ -158,6 +158,36 @@ def _iso(ts: datetime) -> str:
     return ts.strftime("%Y-%m-%d %H:%M:%S")
 
 
+def _weekday(when: datetime) -> datetime:
+    while when.weekday() >= 5:
+        when -= timedelta(days=1)
+    return when
+
+
+def _business_time(rng: Random, when: datetime) -> datetime:
+    """Place a synthetic timestamp on a weekday between 8:00 and 17:45 US time."""
+    when = _weekday(when)
+    return when.replace(hour=rng.randint(8, 17), minute=rng.choice((0, 15, 30, 45)), second=0, microsecond=0)
+
+
+def _before_create(rng: Random, created_at: datetime, days_before: int) -> datetime:
+    touched = _business_time(rng, created_at - timedelta(days=max(1, days_before)))
+    if touched >= created_at:
+        touched = _business_time(rng, created_at - timedelta(days=1))
+    return touched
+
+
+def _after_create(rng: Random, created_at: datetime, days_after: int) -> datetime:
+    touched = _business_time(rng, created_at + timedelta(days=max(1, days_after)))
+    guard = 0
+    while touched <= created_at and guard < 8:
+        touched = _business_time(rng, touched + timedelta(days=1))
+        guard += 1
+    if touched <= created_at:
+        touched = _business_time(rng, created_at + timedelta(days=1))
+    return touched
+
+
 def _write_csv(path: Path, fieldnames: list[str], rows: list[dict[str, Any]]) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     with path.open("w", encoding="utf-8", newline="") as handle:
@@ -254,7 +284,7 @@ def generate_dataset(config: dict[str, Any], data_dir: Path) -> dict[str, int]:
         account_id = account_ids[(i - 1) % len(account_ids)]
         segment = segment_by_account[account_id]
         # Spread opportunity creation across 14 synthetic months.
-        created_at = as_of - timedelta(days=rng.randint(10, 430), hours=rng.randint(8, 17), minutes=rng.choice((0, 15, 30, 45)))
+        created_at = _business_time(rng, as_of - timedelta(days=rng.randint(10, 430)))
         journey_name, journey_channels = _choice_weighted(rng, SEGMENT_JOURNEYS[segment])
         first_channel = journey_channels[0] if journey_channels else "direct"
         amount = float(rng.choice(SEGMENT_AMOUNT[segment]))
@@ -313,7 +343,7 @@ def generate_dataset(config: dict[str, Any], data_dir: Path) -> dict[str, int]:
 
         for channel, days_before in zip(journey_channels, offsets):
             contact_id = rng.choice(buying)
-            touched_at = created_at - timedelta(days=days_before, hours=rng.randint(0, 6), minutes=rng.choice((0, 10, 20, 40)))
+            touched_at = _before_create(rng, created_at, days_before)
             source, medium, raw_channel = _utm_for(rng, channel)
             campaign = rng.choice(CAMPAIGNS[channel])
             if rng.random() < 0.025:
@@ -338,7 +368,7 @@ def generate_dataset(config: dict[str, Any], data_dir: Path) -> dict[str, int]:
             for _ in range(extra):
                 channel = rng.choice(("organic_search", "paid_social", "webinar", "direct", "paid_search"))
                 source, medium, raw_channel = _utm_for(rng, channel)
-                touched_at = created_at - timedelta(days=rng.randint(1, 120), hours=rng.randint(0, 10))
+                touched_at = _before_create(rng, created_at, rng.randint(1, 120))
                 touches.append(
                     {
                         "touch_id": f"T{touch_seq:06d}",
@@ -359,7 +389,7 @@ def generate_dataset(config: dict[str, Any], data_dir: Path) -> dict[str, int]:
                 {
                     "touch_id": f"T{touch_seq:06d}",
                     "contact_id": contact_id,
-                    "touched_at": _iso(created_at - timedelta(days=rng.randint(1, 9), hours=2)),
+                    "touched_at": _iso(_before_create(rng, created_at, rng.randint(1, 9))),
                     "channel": "outbound",
                     "source": "salesloft",
                     "medium": "email",
@@ -375,7 +405,7 @@ def generate_dataset(config: dict[str, Any], data_dir: Path) -> dict[str, int]:
                 {
                     "touch_id": f"T{touch_seq:06d}",
                     "contact_id": contact_id,
-                    "touched_at": _iso(created_at + timedelta(days=rng.randint(1, 12), hours=3)),
+                    "touched_at": _iso(_after_create(rng, created_at, rng.randint(1, 12))),
                     "channel": raw_channel,
                     "source": source,
                     "medium": medium,
@@ -386,7 +416,7 @@ def generate_dataset(config: dict[str, Any], data_dir: Path) -> dict[str, int]:
             touch_seq += 1
 
         if i % 19 == 0 and journey_name not in {"unattributed_direct", "stale_only", "no_touch"}:
-            stamp = created_at - timedelta(days=5, hours=4)
+            stamp = _before_create(rng, created_at, 5)
             contact_id = buying[0]
             for channel in ("organic_search", "paid_search"):
                 source, medium, raw_channel = _utm_for(rng, channel)
@@ -415,7 +445,7 @@ def generate_dataset(config: dict[str, Any], data_dir: Path) -> dict[str, int]:
             {
                 "touch_id": f"T{touch_seq:06d}",
                 "contact_id": f"C8{k:04d}",
-                "touched_at": _iso(as_of - timedelta(days=12 + k)),
+                "touched_at": _iso(_business_time(rng, as_of - timedelta(days=12 + k))),
                 "channel": "organic",
                 "source": "google",
                 "medium": "organic",
