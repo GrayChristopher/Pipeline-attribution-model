@@ -8,6 +8,18 @@ Sourced pipeline is an operating agreement. Demand Gen wants credit for opening 
 
 The release calculates classic first-touch and last-touch only. Linear, U-shaped, W-shaped, and data-driven models are out of scope.
 
+## Segments
+
+Accounts are SMB, Mid-Market, or Enterprise. Deal size and cycle length differ by segment, and so does the channel mix. Enterprise first-touch pipeline leans on paid social, webinar, events, and outbound. SMB leans on search. A channel total that mixes those books will hide the argument Sales and Marketing are actually having.
+
+The dashboard segment filter recomputes pipeline, win rate, monthly trend, and the executive readout from the same opportunity rows.
+
+## dbt
+
+The SQL lives in a dbt project on DuckDB. Sources are the synthetic extracts. Seeds hold the taxonomy, exclusions, and lookback windows. Staging cleans keys. Intermediate models normalize UTMs, attach contact roles, and rank qualifying touches for each lookback. Marts publish opportunity credit, segment breakouts, monthly pipeline, campaign credit, and one sample journey.
+
+`dbt build` runs the models and the tests, including credit conservation and the rule that a touch after opportunity creation cannot receive credit. `dbt docs generate` publishes the lineage.
+
 ## Unit of credit
 
 Credit is assigned at the opportunity. The full opportunity amount goes to one channel under first-touch and one channel under last-touch. The model does not split amount across contacts, campaigns, or touches.

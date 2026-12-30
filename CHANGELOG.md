@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.1.0
+
+- Moved the SQL layers into a dbt project on DuckDB, with sources, seeds, schema tests, and credit-conservation tests
+- Added SMB, Mid-Market, and Enterprise segments, with different deal sizes, cycle lengths, and channel mix
+- Added monthly first-touch and last-touch pipeline by created month
+- Added campaign drilldown and a sample opportunity journey
+- Replaced the static report with a filterable dashboard for segment, lookback, and model view
+
 ## v1.0.0
 
 Initial flagship release.
