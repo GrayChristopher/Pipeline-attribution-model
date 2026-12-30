@@ -1,97 +1,97 @@
 account_id,account_name,industry,segment,region,employee_count
-A0001,Redwood Systems,Software,Commercial,NA-West,180
-A0002,Summit Systems,Manufacturing,Mid-Market,EMEA,860
+A0001,Redwood Systems,Software,SMB,NA-West,85
+A0002,Harbor Logistics,Healthcare,SMB,NA-East,85
 A0003,Lumen Systems,Financial Services,Mid-Market,APAC,860
-A0004,Keystone Health,Software,Enterprise,EMEA,4200
-A0005,Pinnacle Labs,Financial Services,Enterprise,NA-West,4200
-A0006,Redwood Labs,Professional Services,Commercial,EMEA,180
-A0007,Summit Capital,Manufacturing,Commercial,APAC,180
-A0008,Atlas Systems,Software,Mid-Market,NA-East,860
-A0009,Keystone Capital,Healthcare,Commercial,NA-West,180
-A0010,Brightpath Analytics,Software,Enterprise,EMEA,4200
-A0011,Lumen Logistics,Professional Services,Commercial,EMEA,180
-A0012,Pinnacle Systems,Manufacturing,Commercial,NA-West,180
-A0013,Brightpath Logistics,Manufacturing,Commercial,NA-East,180
-A0014,Keystone Systems,Healthcare,Enterprise,APAC,4200
-A0015,Keystone Capital,Healthcare,Mid-Market,NA-East,860
-A0016,Redwood Analytics,Logistics,Mid-Market,EMEA,860
-A0017,Atlas Capital,Healthcare,Commercial,EMEA,180
-A0018,Summit Labs,Healthcare,Mid-Market,APAC,860
-A0019,Fieldstone Systems,Professional Services,Mid-Market,NA-East,860
-A0020,Keystone Labs,Healthcare,Mid-Market,NA-East,860
-A0021,Brightpath Capital,Professional Services,Commercial,NA-East,180
-A0022,Northline Analytics,Financial Services,Mid-Market,APAC,860
-A0023,Keystone Capital,Professional Services,Commercial,APAC,180
-A0024,Copper Health,Professional Services,Commercial,NA-West,180
-A0025,Atlas Systems,Professional Services,Mid-Market,NA-West,860
-A0026,Summit Systems,Software,Enterprise,NA-East,4200
-A0027,Ironwood Systems,Logistics,Enterprise,NA-West,4200
-A0028,Fieldstone Labs,Software,Commercial,NA-West,180
-A0029,Redwood Systems,Manufacturing,Enterprise,NA-East,4200
-A0030,Copper Systems,Software,Mid-Market,NA-West,860
-A0031,Atlas Labs,Healthcare,Enterprise,EMEA,4200
-A0032,Copper Logistics,Healthcare,Commercial,EMEA,180
-A0033,Pinnacle Logistics,Software,Commercial,EMEA,180
-A0034,Copper Analytics,Software,Commercial,NA-West,180
-A0035,Lumen Health,Software,Commercial,NA-West,180
-A0036,Summit Systems,Healthcare,Enterprise,NA-West,4200
-A0037,Atlas Labs,Manufacturing,Commercial,APAC,180
-A0038,Summit Capital,Manufacturing,Mid-Market,APAC,860
-A0039,Fieldstone Analytics,Software,Enterprise,APAC,4200
-A0040,Harbor Capital,Professional Services,Enterprise,NA-West,4200
-A0041,Copper Capital,Professional Services,Commercial,APAC,180
-A0042,Pinnacle Analytics,Software,Enterprise,NA-East,4200
-A0043,Brightpath Capital,Logistics,Mid-Market,NA-West,860
-A0044,Harbor Systems,Manufacturing,Commercial,NA-East,180
-A0045,Fieldstone Logistics,Software,Commercial,NA-West,180
-A0046,Copper Labs,Manufacturing,Enterprise,EMEA,4200
-A0047,Lumen Analytics,Professional Services,Commercial,APAC,180
-A0048,Summit Logistics,Financial Services,Enterprise,NA-West,4200
-A0049,Harbor Logistics,Software,Mid-Market,NA-East,860
-A0050,Lumen Health,Financial Services,Mid-Market,NA-West,860
-A0051,Brightpath Health,Logistics,Enterprise,NA-West,4200
-A0052,Atlas Capital,Logistics,Mid-Market,APAC,860
-A0053,Northline Analytics,Manufacturing,Mid-Market,EMEA,860
-A0054,Redwood Analytics,Professional Services,Mid-Market,EMEA,860
-A0055,Redwood Capital,Software,Mid-Market,NA-East,860
-A0056,Harbor Logistics,Manufacturing,Commercial,NA-West,180
-A0057,Atlas Health,Manufacturing,Mid-Market,APAC,860
-A0058,Lumen Systems,Professional Services,Commercial,APAC,180
-A0059,Copper Labs,Professional Services,Commercial,NA-East,180
-A0060,Redwood Labs,Manufacturing,Mid-Market,EMEA,860
-A0061,Ironwood Analytics,Healthcare,Commercial,NA-West,180
-A0062,Summit Labs,Professional Services,Mid-Market,NA-West,860
-A0063,Atlas Labs,Professional Services,Mid-Market,APAC,860
-A0064,Ironwood Analytics,Manufacturing,Mid-Market,EMEA,860
-A0065,Copper Health,Logistics,Commercial,NA-West,180
-A0066,Keystone Logistics,Healthcare,Mid-Market,NA-East,860
-A0067,Lumen Systems,Manufacturing,Mid-Market,APAC,860
-A0068,Redwood Analytics,Financial Services,Enterprise,NA-East,4200
-A0069,Northline Analytics,Manufacturing,Commercial,NA-West,180
-A0070,Lumen Systems,Manufacturing,Enterprise,NA-East,4200
-A0071,Ironwood Logistics,Healthcare,Mid-Market,EMEA,860
-A0072,Lumen Labs,Financial Services,Enterprise,NA-West,4200
-A0073,Atlas Capital,Manufacturing,Mid-Market,NA-East,860
-A0074,Lumen Analytics,Software,Mid-Market,APAC,860
-A0075,Redwood Systems,Logistics,Commercial,EMEA,180
-A0076,Atlas Capital,Healthcare,Enterprise,NA-East,4200
-A0077,Pinnacle Capital,Software,Enterprise,NA-West,4200
-A0078,Redwood Systems,Manufacturing,Commercial,NA-West,180
-A0079,Brightpath Health,Manufacturing,Commercial,APAC,180
-A0080,Harbor Systems,Manufacturing,Enterprise,NA-West,4200
-A0081,Summit Labs,Manufacturing,Mid-Market,APAC,860
-A0082,Copper Capital,Software,Enterprise,APAC,4200
-A0083,Atlas Analytics,Healthcare,Commercial,APAC,180
-A0084,Northline Analytics,Professional Services,Mid-Market,NA-East,860
-A0085,Copper Logistics,Manufacturing,Enterprise,EMEA,4200
-A0086,Fieldstone Labs,Manufacturing,Commercial,EMEA,180
-A0087,Northline Capital,Logistics,Enterprise,APAC,4200
-A0088,Fieldstone Analytics,Professional Services,Commercial,APAC,180
-A0089,Ironwood Labs,Manufacturing,Enterprise,NA-East,4200
-A0090,Lumen Systems,Professional Services,Mid-Market,APAC,860
-A0091,Northline Health,Professional Services,Enterprise,APAC,4200
-A0092,Atlas Systems,Software,Mid-Market,EMEA,860
-A0093,Ironwood Systems,Logistics,Commercial,EMEA,180
-A0094,Lumen Logistics,Logistics,Commercial,NA-West,180
-A0095,Copper Health,Logistics,Enterprise,EMEA,4200
-A0096,Northline Logistics,Financial Services,Commercial,NA-West,180
+A0004,Keystone Health,Software,Mid-Market,EMEA,860
+A0005,Ironwood Analytics,Software,Mid-Market,NA-West,860
+A0006,Redwood Logistics,Logistics,SMB,NA-East,85
+A0007,Summit Logistics,Healthcare,Enterprise,EMEA,4200
+A0008,Keystone Analytics,Healthcare,Enterprise,NA-East,4200
+A0009,Copper Analytics,Healthcare,Mid-Market,NA-West,860
+A0010,Harbor Labs,Software,Enterprise,EMEA,4200
+A0011,Northline Logistics,Software,SMB,EMEA,85
+A0012,Northline Systems,Logistics,Mid-Market,APAC,860
+A0013,Keystone Labs,Software,SMB,NA-East,85
+A0014,Harbor Systems,Professional Services,Enterprise,EMEA,4200
+A0015,Summit Health,Manufacturing,SMB,NA-East,85
+A0016,Fieldstone Analytics,Financial Services,Enterprise,EMEA,4200
+A0017,Keystone Labs,Healthcare,Enterprise,NA-East,4200
+A0018,Keystone Labs,Professional Services,SMB,NA-East,85
+A0019,Northline Analytics,Financial Services,Mid-Market,APAC,860
+A0020,Atlas Labs,Manufacturing,SMB,NA-West,85
+A0021,Harbor Labs,Professional Services,Mid-Market,NA-West,860
+A0022,Harbor Systems,Financial Services,Mid-Market,APAC,860
+A0023,Redwood Labs,Software,SMB,NA-West,85
+A0024,Pinnacle Health,Healthcare,Mid-Market,NA-East,860
+A0025,Redwood Capital,Software,Mid-Market,APAC,860
+A0026,Fieldstone Logistics,Financial Services,Enterprise,EMEA,4200
+A0027,Lumen Capital,Healthcare,Mid-Market,APAC,860
+A0028,Ironwood Health,Logistics,SMB,NA-East,85
+A0029,Keystone Health,Software,Mid-Market,APAC,860
+A0030,Pinnacle Logistics,Software,SMB,EMEA,85
+A0031,Copper Analytics,Software,Enterprise,NA-West,4200
+A0032,Lumen Health,Software,SMB,NA-West,85
+A0033,Harbor Health,Software,Mid-Market,APAC,860
+A0034,Redwood Systems,Healthcare,Enterprise,APAC,4200
+A0035,Redwood Analytics,Manufacturing,SMB,APAC,85
+A0036,Ironwood Capital,Financial Services,Mid-Market,EMEA,860
+A0037,Northline Health,Professional Services,Mid-Market,NA-East,860
+A0038,Copper Health,Financial Services,SMB,EMEA,85
+A0039,Redwood Labs,Manufacturing,Mid-Market,NA-East,860
+A0040,Fieldstone Labs,Software,SMB,EMEA,85
+A0041,Harbor Logistics,Manufacturing,Mid-Market,NA-East,860
+A0042,Summit Analytics,Financial Services,Enterprise,NA-West,4200
+A0043,Summit Analytics,Software,Enterprise,NA-West,4200
+A0044,Lumen Capital,Financial Services,Mid-Market,APAC,860
+A0045,Harbor Analytics,Financial Services,SMB,EMEA,85
+A0046,Fieldstone Systems,Manufacturing,SMB,EMEA,85
+A0047,Redwood Capital,Healthcare,Mid-Market,EMEA,860
+A0048,Pinnacle Capital,Healthcare,Enterprise,APAC,4200
+A0049,Atlas Capital,Manufacturing,SMB,APAC,85
+A0050,Atlas Systems,Financial Services,SMB,NA-East,85
+A0051,Summit Analytics,Manufacturing,SMB,EMEA,85
+A0052,Lumen Systems,Logistics,SMB,NA-West,85
+A0053,Northline Labs,Logistics,SMB,APAC,85
+A0054,Atlas Analytics,Financial Services,SMB,NA-East,85
+A0055,Pinnacle Systems,Financial Services,Enterprise,NA-West,4200
+A0056,Brightpath Labs,Healthcare,Mid-Market,NA-East,860
+A0057,Redwood Analytics,Financial Services,SMB,NA-West,85
+A0058,Pinnacle Health,Financial Services,SMB,NA-East,85
+A0059,Northline Capital,Professional Services,Enterprise,NA-East,4200
+A0060,Summit Labs,Manufacturing,Mid-Market,NA-East,860
+A0061,Ironwood Analytics,Manufacturing,Enterprise,EMEA,4200
+A0062,Brightpath Capital,Software,SMB,NA-West,85
+A0063,Copper Logistics,Financial Services,SMB,NA-East,85
+A0064,Summit Systems,Logistics,Mid-Market,EMEA,860
+A0065,Northline Analytics,Software,SMB,NA-West,85
+A0066,Redwood Capital,Manufacturing,SMB,APAC,85
+A0067,Keystone Health,Software,Mid-Market,NA-West,860
+A0068,Copper Capital,Professional Services,Mid-Market,APAC,860
+A0069,Summit Systems,Software,Enterprise,NA-West,4200
+A0070,Ironwood Labs,Manufacturing,Mid-Market,APAC,860
+A0071,Harbor Capital,Professional Services,Enterprise,EMEA,4200
+A0072,Harbor Analytics,Software,Enterprise,EMEA,4200
+A0073,Pinnacle Capital,Software,Enterprise,NA-West,4200
+A0074,Harbor Logistics,Professional Services,SMB,NA-West,85
+A0075,Pinnacle Health,Healthcare,Enterprise,APAC,4200
+A0076,Brightpath Analytics,Financial Services,SMB,NA-West,85
+A0077,Lumen Capital,Financial Services,Mid-Market,APAC,860
+A0078,Northline Analytics,Manufacturing,SMB,NA-West,85
+A0079,Keystone Labs,Financial Services,Mid-Market,EMEA,860
+A0080,Copper Labs,Software,Mid-Market,APAC,860
+A0081,Keystone Labs,Professional Services,Enterprise,EMEA,4200
+A0082,Fieldstone Labs,Manufacturing,Enterprise,EMEA,4200
+A0083,Northline Capital,Logistics,Enterprise,APAC,4200
+A0084,Fieldstone Labs,Professional Services,SMB,APAC,85
+A0085,Ironwood Labs,Manufacturing,Enterprise,NA-East,4200
+A0086,Brightpath Logistics,Software,Enterprise,APAC,4200
+A0087,Copper Labs,Manufacturing,Mid-Market,NA-East,860
+A0088,Keystone Health,Logistics,Mid-Market,APAC,860
+A0089,Redwood Health,Financial Services,SMB,NA-West,85
+A0090,Harbor Logistics,Manufacturing,SMB,NA-West,85
+A0091,Copper Capital,Healthcare,Mid-Market,APAC,860
+A0092,Harbor Analytics,Manufacturing,SMB,NA-West,85
+A0093,Redwood Capital,Logistics,Mid-Market,EMEA,860
+A0094,Atlas Labs,Manufacturing,Enterprise,NA-East,4200
+A0095,Copper Health,Professional Services,SMB,EMEA,85
+A0096,Redwood Systems,Healthcare,Enterprise,EMEA,4200

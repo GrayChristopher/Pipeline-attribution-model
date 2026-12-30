@@ -16,7 +16,8 @@ INDUSTRIES = (
     "Logistics",
     "Professional Services",
 )
-SEGMENTS = ("Commercial", "Mid-Market", "Enterprise")
+SEGMENTS = ("SMB", "Mid-Market", "Enterprise")
+SEGMENT_WEIGHTS = (("SMB", 0.40), ("Mid-Market", 0.35), ("Enterprise", 0.25))
 REGIONS = ("NA-West", "NA-East", "EMEA", "APAC")
 PERSONAS = ("Economic Buyer", "Champion", "Technical Evaluator", "Procurement")
 TITLES = (
@@ -67,22 +68,6 @@ CAMPAIGNS = {
     "direct": ("Direct Type-in", "Bookmark Return"),
 }
 
-# Mix is intentionally uneven. Awareness opens more journeys than it closes.
-JOURNEYS = (
-    ("content_to_search", 0.16, ("organic_search", "webinar", "paid_search")),
-    ("social_to_webinar", 0.12, ("paid_social", "organic_search", "webinar")),
-    ("event_to_sdr", 0.09, ("events", "organic_search", "outbound")),
-    ("partner_cycle", 0.07, ("partner", "webinar", "paid_search")),
-    ("outbound_sourced", 0.10, ("outbound", "webinar", "paid_search")),
-    ("search_intent", 0.12, ("paid_search", "paid_search")),
-    ("organic_nurture", 0.08, ("organic_search", "webinar")),
-    ("single_touch_search", 0.07, ("paid_search",)),
-    ("single_touch_event", 0.04, ("events",)),
-    ("unattributed_direct", 0.06, ("direct", "direct")),
-    ("stale_only", 0.05, ("organic_search", "paid_social")),
-    ("no_touch", 0.04, ()),
-)
-
 WIN_RATE = {
     "partner": 0.38,
     "events": 0.34,
@@ -95,21 +80,67 @@ WIN_RATE = {
 }
 
 SEGMENT_CYCLE = {
-    "Commercial": (14, 42),
+    "SMB": (12, 36),
     "Mid-Market": (28, 84),
-    "Enterprise": (55, 150),
+    "Enterprise": (60, 160),
 }
 SEGMENT_AMOUNT = {
-    "Commercial": (12000, 18000, 24000, 36000),
+    "SMB": (8000, 12000, 18000, 24000),
     "Mid-Market": (36000, 48000, 72000, 96000),
-    "Enterprise": (96000, 125000, 180000, 240000),
+    "Enterprise": (120000, 180000, 240000, 320000),
 }
 SEGMENT_CLOSE = {
-    "Commercial": (14, 45),
+    "SMB": (12, 40),
     "Mid-Market": (28, 75),
-    "Enterprise": (45, 120),
+    "Enterprise": (50, 140),
+}
+SEGMENT_JOURNEYS = {
+    "SMB": (
+        ("search_intent", 0.22, ("paid_search", "paid_search")),
+        ("content_to_search", 0.18, ("organic_search", "paid_search")),
+        ("single_touch_search", 0.14, ("paid_search",)),
+        ("organic_nurture", 0.12, ("organic_search", "webinar")),
+        ("social_to_webinar", 0.10, ("paid_social", "organic_search", "webinar")),
+        ("outbound_sourced", 0.08, ("outbound", "paid_search")),
+        ("unattributed_direct", 0.08, ("direct", "direct")),
+        ("no_touch", 0.04, ()),
+        ("stale_only", 0.04, ("organic_search", "paid_social")),
+    ),
+    "Mid-Market": (
+        ("content_to_search", 0.18, ("organic_search", "webinar", "paid_search")),
+        ("social_to_webinar", 0.14, ("paid_social", "organic_search", "webinar")),
+        ("search_intent", 0.12, ("paid_search", "paid_search")),
+        ("outbound_sourced", 0.12, ("outbound", "webinar", "paid_search")),
+        ("event_to_sdr", 0.10, ("events", "organic_search", "outbound")),
+        ("organic_nurture", 0.08, ("organic_search", "webinar")),
+        ("partner_cycle", 0.07, ("partner", "webinar", "paid_search")),
+        ("unattributed_direct", 0.07, ("direct", "direct")),
+        ("stale_only", 0.06, ("organic_search", "paid_social")),
+        ("no_touch", 0.06, ()),
+    ),
+    "Enterprise": (
+        ("event_to_sdr", 0.18, ("events", "paid_social", "outbound")),
+        ("partner_cycle", 0.16, ("partner", "webinar", "paid_search")),
+        ("outbound_sourced", 0.16, ("outbound", "webinar", "events")),
+        ("social_to_webinar", 0.14, ("paid_social", "webinar", "outbound")),
+        ("content_to_search", 0.10, ("organic_search", "webinar", "paid_search")),
+        ("single_touch_event", 0.08, ("events",)),
+        ("unattributed_direct", 0.06, ("direct", "direct")),
+        ("stale_only", 0.06, ("organic_search", "paid_social")),
+        ("no_touch", 0.06, ()),
+    ),
 }
 OPEN_STAGES = ("Qualification", "Discovery", "Proposal", "Negotiation")
+
+
+def _choice_segment(rng: Random) -> str:
+    pick = rng.random()
+    cumulative = 0.0
+    for name, weight in SEGMENT_WEIGHTS:
+        cumulative += weight
+        if pick <= cumulative:
+            return name
+    return SEGMENT_WEIGHTS[-1][0]
 
 
 def _choice_weighted(rng: Random, items: tuple[tuple[str, float, tuple[str, ...]], ...]) -> tuple[str, tuple[str, ...]]:
@@ -170,7 +201,7 @@ def generate_dataset(config: dict[str, Any], data_dir: Path) -> dict[str, int]:
 
     for i in range(1, n_accounts + 1):
         account_id = f"A{i:04d}"
-        segment = rng.choice(SEGMENTS)
+        segment = _choice_segment(rng)
         segment_by_account[account_id] = segment
         accounts.append(
             {
@@ -179,7 +210,7 @@ def generate_dataset(config: dict[str, Any], data_dir: Path) -> dict[str, int]:
                 "industry": rng.choice(INDUSTRIES),
                 "segment": segment,
                 "region": rng.choice(REGIONS),
-                "employee_count": {"Commercial": 180, "Mid-Market": 860, "Enterprise": 4200}[segment],
+                "employee_count": {"SMB": 85, "Mid-Market": 860, "Enterprise": 4200}[segment],
             }
         )
         n_contacts = rng.randint(min_contacts, max_contacts)
@@ -222,8 +253,9 @@ def generate_dataset(config: dict[str, Any], data_dir: Path) -> dict[str, int]:
     for i in range(1, n_opps + 1):
         account_id = account_ids[(i - 1) % len(account_ids)]
         segment = segment_by_account[account_id]
-        created_at = as_of - timedelta(days=rng.randint(25, 340), hours=rng.randint(8, 17), minutes=rng.choice((0, 15, 30, 45)))
-        journey_name, journey_channels = _choice_weighted(rng, JOURNEYS)
+        # Spread opportunity creation across 14 synthetic months.
+        created_at = as_of - timedelta(days=rng.randint(10, 430), hours=rng.randint(8, 17), minutes=rng.choice((0, 15, 30, 45)))
+        journey_name, journey_channels = _choice_weighted(rng, SEGMENT_JOURNEYS[segment])
         first_channel = journey_channels[0] if journey_channels else "direct"
         amount = float(rng.choice(SEGMENT_AMOUNT[segment]))
         if rng.random() < 0.64:
