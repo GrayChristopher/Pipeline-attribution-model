@@ -1,0 +1,11 @@
+touch_type,priority
+form_fill,10
+paid_search,20
+webinar,30
+events,40
+partner,50
+outbound_sdr,60
+paid_social,70
+organic,80
+direct,90
+sales_email,100

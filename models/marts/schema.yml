@@ -1,0 +1,61 @@
+version: 2
+
+models:
+  - name: mart_opp_attribution
+    description: Default-lookback opportunity attribution. One row per opportunity.
+    columns:
+      - name: opportunity_id
+        tests: [unique, not_null]
+      - name: amount
+        tests: [not_null]
+      - name: first_touch_channel
+        tests: [not_null]
+      - name: last_touch_channel
+        tests: [not_null]
+      - name: segment
+        tests:
+          - accepted_values:
+              arguments:
+                values: ["SMB", "Mid-Market", "Enterprise", "Unknown"]
+  - name: mart_opp_attribution_lookback
+    description: Opportunity attribution for every precomputed lookback window.
+    columns:
+      - name: opportunity_id
+        tests: [not_null]
+      - name: lookback_days
+        tests: [not_null]
+  - name: mart_channel_performance
+    description: Pipeline and closed-won revenue by channel under each model.
+    columns:
+      - name: model
+        tests:
+          - accepted_values:
+              arguments:
+                values: ["first_touch", "last_touch"]
+      - name: channel
+        tests: [not_null]
+  - name: mart_segment_performance
+    description: Channel credit broken out by account segment.
+    columns:
+      - name: segment
+        tests: [not_null]
+  - name: mart_monthly_pipeline
+    description: Monthly first-touch and last-touch pipeline by channel and segment.
+    columns:
+      - name: created_month
+        tests: [not_null]
+  - name: mart_campaign_performance
+    description: Campaign credit with the mapped channel.
+  - name: mart_channel_shift
+    description: First-touch versus last-touch pipeline shift by channel.
+  - name: mart_credit_reconciliation
+    description: Pipeline in versus attributed pipeline out.
+    columns:
+      - name: model
+        tests: [unique, not_null]
+  - name: mart_journey
+    description: Sample synthetic opportunity journey with first-touch and last-touch flags.
+  - name: mart_win_rate_first_touch
+    description: Closed win rate by first-touch channel.
+  - name: mart_velocity_first_touch
+    description: Days from first qualifying touch to opportunity creation.

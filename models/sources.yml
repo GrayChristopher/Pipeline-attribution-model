@@ -1,0 +1,17 @@
+version: 2
+
+sources:
+  - name: raw
+    description: Synthetic CRM and marketing extracts loaded by the Python orchestrator.
+    schema: main
+    tables:
+      - name: raw_accounts
+        description: Synthetic accounts with SMB, Mid-Market, and Enterprise segments.
+      - name: raw_contacts
+        description: Synthetic contacts, including a small orphan set for data-quality checks.
+      - name: raw_touches
+        description: Synthetic marketing touch log with messy UTM source and medium values.
+      - name: raw_opportunities
+        description: Synthetic opportunities with created timestamp, amount, stage, and close date.
+      - name: raw_contact_roles
+        description: Synthetic opportunity contact roles. Some opportunities intentionally have none.

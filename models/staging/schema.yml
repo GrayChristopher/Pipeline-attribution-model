@@ -1,0 +1,58 @@
+version: 2
+
+models:
+  - name: stg_accounts
+    description: Cleaned synthetic accounts.
+    columns:
+      - name: account_id
+        description: Account key.
+        tests: [unique, not_null]
+      - name: segment
+        description: SMB, Mid-Market, or Enterprise.
+        tests:
+          - accepted_values:
+              arguments:
+                values: ["SMB", "Mid-Market", "Enterprise"]
+  - name: stg_contacts
+    description: Cleaned synthetic contacts.
+    columns:
+      - name: contact_id
+        tests: [unique, not_null]
+  - name: stg_touches
+    description: Cleaned synthetic touch log. Raw UTM values are preserved.
+    columns:
+      - name: touch_id
+        tests: [unique, not_null]
+      - name: contact_id
+        tests: [not_null]
+      - name: touched_at
+        tests: [not_null]
+  - name: stg_opportunities
+    description: Cleaned synthetic opportunities.
+    columns:
+      - name: opportunity_id
+        tests: [unique, not_null]
+      - name: account_id
+        tests: [not_null]
+      - name: amount
+        tests: [not_null]
+      - name: created_at
+        tests: [not_null]
+  - name: stg_contact_roles
+    description: Opportunity contact roles.
+    columns:
+      - name: opportunity_id
+        tests:
+          - not_null
+          - relationships:
+              to: ref('stg_opportunities')
+              field: opportunity_id
+      - name: contact_id
+        tests: [not_null]
+  - name: stg_channel_map
+    description: Governed source and medium rules mapped to channel and sub-channel.
+    columns:
+      - name: channel
+        tests: [not_null]
+      - name: subchannel
+        tests: [not_null]

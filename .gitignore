@@ -9,4 +9,9 @@ htmlcov/
 venv/
 .env
 output/
+target/
+dbt_packages/
+logs/
+warehouse/
+.user.yml
 .DS_Store

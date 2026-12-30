@@ -18,5 +18,5 @@ jobs:
         run: python -m ruff check .
       - name: Run unit tests with coverage
         run: python -m pytest --cov=attribution_engine --cov-report=term-missing --cov-fail-under=90
-      - name: Run pipeline on synthetic sample data
+      - name: Build the dbt project and dashboard
         run: python -m attribution_engine run

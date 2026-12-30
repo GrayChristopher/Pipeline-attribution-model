@@ -21,6 +21,8 @@ def test_sql_layers_execute(tiny_config):
     con, executed = _run(tiny_config)
     assert any(name.startswith("staging/") for name in executed)
     assert any(name.startswith("marts/") for name in executed)
+    months = fetch_dicts(con, "SELECT count(DISTINCT created_month) AS n FROM mart_opp_attribution")
+    assert months[0]["n"] >= 1
     con.close()
 
 

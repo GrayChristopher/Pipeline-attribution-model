@@ -1,0 +1,53 @@
+version: 2
+
+models:
+  - name: int_touches_normalized
+    description: Touches after UTM normalization and channel mapping.
+    columns:
+      - name: touch_id
+        tests: [unique, not_null]
+      - name: channel
+        tests: [not_null]
+      - name: mapping_status
+        tests:
+          - accepted_values:
+              arguments:
+                values: ["source_medium", "medium", "source", "unmapped"]
+  - name: int_opp_contacts
+    description: Contacts eligible to contribute touches to an opportunity.
+    columns:
+      - name: opportunity_id
+        tests:
+          - not_null
+          - relationships:
+              to: ref('stg_opportunities')
+              field: opportunity_id
+      - name: membership_source
+        tests:
+          - accepted_values:
+              arguments:
+                values: ["contact_role", "account_fallback"]
+  - name: int_qualifying_touches
+    description: Touches inside a lookback window and strictly before opportunity creation.
+    columns:
+      - name: lookback_days
+        tests:
+          - accepted_values:
+              arguments:
+                values: [30, 60, 90, 180]
+      - name: opportunity_id
+        tests: [not_null]
+      - name: touch_id
+        tests: [not_null]
+  - name: int_opp_attribution
+    description: First-touch and last-touch assignment for every opportunity and lookback window.
+    columns:
+      - name: opportunity_id
+        tests: [not_null]
+      - name: lookback_days
+        tests: [not_null]
+      - name: segment
+        tests:
+          - accepted_values:
+              arguments:
+                values: ["SMB", "Mid-Market", "Enterprise", "Unknown"]

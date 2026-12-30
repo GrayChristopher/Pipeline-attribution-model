@@ -18,6 +18,9 @@ generate:
 run:
 	python -m attribution_engine run
 
+dbt:
+	dbt build --project-dir . --profiles-dir .
+
 dq:
 	python -m attribution_engine dq
 

@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "pipeline-attribution-model"
-version = "1.0.0"
-description = "Classic first-touch and last-touch B2B pipeline attribution in DuckDB"
+version = "1.1.0"
+description = "First-touch and last-touch pipeline attribution with a dbt project on DuckDB"
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
@@ -18,7 +18,7 @@ keywords = [
   "duckdb",
   "pipeline",
 ]
-dependencies = ["PyYAML>=6.0", "duckdb>=1.1"]
+dependencies = ["PyYAML>=6.0", "duckdb>=1.1", "dbt-core>=1.8", "dbt-duckdb>=1.8"]
 
 [project.urls]
 Homepage = "https://github.com/GrayChristopher/pipeline-attribution-model"
@@ -39,7 +39,7 @@ pythonpath = ["."]
 testpaths = ["tests"]
 
 [tool.ruff]
-line-length = 210
+line-length = 280
 target-version = "py310"
 
 [tool.ruff.lint]
