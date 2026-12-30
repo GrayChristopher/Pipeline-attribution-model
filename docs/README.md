@@ -1,9 +1,10 @@
 # Docs
 
-- `dashboard_hero.png`: definitions strip, KPI header, executive readout, and first-vs-last charts
+- `dashboard_hero.png`: dashboard at the default 90-day lookback
 - `dashboard_full.png`: full synthetic dashboard page
-- `dashboard_charts.png`: channel shift, win rate, lookback sensitivity, and quality
-- `methodology.md`: CMO and CFO attribution methodology
+- `dashboard_enterprise.png`: same dashboard filtered to Enterprise
+- `journey.png`: sample synthetic opportunity journey
+- `methodology.md`: definitions, segments, and the dbt layout
 - `model_definitions.md`: short rule card
 - `production_mapping.md`: Salesforce, HubSpot, and Marketo mapping
 - `dq_report.md`: synthetic data-quality snapshot
