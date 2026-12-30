@@ -1,0 +1,9 @@
+contact_id,touched_at,raw_channel,campaign,touch_type,duplicate_count,touch_ids
+C00015,2026-08-16 06:10:00,organic,Organic Demo Request,organic,2,"T000012,T003389"
+C00015,2026-08-25 05:50:00,outbound,Expansion Outbound,outbound_sdr,2,"T000013,T003390"
+C00015,2026-08-02 09:30:00,events,Regional Field Dinner,events,2,"T000011,T003388"
+C00018,2026-02-12 22:30:00,paid_social,LinkedIn ABM Midmarket,paid_social,2,"T000017,T003394"
+C00019,2025-12-09 06:30:00,organic,Organic Demo Request,organic,2,"T000014,T003391"
+C00017,2025-12-15 01:30:00,webinar,Ops Leaders Roundtable,webinar,2,"T000015,T003392"
+C00018,2025-11-08 02:30:00,paid_search,Competitor Conquest Search,paid_search,2,"T000016,T003393"
+C00018,2026-02-21 05:30:00,email,Attribution Workshop Live,webinar,2,"T000018,T003395"

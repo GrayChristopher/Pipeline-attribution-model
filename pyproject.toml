@@ -1,0 +1,50 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pipeline-attribution-model"
+version = "1.0.0"
+description = "Classic first-touch and last-touch B2B pipeline attribution in DuckDB"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Christopher Gray" }]
+keywords = [
+  "marketing-operations",
+  "revops",
+  "attribution",
+  "demand-generation",
+  "duckdb",
+  "pipeline",
+]
+dependencies = ["PyYAML>=6.0", "duckdb>=1.1"]
+
+[project.urls]
+Homepage = "https://github.com/GrayChristopher/pipeline-attribution-model"
+Repository = "https://github.com/GrayChristopher/pipeline-attribution-model"
+Issues = "https://github.com/GrayChristopher/pipeline-attribution-model/issues"
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "pytest-cov>=5.0", "ruff>=0.6"]
+
+[project.scripts]
+pipeline-attribution = "attribution_engine.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["attribution_engine*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 210
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W"]
+
+[tool.coverage.run]
+source = ["attribution_engine"]
+omit = ["attribution_engine/__main__.py"]

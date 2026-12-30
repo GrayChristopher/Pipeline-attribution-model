@@ -1,0 +1,55 @@
+# Pipeline Attribution Model
+# All figures produced from this config are synthetic.
+
+seed: 2038
+as_of: "2026-12-15"
+
+generation:
+  accounts: 96
+  opportunities: 420
+  min_contacts_per_account: 3
+  max_contacts_per_account: 8
+
+attribution:
+  lookback_days: 90
+  # Default 90 days covers most mid-market cycles and the late enterprise window
+  # without pulling year-old awareness into sourced-pipeline credit.
+  sensitivity_lookbacks: [30, 60, 90, 180]
+  # First touch: earliest qualifying touch inside the lookback window.
+  # Last touch: last qualifying touch strictly before opportunity creation.
+  window_end: opportunity_created_at
+  last_touch_must_precede_opportunity: true
+  unattributed_label: Unattributed
+  fallback_to_account_contacts: true
+  exclude_channels:
+    - direct
+  exclude_touch_types:
+    - sales_email
+  # Lower number wins a same-timestamp tie.
+  touch_priority:
+    form_fill: 10
+    paid_search: 20
+    webinar: 30
+    events: 40
+    partner: 50
+    outbound_sdr: 60
+    paid_social: 70
+    organic: 80
+    direct: 90
+    sales_email: 100
+
+closed_won_stages:
+  - Closed Won
+closed_lost_stages:
+  - Closed Lost
+open_stages:
+  - Qualification
+  - Discovery
+  - Proposal
+  - Negotiation
+
+paths:
+  data_dir: data
+  output_dir: examples
+  sql_dir: sql
+  channel_mapping: config/channel_mapping.yaml

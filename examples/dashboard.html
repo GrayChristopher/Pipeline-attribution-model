@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pipeline Attribution Model</title>
+  <style>
+    :root {
+      --ink: #16324f;
+      --muted: #5b6b7c;
+      --line: #d7e0ea;
+      --bg: #f4f7fb;
+      --card: #ffffff;
+      --accent: #1f8a70;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+      color: var(--ink);
+      background: var(--bg);
+    }
+    header {
+      background: #16324f;
+      color: white;
+      padding: 28px 36px 18px;
+    }
+    header h1 { margin: 0 0 8px; font-size: 28px; font-weight: 650; }
+    header p { margin: 0; color: #d5e2ef; max-width: 860px; line-height: 1.45; }
+    .defs {
+      background: #1d4063;
+      color: #e7eef6;
+      padding: 10px 36px 14px;
+      font-size: 13px;
+      line-height: 1.45;
+    }
+    .banner {
+      background: #fff6e8;
+      color: #7a4b00;
+      padding: 10px 36px;
+      font-size: 14px;
+      border-bottom: 1px solid #f0d7b0;
+    }
+    main { padding: 24px 36px 48px; }
+    .kpis {
+      display: grid;
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+    .kpi {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 14px 16px;
+      min-height: 108px;
+    }
+    .kpi-label { color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: 0.04em; white-space: nowrap; }
+    .kpi-value { font-size: 22px; font-weight: 700; margin-top: 6px; }
+    .kpi-sub { color: var(--muted); font-size: 12px; margin-top: 4px; }
+    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 18px 18px 12px;
+      margin-bottom: 16px;
+    }
+    h2 { margin: 0 0 8px; font-size: 18px; }
+    h3 { margin: 16px 0 8px; font-size: 15px; }
+    .chart-note { margin: 0 0 12px; color: var(--muted); font-size: 13px; }
+    .readout li { margin: 0 0 8px; line-height: 1.45; }
+    .bar-row { display: grid; grid-template-columns: 168px 1fr 100px; gap: 10px; align-items: center; margin: 8px 0; }
+    .bar-label { font-size: 13px; }
+    .bar-track { background: #edf2f7; border-radius: 999px; height: 12px; overflow: hidden; }
+    .bar-fill { height: 12px; border-radius: 999px; }
+    .bar-fill.gain { background: #1f8a70; }
+    .bar-fill.loss { background: #b23a48; }
+    .bar-fill.default-bar { outline: 2px solid #16324f; }
+    .bar-value { text-align: right; font-variant-numeric: tabular-nums; font-size: 13px; }
+    .div-row, .div-axis { display: grid; grid-template-columns: 168px 1fr 88px; gap: 10px; align-items: center; margin: 8px 0; }
+    .div-track { display: grid; grid-template-columns: 1fr 2px 1fr; align-items: center; height: 16px; }
+    .div-left { display: flex; justify-content: flex-end; height: 12px; }
+    .div-right { display: flex; justify-content: flex-start; height: 12px; }
+    .div-left .bar-fill, .div-right .bar-fill { height: 12px; }
+    .div-zero { width: 2px; height: 16px; background: #16324f; }
+    .div-axis-scale { display: flex; justify-content: space-between; color: var(--muted); font-size: 12px; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    th, td { border-bottom: 1px solid var(--line); padding: 8px 6px; text-align: left; }
+    th { color: var(--muted); font-weight: 600; }
+    .default-col { background: #eef6f3; font-weight: 650; }
+    footer { padding: 0 36px 32px; color: var(--muted); font-size: 13px; }
+    @media (max-width: 1100px) {
+      .kpis, .grid { grid-template-columns: 1fr 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Pipeline Attribution Model</h1>
+    <p>Classic first-touch and last-touch credit for B2B pipeline. Last touch is the last qualifying marketing touch before opportunity creation.</p>
+  </header>
+  <div class="defs">First touch: earliest qualifying touch within the lookback. Last touch: last qualifying touch before opp creation. Lookback: 90 days.</div>
+  <div class="banner">All figures on this dashboard are synthetic. They are generated from a fixed seed and are not real business results.</div>
+  <main>
+    <section class="kpis"><div class='kpi'><div class='kpi-label'>Opportunities</div><div class='kpi-value'>420</div><div class='kpi-sub'>Synthetic opportunity count</div></div><div class='kpi'><div class='kpi-label'>Created pipeline</div><div class='kpi-value'>$30.3M</div><div class='kpi-sub'>Full dollars in the tables</div></div><div class='kpi'><div class='kpi-label'>Closed-won revenue</div><div class='kpi-value'>$5.1M</div><div class='kpi-sub'>Full dollars in the tables</div></div><div class='kpi'><div class='kpi-label'>Unattributed opps</div><div class='kpi-value'>24</div><div class='kpi-sub'>No qualifying touch</div></div><div class='kpi'><div class='kpi-label'>Channel agreement</div><div class='kpi-value'>30.0%</div><div class='kpi-sub'>Same channel, both models</div></div><div class='kpi'><div class='kpi-label'>Avg days to opp</div><div class='kpi-value'>64.8</div><div class='kpi-sub'>First qualifying touch to create</div></div></section>
+    <section class="card readout">
+      <h2>Executive readout</h2>
+      <p class="chart-note">These sentences are computed from the synthetic marts on this run. They are not real business results.</p>
+      <ol><li>Organic Search sources the most first-touch pipeline at $8,440,000 and loses $5,466,000 of credit under last touch.</li><li>Paid Search is the top closer by last-touch closed-won revenue at $1,623,000, and it has the lowest first-touch win rate at 19.0% on 58 closed opportunities.</li><li>Only 30.0% of opportunities agree on channel across models (126 of 420), so channel budget decisions should not rest on one model.</li><li>Credit reconciles on this synthetic book: $30,273,000 of created pipeline and $5,142,000 of closed-won revenue are fully assigned under both models, including 24 Unattributed opportunities.</li></ol>
+    </section>
+    <div class="grid">
+      <section class='card'><h2>First-touch pipeline by channel</h2><p class='chart-note'>Synthetic pipeline dollars. Bar length is scaled to the largest channel in this chart.</p><div class='bar-row'><div class='bar-label'>Organic Search</div><div class='bar-track'><div class='bar-fill' style='width:100.0%;background:#1f8a70'></div></div><div class='bar-value'>$8,440,000</div></div><div class='bar-row'><div class='bar-label'>Paid Search</div><div class='bar-track'><div class='bar-fill' style='width:77.2%;background:#1d4e89'></div></div><div class='bar-value'>$6,516,000</div></div><div class='bar-row'><div class='bar-label'>Webinar</div><div class='bar-track'><div class='bar-fill' style='width:54.9%;background:#c47b17'></div></div><div class='bar-value'>$4,635,000</div></div><div class='bar-row'><div class='bar-label'>Paid Social</div><div class='bar-track'><div class='bar-fill' style='width:48.0%;background:#5b4b8a'></div></div><div class='bar-value'>$4,053,000</div></div><div class='bar-row'><div class='bar-label'>Unattributed</div><div class='bar-track'><div class='bar-fill' style='width:30.4%;background:#6b7280'></div></div><div class='bar-value'>$2,565,000</div></div><div class='bar-row'><div class='bar-label'>Events</div><div class='bar-track'><div class='bar-fill' style='width:20.9%;background:#b23a48'></div></div><div class='bar-value'>$1,763,000</div></div><div class='bar-row'><div class='bar-label'>Unmapped source (DQ)</div><div class='bar-track'><div class='bar-fill' style='width:12.9%;background:#9a3412'></div></div><div class='bar-value'>$1,090,000</div></div><div class='bar-row'><div class='bar-label'>Outbound</div><div class='bar-track'><div class='bar-fill' style='width:9.2%;background:#0f6c8c'></div></div><div class='bar-value'>$779,000</div></div><div class='bar-row'><div class='bar-label'>Partner</div><div class='bar-track'><div class='bar-fill' style='width:5.1%;background:#3d6b35'></div></div><div class='bar-value'>$432,000</div></div></section>
+      <section class='card'><h2>Last-touch pipeline by channel</h2><p class='chart-note'>Synthetic pipeline dollars. Bar length is scaled to the largest channel in this chart.</p><div class='bar-row'><div class='bar-label'>Paid Search</div><div class='bar-track'><div class='bar-fill' style='width:100.0%;background:#1d4e89'></div></div><div class='bar-value'>$11,086,000</div></div><div class='bar-row'><div class='bar-label'>Webinar</div><div class='bar-track'><div class='bar-fill' style='width:59.8%;background:#c47b17'></div></div><div class='bar-value'>$6,630,000</div></div><div class='bar-row'><div class='bar-label'>Organic Search</div><div class='bar-track'><div class='bar-fill' style='width:26.8%;background:#1f8a70'></div></div><div class='bar-value'>$2,974,000</div></div><div class='bar-row'><div class='bar-label'>Unattributed</div><div class='bar-track'><div class='bar-fill' style='width:23.1%;background:#6b7280'></div></div><div class='bar-value'>$2,565,000</div></div><div class='bar-row'><div class='bar-label'>Paid Social</div><div class='bar-track'><div class='bar-fill' style='width:21.6%;background:#5b4b8a'></div></div><div class='bar-value'>$2,398,000</div></div><div class='bar-row'><div class='bar-label'>Unmapped source (DQ)</div><div class='bar-track'><div class='bar-fill' style='width:16.5%;background:#9a3412'></div></div><div class='bar-value'>$1,827,000</div></div><div class='bar-row'><div class='bar-label'>Outbound</div><div class='bar-track'><div class='bar-fill' style='width:12.7%;background:#0f6c8c'></div></div><div class='bar-value'>$1,409,000</div></div><div class='bar-row'><div class='bar-label'>Events</div><div class='bar-track'><div class='bar-fill' style='width:10.9%;background:#b23a48'></div></div><div class='bar-value'>$1,204,000</div></div><div class='bar-row'><div class='bar-label'>Partner</div><div class='bar-track'><div class='bar-fill' style='width:2.0%;background:#3d6b35'></div></div><div class='bar-value'>$180,000</div></div></section>
+    </div>
+    <section class='card'><h2>First vs last pipeline shift</h2><p class='chart-note'>Diverging bars centered on zero. Negative values, in red, lose credit under last touch. Positive values, in green, gain credit under last touch. Axis labels are synthetic pipeline shift in $M.</p><div class='div-axis'><div></div><div class='div-axis-scale'><span>-$5.5M</span><span>-$2.7M</span><span>$0M</span><span>+$2.7M</span><span>+$5.5M</span></div><div></div></div><div class='div-row'><div class='bar-label'>Organic Search</div><div class='div-track'><div class='div-left'><div class='bar-fill loss' style='width:100.0%'></div></div><div class='div-zero'></div><div class='div-right'></div></div><div class='bar-value'>-$5.5M</div></div><div class='div-row'><div class='bar-label'>Paid Social</div><div class='div-track'><div class='div-left'><div class='bar-fill loss' style='width:30.3%'></div></div><div class='div-zero'></div><div class='div-right'></div></div><div class='bar-value'>-$1.7M</div></div><div class='div-row'><div class='bar-label'>Events</div><div class='div-track'><div class='div-left'><div class='bar-fill loss' style='width:10.2%'></div></div><div class='div-zero'></div><div class='div-right'></div></div><div class='bar-value'>-$0.6M</div></div><div class='div-row'><div class='bar-label'>Partner</div><div class='div-track'><div class='div-left'><div class='bar-fill loss' style='width:4.6%'></div></div><div class='div-zero'></div><div class='div-right'></div></div><div class='bar-value'>-$0.3M</div></div><div class='div-row'><div class='bar-label'>Unattributed</div><div class='div-track'><div class='div-left'></div><div class='div-zero'></div><div class='div-right'></div></div><div class='bar-value'>$0.0M</div></div><div class='div-row'><div class='bar-label'>Outbound</div><div class='div-track'><div class='div-left'></div><div class='div-zero'></div><div class='div-right'><div class='bar-fill gain' style='width:11.5%'></div></div></div><div class='bar-value'>$0.6M</div></div><div class='div-row'><div class='bar-label'>Unmapped source (DQ)</div><div class='div-track'><div class='div-left'></div><div class='div-zero'></div><div class='div-right'><div class='bar-fill gain' style='width:13.5%'></div></div></div><div class='bar-value'>$0.7M</div></div><div class='div-row'><div class='bar-label'>Webinar</div><div class='div-track'><div class='div-left'></div><div class='div-zero'></div><div class='div-right'><div class='bar-fill gain' style='width:36.5%'></div></div></div><div class='bar-value'>$2.0M</div></div><div class='div-row'><div class='bar-label'>Paid Search</div><div class='div-track'><div class='div-left'></div><div class='div-zero'></div><div class='div-right'><div class='bar-fill gain' style='width:83.6%'></div></div></div><div class='bar-value'>$4.6M</div></div></section>
+    <section class="card">
+      <h2>Credit reconciliation</h2>
+      <p class="chart-note">Each model assigns 100 percent of opportunity amount to one channel, including Unattributed. Pipeline in must equal attributed pipeline out.</p>
+      <table><thead><tr><th>Model</th><th>Opps in</th><th>Opps out</th><th>Pipeline in</th><th>Pipeline out</th><th>Delta</th><th>Reconciled</th></tr></thead><tbody><tr><td>first_touch</td><td>420</td><td>420</td><td>$30,273,000</td><td>$30,273,000</td><td>$0</td><td>Yes</td></tr><tr><td>last_touch</td><td>420</td><td>420</td><td>$30,273,000</td><td>$30,273,000</td><td>$0</td><td>Yes</td></tr></tbody></table>
+    </section>
+    <section class="card">
+      <h2>Channel shift table</h2>
+      <p class="chart-note">Where first-touch and last-touch disagree, and by how much. Synthetic dollars.</p>
+      <table><thead><tr><th>Channel</th><th>First opps</th><th>Last opps</th><th>Opp shift</th><th>First pipeline</th><th>Last pipeline</th><th>Pipeline shift</th></tr></thead><tbody><tr><td>Organic Search</td><td>116</td><td>41</td><td>-75</td><td>$8,440,000</td><td>$2,974,000</td><td>-$5,466,000</td></tr><tr><td>Paid Social</td><td>53</td><td>28</td><td>-25</td><td>$4,053,000</td><td>$2,398,000</td><td>-$1,655,000</td></tr><tr><td>Events</td><td>23</td><td>13</td><td>-10</td><td>$1,763,000</td><td>$1,204,000</td><td>-$559,000</td></tr><tr><td>Partner</td><td>10</td><td>1</td><td>-9</td><td>$432,000</td><td>$180,000</td><td>-$252,000</td></tr><tr><td>Unattributed</td><td>24</td><td>24</td><td>0</td><td>$2,565,000</td><td>$2,565,000</td><td>$0</td></tr><tr><td>Outbound</td><td>16</td><td>27</td><td>11</td><td>$779,000</td><td>$1,409,000</td><td>$630,000</td></tr><tr><td>Unmapped source (DQ)</td><td>20</td><td>21</td><td>1</td><td>$1,090,000</td><td>$1,827,000</td><td>$737,000</td></tr><tr><td>Webinar</td><td>72</td><td>102</td><td>30</td><td>$4,635,000</td><td>$6,630,000</td><td>$1,995,000</td></tr><tr><td>Paid Search</td><td>86</td><td>163</td><td>77</td><td>$6,516,000</td><td>$11,086,000</td><td>$4,570,000</td></tr></tbody></table>
+    </section>
+    <div class="grid">
+      <section class="card">
+        <h2>Win rate by first-touch channel</h2>
+        <p class="chart-note">Closed-won divided by closed opportunities. Synthetic outcomes.</p>
+        <table><thead><tr><th>Channel</th><th>Opps</th><th>Closed</th><th>Won</th><th>Win rate</th><th>Closed-won</th></tr></thead><tbody><tr><td>Partner</td><td>10</td><td>7</td><td>3</td><td>42.9%</td><td>$204,000</td></tr><tr><td>Unmapped source (DQ)</td><td>20</td><td>12</td><td>5</td><td>41.7%</td><td>$138,000</td></tr><tr><td>Outbound</td><td>16</td><td>13</td><td>4</td><td>30.8%</td><td>$216,000</td></tr><tr><td>Events</td><td>23</td><td>14</td><td>4</td><td>28.6%</td><td>$360,000</td></tr><tr><td>Unattributed</td><td>24</td><td>18</td><td>5</td><td>27.8%</td><td>$492,000</td></tr><tr><td>Webinar</td><td>72</td><td>47</td><td>12</td><td>25.5%</td><td>$868,000</td></tr><tr><td>Organic Search</td><td>116</td><td>78</td><td>19</td><td>24.4%</td><td>$1,605,000</td></tr><tr><td>Paid Social</td><td>53</td><td>31</td><td>7</td><td>22.6%</td><td>$641,000</td></tr><tr><td>Paid Search</td><td>86</td><td>58</td><td>11</td><td>19.0%</td><td>$618,000</td></tr></tbody></table>
+      </section>
+      <section class="card">
+        <h2>Days from first touch to opportunity</h2>
+        <p class="chart-note">Average and median days on attributed synthetic opportunities.</p>
+        <table><thead><tr><th>Channel</th><th>Opps</th><th>Avg days</th><th>Median days</th></tr></thead><tbody><tr><td>Partner</td><td>10</td><td>44.1</td><td>36.0</td></tr><tr><td>Events</td><td>23</td><td>47.1</td><td>51.0</td></tr><tr><td>Outbound</td><td>16</td><td>55.8</td><td>52.5</td></tr><tr><td>Paid Social</td><td>53</td><td>63.9</td><td>69.0</td></tr><tr><td>Unmapped source (DQ)</td><td>20</td><td>64.2</td><td>72.5</td></tr><tr><td>Organic Search</td><td>116</td><td>66.2</td><td>74.0</td></tr><tr><td>Paid Search</td><td>86</td><td>67.3</td><td>79.5</td></tr><tr><td>Webinar</td><td>72</td><td>71.0</td><td>77.0</td></tr></tbody></table>
+      </section>
+    </div>
+    <section class="card">
+      <h2>Lookback sensitivity, first-touch pipeline share</h2>
+      <p class="chart-note">Default lookback is 90 days and is highlighted. Each cell is the synthetic share of created pipeline.</p>
+      <table><thead><tr><th>Channel</th><th>30 days</th><th>60 days</th><th class='default-col'>90 days</th><th>180 days</th></tr></thead><tbody><tr><td>Unattributed</td><td>39.6%</td><td>20.6%</td><td class='default-col'>8.5%</td><td>2.0%</td></tr><tr><td>Events</td><td>3.5%</td><td>6.5%</td><td class='default-col'>5.8%</td><td>4.4%</td></tr><tr><td>Organic Search</td><td>12.7%</td><td>18.9%</td><td class='default-col'>27.9%</td><td>22.6%</td></tr><tr><td>Outbound</td><td>2.6%</td><td>3.5%</td><td class='default-col'>2.6%</td><td>6.3%</td></tr><tr><td>Paid Search</td><td>20.4%</td><td>17.9%</td><td class='default-col'>21.5%</td><td>24.0%</td></tr><tr><td>Paid Social</td><td>5.7%</td><td>12.3%</td><td class='default-col'>13.4%</td><td>20.7%</td></tr><tr><td>Partner</td><td>1.4%</td><td>2.0%</td><td class='default-col'>1.4%</td><td>4.4%</td></tr><tr><td>Unmapped source (DQ)</td><td>4.7%</td><td>3.9%</td><td class='default-col'>3.6%</td><td>4.2%</td></tr><tr><td>Webinar</td><td>9.3%</td><td>14.4%</td><td class='default-col'>15.3%</td><td>11.3%</td></tr><tr><td>Unattributed opps</td><td>113</td><td>54</td><td class='default-col'>24</td><td>9</td></tr></tbody></table>
+      <h3>Unattributed pipeline share by lookback</h3><p class='chart-note'>Synthetic share of created pipeline with no qualifying touch. The default 90-day bar is marked.</p><div class='bar-row'><div class='bar-label'>30 days</div><div class='bar-track'><div class='bar-fill' style='width:100.0%;background:#6b7280'></div></div><div class='bar-value'>39.6%</div></div><div class='bar-row'><div class='bar-label'>60 days</div><div class='bar-track'><div class='bar-fill' style='width:51.9%;background:#6b7280'></div></div><div class='bar-value'>20.6%</div></div><div class='bar-row'><div class='bar-label'>90 days</div><div class='bar-track'><div class='bar-fill default-bar' style='width:21.4%;background:#6b7280'></div></div><div class='bar-value'>8.5%</div></div><div class='bar-row'><div class='bar-label'>180 days</div><div class='bar-track'><div class='bar-fill' style='width:5.2%;background:#6b7280'></div></div><div class='bar-value'>2.0%</div></div>
+    </section>
+    <section class="card">
+      <h2>Data quality summary</h2>
+      <p class="chart-note">143 of 3400 synthetic touches are Unmapped source (DQ), or 4.2%. The mapping table is the fix: add the raw source and medium, then rerun.</p>
+      <table><thead><tr><th>Check</th><th>Issue count</th></tr></thead><tbody><tr><td>Duplicate touch groups</td><td>8</td></tr><tr><td>Missing campaign or source</td><td>86</td></tr><tr><td>Orphan contacts</td><td>11</td></tr><tr><td>Touches after opportunity creation</td><td>1650</td></tr><tr><td>Unmapped source (DQ)</td><td>143</td></tr></tbody></table>
+    </section>
+  </main>
+  <footer>Pipeline Attribution Model v1.0.0. First-touch and last-touch only. Multi-touch models are on the roadmap.</footer>
+</body>
+</html>

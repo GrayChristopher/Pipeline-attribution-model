@@ -1,0 +1,130 @@
+# UTM and source normalization
+# Raw source and medium values are messy on purpose. The model maps them
+# onto a governed channel and sub-channel. Unmapped values stay visible.
+
+source_aliases:
+  google: google
+  google.com: google
+  www.google.com: google
+  bing: bing
+  bing.com: bing
+  linkedin: linkedin
+  linkedin.com: linkedin
+  lnkd.in: linkedin
+  facebook: facebook
+  fb: facebook
+  meta: facebook
+  marketo: marketo
+  hs: hubspot
+  hubspot: hubspot
+  salesloft: salesloft
+  outreach: salesloft
+  events: events
+  eventbrite: events
+  partner: partner
+  partner-portal: partner
+  direct: direct
+  "(direct)": direct
+  "(none)": direct
+
+medium_aliases:
+  cpc: cpc
+  ppc: cpc
+  paidsearch: cpc
+  paid_search: cpc
+  organic: organic
+  seo: organic
+  paid_social: paid_social
+  paid-social: paid_social
+  paidsocial: paid_social
+  social_paid: paid_social
+  paid: paid_social
+  webinar: webinar
+  event: event
+  events: event
+  outbound: outbound
+  email: email
+  referral: referral
+  none: none
+  "(none)": none
+  direct: none
+
+rules:
+  - source: google
+    medium: cpc
+    channel: paid_search
+    subchannel: google_ads
+  - source: bing
+    medium: cpc
+    channel: paid_search
+    subchannel: microsoft_ads
+  - source: google
+    medium: organic
+    channel: organic_search
+    subchannel: google_organic
+  - source: bing
+    medium: organic
+    channel: organic_search
+    subchannel: bing_organic
+  - source: linkedin
+    medium: paid_social
+    channel: paid_social
+    subchannel: linkedin
+  - source: facebook
+    medium: paid_social
+    channel: paid_social
+    subchannel: meta
+  - medium: paid_social
+    channel: paid_social
+    subchannel: paid_social
+  - source: marketo
+    medium: webinar
+    channel: webinar
+    subchannel: marketo_webinar
+  - source: hubspot
+    medium: webinar
+    channel: webinar
+    subchannel: hubspot_webinar
+  - medium: webinar
+    channel: webinar
+    subchannel: webinar
+  - source: events
+    medium: event
+    channel: events
+    subchannel: field_event
+  - medium: event
+    channel: events
+    subchannel: field_event
+  - source: salesloft
+    medium: outbound
+    channel: outbound
+    subchannel: sdr_sequence
+  - source: salesloft
+    medium: email
+    channel: outbound
+    subchannel: sales_email
+  - source: partner
+    medium: referral
+    channel: partner
+    subchannel: partner_referral
+  - source: direct
+    medium: none
+    channel: direct
+    subchannel: type_in
+  - source: direct
+    channel: direct
+    subchannel: type_in
+
+canonical_channels:
+  - organic_search
+  - paid_search
+  - paid_social
+  - webinar
+  - events
+  - outbound
+  - partner
+  - direct
+  - unmapped
+
+unmapped_channel: unmapped
+unmapped_subchannel: unmapped

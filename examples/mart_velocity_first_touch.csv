@@ -1,0 +1,9 @@
+channel,attributed_opportunity_count,avg_days_first_touch_to_opp,median_days_first_touch_to_opp,min_days_first_touch_to_opp,max_days_first_touch_to_opp
+partner,10,44.1,36.0,17,85
+events,23,47.08695652173913,51.0,3,88
+outbound,16,55.75,52.5,24,87
+paid_social,53,63.924528301886795,69.0,8,90
+Unmapped source (DQ),20,64.2,72.5,10,89
+organic_search,116,66.15517241379311,74.0,4,90
+paid_search,86,67.31395348837209,79.5,7,90
+webinar,72,71.02777777777777,77.0,8,90

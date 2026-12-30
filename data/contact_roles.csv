@@ -1,0 +1,1067 @@
+opportunity_id,contact_id,role,is_primary
+O0002,C00011,Primary Contact,true
+O0002,C00006,Influencer,false
+O0002,C00007,Evaluator,false
+O0002,C00009,Evaluator,false
+O0003,C00014,Primary Contact,true
+O0003,C00013,Influencer,false
+O0003,C00016,Influencer,false
+O0003,C00015,Influencer,false
+O0004,C00019,Primary Contact,true
+O0004,C00017,Influencer,false
+O0005,C00023,Primary Contact,true
+O0005,C00024,Influencer,false
+O0006,C00030,Primary Contact,true
+O0006,C00029,Evaluator,false
+O0006,C00027,Economic Buyer,false
+O0007,C00033,Primary Contact,true
+O0007,C00034,Evaluator,false
+O0007,C00032,Influencer,false
+O0008,C00039,Primary Contact,true
+O0008,C00037,Evaluator,false
+O0008,C00036,Evaluator,false
+O0009,C00045,Primary Contact,true
+O0009,C00040,Economic Buyer,false
+O0010,C00051,Primary Contact,true
+O0010,C00047,Economic Buyer,false
+O0012,C00065,Primary Contact,true
+O0012,C00064,Economic Buyer,false
+O0014,C00070,Primary Contact,true
+O0014,C00072,Economic Buyer,false
+O0014,C00071,Influencer,false
+O0015,C00077,Primary Contact,true
+O0015,C00074,Evaluator,false
+O0016,C00082,Primary Contact,true
+O0016,C00081,Economic Buyer,false
+O0016,C00083,Evaluator,false
+O0017,C00084,Primary Contact,true
+O0017,C00085,Economic Buyer,false
+O0017,C00087,Evaluator,false
+O0017,C00086,Evaluator,false
+O0018,C00088,Primary Contact,true
+O0018,C00089,Evaluator,false
+O0019,C00094,Primary Contact,true
+O0019,C00093,Influencer,false
+O0019,C00095,Influencer,false
+O0020,C00100,Primary Contact,true
+O0020,C00102,Economic Buyer,false
+O0021,C00105,Primary Contact,true
+O0021,C00109,Economic Buyer,false
+O0021,C00107,Influencer,false
+O0022,C00114,Primary Contact,true
+O0022,C00112,Evaluator,false
+O0022,C00113,Evaluator,false
+O0022,C00111,Influencer,false
+O0023,C00115,Primary Contact,true
+O0023,C00117,Economic Buyer,false
+O0023,C00116,Evaluator,false
+O0024,C00120,Primary Contact,true
+O0024,C00119,Influencer,false
+O0025,C00124,Primary Contact,true
+O0025,C00121,Economic Buyer,false
+O0025,C00123,Evaluator,false
+O0026,C00128,Primary Contact,true
+O0026,C00127,Economic Buyer,false
+O0026,C00129,Influencer,false
+O0027,C00133,Primary Contact,true
+O0027,C00135,Economic Buyer,false
+O0027,C00132,Economic Buyer,false
+O0027,C00134,Economic Buyer,false
+O0028,C00142,Primary Contact,true
+O0028,C00139,Influencer,false
+O0028,C00136,Economic Buyer,false
+O0028,C00140,Economic Buyer,false
+O0029,C00146,Primary Contact,true
+O0029,C00143,Economic Buyer,false
+O0029,C00144,Evaluator,false
+O0029,C00147,Economic Buyer,false
+O0030,C00150,Primary Contact,true
+O0030,C00151,Influencer,false
+O0030,C00149,Economic Buyer,false
+O0030,C00148,Evaluator,false
+O0031,C00154,Primary Contact,true
+O0031,C00152,Influencer,false
+O0031,C00155,Economic Buyer,false
+O0034,C00173,Primary Contact,true
+O0034,C00171,Economic Buyer,false
+O0036,C00180,Primary Contact,true
+O0036,C00183,Economic Buyer,false
+O0037,C00189,Primary Contact,true
+O0037,C00186,Economic Buyer,false
+O0038,C00194,Primary Contact,true
+O0038,C00192,Influencer,false
+O0038,C00190,Evaluator,false
+O0038,C00195,Influencer,false
+O0039,C00198,Primary Contact,true
+O0039,C00200,Influencer,false
+O0039,C00201,Evaluator,false
+O0040,C00203,Primary Contact,true
+O0040,C00205,Economic Buyer,false
+O0040,C00206,Evaluator,false
+O0041,C00213,Primary Contact,true
+O0041,C00214,Influencer,false
+O0041,C00211,Evaluator,false
+O0043,C00223,Primary Contact,true
+O0043,C00224,Influencer,false
+O0043,C00219,Evaluator,false
+O0044,C00227,Primary Contact,true
+O0044,C00228,Influencer,false
+O0044,C00226,Evaluator,false
+O0045,C00229,Primary Contact,true
+O0045,C00230,Economic Buyer,false
+O0045,C00231,Influencer,false
+O0046,C00237,Primary Contact,true
+O0046,C00239,Influencer,false
+O0047,C00244,Primary Contact,true
+O0047,C00242,Evaluator,false
+O0048,C00247,Primary Contact,true
+O0048,C00249,Economic Buyer,false
+O0048,C00246,Evaluator,false
+O0048,C00250,Economic Buyer,false
+O0049,C00254,Primary Contact,true
+O0049,C00255,Evaluator,false
+O0049,C00253,Evaluator,false
+O0049,C00256,Influencer,false
+O0050,C00258,Primary Contact,true
+O0050,C00262,Economic Buyer,false
+O0051,C00267,Primary Contact,true
+O0051,C00270,Economic Buyer,false
+O0051,C00268,Influencer,false
+O0052,C00274,Primary Contact,true
+O0052,C00277,Evaluator,false
+O0054,C00289,Primary Contact,true
+O0054,C00288,Economic Buyer,false
+O0054,C00287,Evaluator,false
+O0054,C00286,Influencer,false
+O0055,C00291,Primary Contact,true
+O0055,C00295,Influencer,false
+O0056,C00303,Primary Contact,true
+O0056,C00301,Economic Buyer,false
+O0056,C00299,Economic Buyer,false
+O0056,C00298,Evaluator,false
+O0057,C00306,Primary Contact,true
+O0057,C00304,Influencer,false
+O0057,C00305,Evaluator,false
+O0058,C00308,Primary Contact,true
+O0058,C00314,Evaluator,false
+O0058,C00309,Influencer,false
+O0059,C00316,Primary Contact,true
+O0059,C00317,Evaluator,false
+O0059,C00321,Evaluator,false
+O0059,C00318,Economic Buyer,false
+O0060,C00325,Primary Contact,true
+O0060,C00327,Influencer,false
+O0060,C00328,Influencer,false
+O0060,C00326,Influencer,false
+O0061,C00331,Primary Contact,true
+O0061,C00329,Influencer,false
+O0061,C00330,Economic Buyer,false
+O0062,C00336,Primary Contact,true
+O0062,C00335,Evaluator,false
+O0062,C00333,Influencer,false
+O0063,C00338,Primary Contact,true
+O0063,C00341,Economic Buyer,false
+O0065,C00349,Primary Contact,true
+O0065,C00350,Influencer,false
+O0065,C00351,Evaluator,false
+O0066,C00354,Primary Contact,true
+O0066,C00355,Influencer,false
+O0067,C00359,Primary Contact,true
+O0067,C00360,Influencer,false
+O0067,C00356,Economic Buyer,false
+O0067,C00357,Evaluator,false
+O0069,C00367,Primary Contact,true
+O0069,C00368,Evaluator,false
+O0070,C00374,Primary Contact,true
+O0070,C00372,Influencer,false
+O0070,C00371,Economic Buyer,false
+O0071,C00379,Primary Contact,true
+O0071,C00376,Evaluator,false
+O0071,C00381,Influencer,false
+O0072,C00385,Primary Contact,true
+O0072,C00384,Influencer,false
+O0072,C00383,Economic Buyer,false
+O0073,C00388,Primary Contact,true
+O0073,C00386,Economic Buyer,false
+O0073,C00387,Influencer,false
+O0073,C00389,Economic Buyer,false
+O0074,C00392,Primary Contact,true
+O0074,C00391,Influencer,false
+O0075,C00397,Primary Contact,true
+O0075,C00394,Economic Buyer,false
+O0075,C00395,Influencer,false
+O0075,C00393,Evaluator,false
+O0077,C00408,Primary Contact,true
+O0077,C00405,Economic Buyer,false
+O0077,C00406,Evaluator,false
+O0077,C00402,Influencer,false
+O0078,C00409,Primary Contact,true
+O0078,C00412,Economic Buyer,false
+O0079,C00417,Primary Contact,true
+O0079,C00416,Evaluator,false
+O0079,C00415,Influencer,false
+O0079,C00418,Economic Buyer,false
+O0080,C00425,Primary Contact,true
+O0080,C00424,Evaluator,false
+O0081,C00433,Primary Contact,true
+O0081,C00432,Influencer,false
+O0082,C00434,Primary Contact,true
+O0082,C00437,Evaluator,false
+O0082,C00435,Economic Buyer,false
+O0084,C00442,Primary Contact,true
+O0084,C00443,Influencer,false
+O0084,C00445,Influencer,false
+O0085,C00451,Primary Contact,true
+O0085,C00453,Influencer,false
+O0085,C00449,Evaluator,false
+O0085,C00450,Evaluator,false
+O0086,C00460,Primary Contact,true
+O0086,C00457,Influencer,false
+O0086,C00458,Influencer,false
+O0087,C00463,Primary Contact,true
+O0087,C00462,Evaluator,false
+O0088,C00470,Primary Contact,true
+O0088,C00469,Evaluator,false
+O0088,C00467,Evaluator,false
+O0089,C00472,Primary Contact,true
+O0089,C00475,Influencer,false
+O0089,C00473,Economic Buyer,false
+O0089,C00471,Evaluator,false
+O0091,C00482,Primary Contact,true
+O0091,C00483,Economic Buyer,false
+O0092,C00489,Primary Contact,true
+O0092,C00488,Evaluator,false
+O0092,C00485,Influencer,false
+O0092,C00490,Evaluator,false
+O0093,C00494,Primary Contact,true
+O0093,C00495,Influencer,false
+O0093,C00496,Economic Buyer,false
+O0094,C00500,Primary Contact,true
+O0094,C00505,Economic Buyer,false
+O0094,C00504,Evaluator,false
+O0095,C00508,Primary Contact,true
+O0095,C00509,Evaluator,false
+O0095,C00506,Evaluator,false
+O0095,C00510,Influencer,false
+O0096,C00518,Primary Contact,true
+O0096,C00515,Evaluator,false
+O0098,C00005,Primary Contact,true
+O0098,C00007,Evaluator,false
+O0099,C00015,Primary Contact,true
+O0099,C00016,Evaluator,false
+O0100,C00019,Primary Contact,true
+O0100,C00018,Economic Buyer,false
+O0100,C00020,Evaluator,false
+O0101,C00024,Primary Contact,true
+O0101,C00025,Economic Buyer,false
+O0101,C00023,Evaluator,false
+O0102,C00027,Primary Contact,true
+O0102,C00028,Economic Buyer,false
+O0103,C00034,Primary Contact,true
+O0103,C00033,Influencer,false
+O0104,C00038,Primary Contact,true
+O0104,C00037,Economic Buyer,false
+O0105,C00041,Primary Contact,true
+O0105,C00040,Economic Buyer,false
+O0106,C00051,Primary Contact,true
+O0106,C00047,Evaluator,false
+O0106,C00050,Evaluator,false
+O0106,C00048,Economic Buyer,false
+O0107,C00055,Primary Contact,true
+O0107,C00054,Influencer,false
+O0108,C00065,Primary Contact,true
+O0108,C00062,Influencer,false
+O0108,C00066,Evaluator,false
+O0108,C00063,Evaluator,false
+O0109,C00068,Primary Contact,true
+O0109,C00067,Influencer,false
+O0110,C00071,Primary Contact,true
+O0110,C00070,Evaluator,false
+O0111,C00073,Primary Contact,true
+O0111,C00075,Economic Buyer,false
+O0111,C00077,Economic Buyer,false
+O0111,C00080,Influencer,false
+O0112,C00082,Primary Contact,true
+O0112,C00083,Evaluator,false
+O0113,C00084,Primary Contact,true
+O0113,C00086,Influencer,false
+O0113,C00085,Evaluator,false
+O0114,C00088,Primary Contact,true
+O0114,C00089,Economic Buyer,false
+O0114,C00091,Evaluator,false
+O0116,C00098,Primary Contact,true
+O0116,C00099,Evaluator,false
+O0116,C00102,Influencer,false
+O0116,C00100,Evaluator,false
+O0117,C00104,Primary Contact,true
+O0117,C00105,Influencer,false
+O0118,C00114,Primary Contact,true
+O0118,C00112,Economic Buyer,false
+O0119,C00117,Primary Contact,true
+O0119,C00116,Evaluator,false
+O0121,C00123,Primary Contact,true
+O0121,C00122,Evaluator,false
+O0121,C00121,Influencer,false
+O0122,C00127,Primary Contact,true
+O0122,C00130,Influencer,false
+O0123,C00132,Primary Contact,true
+O0123,C00131,Economic Buyer,false
+O0123,C00135,Influencer,false
+O0123,C00133,Influencer,false
+O0124,C00140,Primary Contact,true
+O0124,C00141,Evaluator,false
+O0124,C00142,Evaluator,false
+O0125,C00145,Primary Contact,true
+O0125,C00146,Evaluator,false
+O0125,C00147,Economic Buyer,false
+O0126,C00150,Primary Contact,true
+O0126,C00151,Influencer,false
+O0126,C00149,Evaluator,false
+O0126,C00148,Evaluator,false
+O0127,C00153,Primary Contact,true
+O0127,C00155,Economic Buyer,false
+O0129,C00168,Primary Contact,true
+O0129,C00167,Influencer,false
+O0129,C00169,Evaluator,false
+O0129,C00165,Economic Buyer,false
+O0130,C00173,Primary Contact,true
+O0130,C00174,Economic Buyer,false
+O0130,C00171,Economic Buyer,false
+O0132,C00183,Primary Contact,true
+O0132,C00179,Evaluator,false
+O0133,C00185,Primary Contact,true
+O0133,C00186,Evaluator,false
+O0134,C00191,Primary Contact,true
+O0134,C00193,Economic Buyer,false
+O0135,C00197,Primary Contact,true
+O0135,C00200,Influencer,false
+O0135,C00198,Influencer,false
+O0135,C00199,Economic Buyer,false
+O0137,C00207,Primary Contact,true
+O0137,C00209,Economic Buyer,false
+O0137,C00212,Influencer,false
+O0139,C00224,Primary Contact,true
+O0139,C00223,Evaluator,false
+O0140,C00228,Primary Contact,true
+O0140,C00227,Evaluator,false
+O0140,C00226,Evaluator,false
+O0141,C00233,Primary Contact,true
+O0141,C00234,Evaluator,false
+O0141,C00230,Influencer,false
+O0141,C00231,Evaluator,false
+O0142,C00240,Primary Contact,true
+O0142,C00239,Influencer,false
+O0142,C00238,Influencer,false
+O0143,C00244,Primary Contact,true
+O0143,C00243,Economic Buyer,false
+O0144,C00248,Primary Contact,true
+O0144,C00251,Influencer,false
+O0145,C00257,Primary Contact,true
+O0145,C00253,Economic Buyer,false
+O0145,C00254,Economic Buyer,false
+O0147,C00270,Primary Contact,true
+O0147,C00266,Economic Buyer,false
+O0147,C00269,Evaluator,false
+O0148,C00277,Primary Contact,true
+O0148,C00276,Economic Buyer,false
+O0148,C00271,Influencer,false
+O0148,C00275,Evaluator,false
+O0149,C00284,Primary Contact,true
+O0149,C00282,Economic Buyer,false
+O0149,C00285,Evaluator,false
+O0149,C00283,Economic Buyer,false
+O0150,C00286,Primary Contact,true
+O0150,C00289,Economic Buyer,false
+O0151,C00293,Primary Contact,true
+O0151,C00294,Evaluator,false
+O0151,C00292,Evaluator,false
+O0151,C00296,Evaluator,false
+O0152,C00298,Primary Contact,true
+O0152,C00300,Influencer,false
+O0154,C00312,Primary Contact,true
+O0154,C00311,Evaluator,false
+O0154,C00308,Influencer,false
+O0155,C00318,Primary Contact,true
+O0155,C00319,Evaluator,false
+O0156,C00327,Primary Contact,true
+O0156,C00326,Economic Buyer,false
+O0156,C00325,Economic Buyer,false
+O0157,C00329,Primary Contact,true
+O0157,C00331,Economic Buyer,false
+O0157,C00330,Influencer,false
+O0158,C00332,Primary Contact,true
+O0158,C00334,Influencer,false
+O0158,C00336,Economic Buyer,false
+O0158,C00335,Economic Buyer,false
+O0159,C00341,Primary Contact,true
+O0159,C00339,Evaluator,false
+O0159,C00343,Influencer,false
+O0160,C00346,Primary Contact,true
+O0160,C00347,Evaluator,false
+O0160,C00345,Economic Buyer,false
+O0162,C00355,Primary Contact,true
+O0162,C00353,Influencer,false
+O0162,C00354,Influencer,false
+O0162,C00352,Evaluator,false
+O0163,C00357,Primary Contact,true
+O0163,C00360,Economic Buyer,false
+O0164,C00363,Primary Contact,true
+O0164,C00364,Economic Buyer,false
+O0164,C00362,Economic Buyer,false
+O0165,C00368,Primary Contact,true
+O0165,C00370,Influencer,false
+O0167,C00375,Primary Contact,true
+O0167,C00377,Influencer,false
+O0168,C00383,Primary Contact,true
+O0168,C00384,Evaluator,false
+O0170,C00391,Primary Contact,true
+O0170,C00392,Influencer,false
+O0170,C00390,Economic Buyer,false
+O0171,C00396,Primary Contact,true
+O0171,C00395,Economic Buyer,false
+O0171,C00397,Evaluator,false
+O0171,C00394,Economic Buyer,false
+O0172,C00398,Primary Contact,true
+O0172,C00401,Evaluator,false
+O0172,C00399,Evaluator,false
+O0172,C00400,Economic Buyer,false
+O0173,C00404,Primary Contact,true
+O0173,C00406,Influencer,false
+O0173,C00402,Economic Buyer,false
+O0173,C00403,Influencer,false
+O0174,C00411,Primary Contact,true
+O0174,C00413,Influencer,false
+O0174,C00414,Influencer,false
+O0174,C00410,Influencer,false
+O0175,C00416,Primary Contact,true
+O0175,C00418,Evaluator,false
+O0175,C00415,Evaluator,false
+O0176,C00426,Primary Contact,true
+O0176,C00421,Influencer,false
+O0177,C00430,Primary Contact,true
+O0177,C00433,Economic Buyer,false
+O0177,C00428,Evaluator,false
+O0179,C00440,Primary Contact,true
+O0179,C00438,Evaluator,false
+O0180,C00448,Primary Contact,true
+O0180,C00444,Economic Buyer,false
+O0180,C00441,Economic Buyer,false
+O0180,C00442,Evaluator,false
+O0181,C00449,Primary Contact,true
+O0181,C00451,Evaluator,false
+O0181,C00453,Economic Buyer,false
+O0182,C00460,Primary Contact,true
+O0182,C00459,Influencer,false
+O0183,C00465,Primary Contact,true
+O0183,C00462,Influencer,false
+O0184,C00467,Primary Contact,true
+O0184,C00468,Economic Buyer,false
+O0184,C00466,Economic Buyer,false
+O0185,C00471,Primary Contact,true
+O0185,C00475,Influencer,false
+O0186,C00476,Primary Contact,true
+O0186,C00478,Evaluator,false
+O0187,C00484,Primary Contact,true
+O0187,C00482,Evaluator,false
+O0189,C00495,Primary Contact,true
+O0189,C00496,Economic Buyer,false
+O0189,C00493,Influencer,false
+O0189,C00497,Evaluator,false
+O0190,C00505,Primary Contact,true
+O0190,C00499,Evaluator,false
+O0190,C00503,Evaluator,false
+O0190,C00501,Economic Buyer,false
+O0191,C00506,Primary Contact,true
+O0191,C00511,Influencer,false
+O0191,C00509,Economic Buyer,false
+O0192,C00515,Primary Contact,true
+O0192,C00516,Influencer,false
+O0192,C00518,Evaluator,false
+O0192,C00513,Evaluator,false
+O0193,C00001,Primary Contact,true
+O0193,C00004,Evaluator,false
+O0193,C00003,Economic Buyer,false
+O0194,C00011,Primary Contact,true
+O0194,C00010,Influencer,false
+O0194,C00008,Influencer,false
+O0195,C00013,Primary Contact,true
+O0195,C00015,Evaluator,false
+O0197,C00024,Primary Contact,true
+O0197,C00025,Influencer,false
+O0197,C00023,Economic Buyer,false
+O0198,C00026,Primary Contact,true
+O0198,C00029,Influencer,false
+O0199,C00034,Primary Contact,true
+O0199,C00035,Evaluator,false
+O0199,C00032,Economic Buyer,false
+O0199,C00033,Economic Buyer,false
+O0200,C00038,Primary Contact,true
+O0200,C00036,Economic Buyer,false
+O0200,C00039,Evaluator,false
+O0200,C00037,Economic Buyer,false
+O0201,C00045,Primary Contact,true
+O0201,C00041,Influencer,false
+O0201,C00042,Economic Buyer,false
+O0201,C00044,Influencer,false
+O0202,C00052,Primary Contact,true
+O0202,C00047,Influencer,false
+O0202,C00050,Influencer,false
+O0202,C00049,Evaluator,false
+O0203,C00059,Primary Contact,true
+O0203,C00061,Evaluator,false
+O0203,C00056,Influencer,false
+O0203,C00057,Influencer,false
+O0204,C00063,Primary Contact,true
+O0204,C00064,Evaluator,false
+O0204,C00065,Influencer,false
+O0205,C00068,Primary Contact,true
+O0205,C00067,Economic Buyer,false
+O0205,C00069,Influencer,false
+O0206,C00071,Primary Contact,true
+O0206,C00070,Economic Buyer,false
+O0207,C00074,Primary Contact,true
+O0207,C00073,Influencer,false
+O0207,C00076,Evaluator,false
+O0207,C00075,Influencer,false
+O0208,C00083,Primary Contact,true
+O0208,C00081,Evaluator,false
+O0209,C00085,Primary Contact,true
+O0209,C00086,Evaluator,false
+O0209,C00087,Influencer,false
+O0209,C00084,Influencer,false
+O0210,C00090,Primary Contact,true
+O0210,C00091,Influencer,false
+O0210,C00088,Evaluator,false
+O0210,C00089,Economic Buyer,false
+O0211,C00096,Primary Contact,true
+O0211,C00092,Evaluator,false
+O0211,C00094,Economic Buyer,false
+O0211,C00095,Economic Buyer,false
+O0213,C00107,Primary Contact,true
+O0213,C00108,Influencer,false
+O0213,C00109,Economic Buyer,false
+O0213,C00106,Evaluator,false
+O0214,C00111,Primary Contact,true
+O0214,C00114,Influencer,false
+O0217,C00121,Primary Contact,true
+O0217,C00123,Evaluator,false
+O0217,C00122,Influencer,false
+O0217,C00124,Influencer,false
+O0218,C00127,Primary Contact,true
+O0218,C00126,Evaluator,false
+O0218,C00130,Evaluator,false
+O0219,C00135,Primary Contact,true
+O0219,C00133,Economic Buyer,false
+O0219,C00134,Evaluator,false
+O0219,C00132,Economic Buyer,false
+O0220,C00139,Primary Contact,true
+O0220,C00137,Influencer,false
+O0220,C00138,Influencer,false
+O0220,C00136,Evaluator,false
+O0221,C00146,Primary Contact,true
+O0221,C00144,Influencer,false
+O0221,C00145,Influencer,false
+O0222,C00149,Primary Contact,true
+O0222,C00150,Influencer,false
+O0222,C00151,Economic Buyer,false
+O0224,C00159,Primary Contact,true
+O0224,C00158,Influencer,false
+O0224,C00162,Evaluator,false
+O0225,C00167,Primary Contact,true
+O0225,C00169,Influencer,false
+O0226,C00172,Primary Contact,true
+O0226,C00171,Evaluator,false
+O0226,C00173,Influencer,false
+O0228,C00182,Primary Contact,true
+O0228,C00179,Economic Buyer,false
+O0228,C00180,Evaluator,false
+O0229,C00187,Primary Contact,true
+O0229,C00189,Influencer,false
+O0230,C00195,Primary Contact,true
+O0230,C00191,Economic Buyer,false
+O0230,C00194,Economic Buyer,false
+O0230,C00190,Economic Buyer,false
+O0231,C00197,Primary Contact,true
+O0231,C00200,Evaluator,false
+O0231,C00196,Evaluator,false
+O0232,C00205,Primary Contact,true
+O0232,C00203,Economic Buyer,false
+O0233,C00208,Primary Contact,true
+O0233,C00213,Influencer,false
+O0233,C00207,Influencer,false
+O0234,C00218,Primary Contact,true
+O0234,C00216,Influencer,false
+O0234,C00215,Evaluator,false
+O0234,C00217,Influencer,false
+O0235,C00223,Primary Contact,true
+O0235,C00222,Economic Buyer,false
+O0235,C00220,Economic Buyer,false
+O0235,C00219,Influencer,false
+O0236,C00226,Primary Contact,true
+O0236,C00227,Influencer,false
+O0236,C00228,Influencer,false
+O0237,C00230,Primary Contact,true
+O0237,C00234,Influencer,false
+O0238,C00235,Primary Contact,true
+O0238,C00237,Economic Buyer,false
+O0239,C00241,Primary Contact,true
+O0239,C00242,Influencer,false
+O0239,C00244,Economic Buyer,false
+O0239,C00243,Influencer,false
+O0240,C00247,Primary Contact,true
+O0240,C00245,Influencer,false
+O0240,C00251,Influencer,false
+O0243,C00268,Primary Contact,true
+O0243,C00266,Economic Buyer,false
+O0243,C00265,Influencer,false
+O0244,C00274,Primary Contact,true
+O0244,C00277,Influencer,false
+O0244,C00273,Evaluator,false
+O0245,C00278,Primary Contact,true
+O0245,C00281,Influencer,false
+O0248,C00303,Primary Contact,true
+O0248,C00299,Evaluator,false
+O0249,C00304,Primary Contact,true
+O0249,C00307,Economic Buyer,false
+O0249,C00306,Economic Buyer,false
+O0249,C00305,Influencer,false
+O0250,C00311,Primary Contact,true
+O0250,C00313,Influencer,false
+O0251,C00322,Primary Contact,true
+O0251,C00317,Economic Buyer,false
+O0251,C00318,Economic Buyer,false
+O0252,C00327,Primary Contact,true
+O0252,C00326,Evaluator,false
+O0252,C00328,Influencer,false
+O0253,C00330,Primary Contact,true
+O0253,C00329,Influencer,false
+O0254,C00335,Primary Contact,true
+O0254,C00334,Economic Buyer,false
+O0254,C00332,Evaluator,false
+O0255,C00339,Primary Contact,true
+O0255,C00338,Evaluator,false
+O0255,C00343,Economic Buyer,false
+O0256,C00348,Primary Contact,true
+O0256,C00347,Evaluator,false
+O0258,C00354,Primary Contact,true
+O0258,C00355,Evaluator,false
+O0258,C00353,Economic Buyer,false
+O0260,C00362,Primary Contact,true
+O0260,C00363,Evaluator,false
+O0261,C00370,Primary Contact,true
+O0261,C00369,Influencer,false
+O0261,C00368,Influencer,false
+O0263,C00380,Primary Contact,true
+O0263,C00382,Evaluator,false
+O0263,C00379,Evaluator,false
+O0264,C00384,Primary Contact,true
+O0264,C00385,Economic Buyer,false
+O0264,C00383,Economic Buyer,false
+O0265,C00386,Primary Contact,true
+O0265,C00388,Economic Buyer,false
+O0266,C00392,Primary Contact,true
+O0266,C00391,Evaluator,false
+O0266,C00390,Economic Buyer,false
+O0268,C00399,Primary Contact,true
+O0268,C00400,Evaluator,false
+O0268,C00398,Economic Buyer,false
+O0270,C00414,Primary Contact,true
+O0270,C00412,Influencer,false
+O0270,C00409,Influencer,false
+O0270,C00413,Evaluator,false
+O0271,C00417,Primary Contact,true
+O0271,C00418,Influencer,false
+O0271,C00415,Economic Buyer,false
+O0271,C00416,Evaluator,false
+O0272,C00423,Primary Contact,true
+O0272,C00426,Economic Buyer,false
+O0273,C00432,Primary Contact,true
+O0273,C00433,Influencer,false
+O0273,C00431,Economic Buyer,false
+O0274,C00437,Primary Contact,true
+O0274,C00435,Economic Buyer,false
+O0275,C00440,Primary Contact,true
+O0275,C00438,Influencer,false
+O0276,C00442,Primary Contact,true
+O0276,C00447,Influencer,false
+O0276,C00445,Influencer,false
+O0278,C00454,Primary Contact,true
+O0278,C00458,Influencer,false
+O0278,C00455,Economic Buyer,false
+O0279,C00463,Primary Contact,true
+O0279,C00465,Evaluator,false
+O0280,C00468,Primary Contact,true
+O0280,C00467,Economic Buyer,false
+O0282,C00479,Primary Contact,true
+O0282,C00478,Economic Buyer,false
+O0282,C00476,Influencer,false
+O0283,C00482,Primary Contact,true
+O0283,C00483,Influencer,false
+O0283,C00481,Evaluator,false
+O0284,C00491,Primary Contact,true
+O0284,C00486,Evaluator,false
+O0284,C00487,Influencer,false
+O0284,C00489,Economic Buyer,false
+O0286,C00504,Primary Contact,true
+O0286,C00499,Evaluator,false
+O0286,C00501,Influencer,false
+O0286,C00503,Economic Buyer,false
+O0288,C00514,Primary Contact,true
+O0288,C00513,Influencer,false
+O0288,C00516,Influencer,false
+O0289,C00001,Primary Contact,true
+O0289,C00004,Evaluator,false
+O0290,C00008,Primary Contact,true
+O0290,C00010,Economic Buyer,false
+O0290,C00006,Economic Buyer,false
+O0291,C00015,Primary Contact,true
+O0291,C00016,Evaluator,false
+O0292,C00020,Primary Contact,true
+O0292,C00019,Economic Buyer,false
+O0292,C00018,Evaluator,false
+O0293,C00023,Primary Contact,true
+O0293,C00024,Evaluator,false
+O0294,C00031,Primary Contact,true
+O0294,C00027,Evaluator,false
+O0294,C00029,Evaluator,false
+O0295,C00035,Primary Contact,true
+O0295,C00033,Evaluator,false
+O0295,C00034,Economic Buyer,false
+O0296,C00038,Primary Contact,true
+O0296,C00037,Evaluator,false
+O0297,C00042,Primary Contact,true
+O0297,C00046,Influencer,false
+O0299,C00059,Primary Contact,true
+O0299,C00058,Economic Buyer,false
+O0299,C00055,Economic Buyer,false
+O0299,C00057,Influencer,false
+O0300,C00066,Primary Contact,true
+O0300,C00064,Economic Buyer,false
+O0300,C00062,Influencer,false
+O0300,C00065,Influencer,false
+O0301,C00068,Primary Contact,true
+O0301,C00067,Evaluator,false
+O0302,C00071,Primary Contact,true
+O0302,C00072,Economic Buyer,false
+O0303,C00076,Primary Contact,true
+O0303,C00073,Influencer,false
+O0303,C00078,Economic Buyer,false
+O0303,C00080,Economic Buyer,false
+O0304,C00081,Primary Contact,true
+O0304,C00083,Economic Buyer,false
+O0304,C00082,Economic Buyer,false
+O0305,C00084,Primary Contact,true
+O0305,C00087,Evaluator,false
+O0305,C00086,Economic Buyer,false
+O0306,C00090,Primary Contact,true
+O0306,C00089,Economic Buyer,false
+O0306,C00091,Evaluator,false
+O0306,C00088,Evaluator,false
+O0307,C00094,Primary Contact,true
+O0307,C00096,Economic Buyer,false
+O0307,C00092,Influencer,false
+O0307,C00093,Evaluator,false
+O0308,C00101,Primary Contact,true
+O0308,C00098,Economic Buyer,false
+O0309,C00106,Primary Contact,true
+O0309,C00108,Influencer,false
+O0309,C00107,Influencer,false
+O0309,C00104,Influencer,false
+O0310,C00111,Primary Contact,true
+O0310,C00114,Influencer,false
+O0310,C00112,Evaluator,false
+O0310,C00113,Evaluator,false
+O0311,C00115,Primary Contact,true
+O0311,C00117,Evaluator,false
+O0311,C00116,Influencer,false
+O0312,C00119,Primary Contact,true
+O0312,C00120,Evaluator,false
+O0313,C00124,Primary Contact,true
+O0313,C00121,Economic Buyer,false
+O0313,C00123,Influencer,false
+O0313,C00122,Economic Buyer,false
+O0314,C00127,Primary Contact,true
+O0314,C00126,Economic Buyer,false
+O0314,C00125,Evaluator,false
+O0315,C00132,Primary Contact,true
+O0315,C00133,Evaluator,false
+O0315,C00131,Economic Buyer,false
+O0315,C00135,Economic Buyer,false
+O0316,C00136,Primary Contact,true
+O0316,C00141,Economic Buyer,false
+O0317,C00143,Primary Contact,true
+O0317,C00144,Evaluator,false
+O0318,C00151,Primary Contact,true
+O0318,C00148,Influencer,false
+O0318,C00149,Evaluator,false
+O0319,C00154,Primary Contact,true
+O0319,C00155,Evaluator,false
+O0319,C00152,Evaluator,false
+O0319,C00153,Influencer,false
+O0320,C00158,Primary Contact,true
+O0320,C00156,Evaluator,false
+O0320,C00159,Influencer,false
+O0322,C00171,Primary Contact,true
+O0322,C00172,Economic Buyer,false
+O0325,C00186,Primary Contact,true
+O0325,C00189,Influencer,false
+O0325,C00187,Evaluator,false
+O0325,C00185,Economic Buyer,false
+O0326,C00193,Primary Contact,true
+O0326,C00195,Influencer,false
+O0326,C00194,Evaluator,false
+O0326,C00190,Influencer,false
+O0327,C00201,Primary Contact,true
+O0327,C00197,Influencer,false
+O0328,C00203,Primary Contact,true
+O0328,C00206,Economic Buyer,false
+O0328,C00205,Evaluator,false
+O0329,C00210,Primary Contact,true
+O0329,C00209,Evaluator,false
+O0329,C00211,Evaluator,false
+O0331,C00222,Primary Contact,true
+O0331,C00223,Evaluator,false
+O0331,C00225,Economic Buyer,false
+O0332,C00227,Primary Contact,true
+O0332,C00226,Evaluator,false
+O0334,C00236,Primary Contact,true
+O0334,C00237,Evaluator,false
+O0335,C00242,Primary Contact,true
+O0335,C00244,Evaluator,false
+O0335,C00241,Influencer,false
+O0336,C00246,Primary Contact,true
+O0336,C00245,Influencer,false
+O0336,C00250,Economic Buyer,false
+O0337,C00253,Primary Contact,true
+O0337,C00252,Influencer,false
+O0337,C00255,Economic Buyer,false
+O0337,C00257,Influencer,false
+O0338,C00260,Primary Contact,true
+O0338,C00258,Evaluator,false
+O0338,C00263,Influencer,false
+O0339,C00270,Primary Contact,true
+O0339,C00269,Economic Buyer,false
+O0339,C00266,Influencer,false
+O0340,C00277,Primary Contact,true
+O0340,C00275,Evaluator,false
+O0340,C00276,Evaluator,false
+O0340,C00274,Economic Buyer,false
+O0341,C00285,Primary Contact,true
+O0341,C00278,Evaluator,false
+O0341,C00280,Evaluator,false
+O0341,C00282,Evaluator,false
+O0342,C00286,Primary Contact,true
+O0342,C00290,Evaluator,false
+O0342,C00287,Evaluator,false
+O0343,C00294,Primary Contact,true
+O0343,C00295,Economic Buyer,false
+O0343,C00291,Evaluator,false
+O0343,C00292,Economic Buyer,false
+O0344,C00299,Primary Contact,true
+O0344,C00298,Influencer,false
+O0344,C00297,Influencer,false
+O0345,C00304,Primary Contact,true
+O0345,C00305,Influencer,false
+O0345,C00306,Evaluator,false
+O0346,C00315,Primary Contact,true
+O0346,C00309,Economic Buyer,false
+O0346,C00310,Evaluator,false
+O0346,C00311,Influencer,false
+O0347,C00323,Primary Contact,true
+O0347,C00320,Economic Buyer,false
+O0348,C00327,Primary Contact,true
+O0348,C00326,Economic Buyer,false
+O0348,C00328,Economic Buyer,false
+O0349,C00331,Primary Contact,true
+O0349,C00330,Economic Buyer,false
+O0349,C00329,Influencer,false
+O0350,C00336,Primary Contact,true
+O0350,C00332,Economic Buyer,false
+O0350,C00334,Evaluator,false
+O0352,C00345,Primary Contact,true
+O0352,C00346,Economic Buyer,false
+O0353,C00350,Primary Contact,true
+O0353,C00351,Influencer,false
+O0353,C00349,Evaluator,false
+O0354,C00353,Primary Contact,true
+O0354,C00355,Influencer,false
+O0354,C00352,Influencer,false
+O0354,C00354,Influencer,false
+O0355,C00358,Primary Contact,true
+O0355,C00360,Economic Buyer,false
+O0355,C00357,Economic Buyer,false
+O0355,C00356,Economic Buyer,false
+O0356,C00362,Primary Contact,true
+O0356,C00366,Economic Buyer,false
+O0356,C00364,Influencer,false
+O0356,C00361,Influencer,false
+O0357,C00370,Primary Contact,true
+O0357,C00368,Economic Buyer,false
+O0357,C00367,Evaluator,false
+O0357,C00369,Evaluator,false
+O0358,C00371,Primary Contact,true
+O0358,C00373,Influencer,false
+O0359,C00380,Primary Contact,true
+O0359,C00379,Economic Buyer,false
+O0360,C00385,Primary Contact,true
+O0360,C00383,Influencer,false
+O0360,C00384,Economic Buyer,false
+O0361,C00388,Primary Contact,true
+O0361,C00389,Influencer,false
+O0361,C00386,Evaluator,false
+O0361,C00387,Evaluator,false
+O0362,C00392,Primary Contact,true
+O0362,C00391,Influencer,false
+O0362,C00390,Economic Buyer,false
+O0364,C00399,Primary Contact,true
+O0364,C00400,Influencer,false
+O0365,C00406,Primary Contact,true
+O0365,C00404,Influencer,false
+O0365,C00408,Evaluator,false
+O0365,C00407,Evaluator,false
+O0366,C00412,Primary Contact,true
+O0366,C00411,Economic Buyer,false
+O0366,C00414,Influencer,false
+O0368,C00420,Primary Contact,true
+O0368,C00425,Evaluator,false
+O0368,C00419,Influencer,false
+O0368,C00424,Evaluator,false
+O0370,C00435,Primary Contact,true
+O0370,C00436,Economic Buyer,false
+O0370,C00437,Influencer,false
+O0371,C00438,Primary Contact,true
+O0371,C00439,Economic Buyer,false
+O0371,C00440,Evaluator,false
+O0372,C00448,Primary Contact,true
+O0372,C00447,Influencer,false
+O0372,C00446,Economic Buyer,false
+O0373,C00452,Primary Contact,true
+O0373,C00451,Economic Buyer,false
+O0373,C00449,Influencer,false
+O0373,C00450,Economic Buyer,false
+O0374,C00455,Primary Contact,true
+O0374,C00460,Influencer,false
+O0374,C00454,Evaluator,false
+O0374,C00457,Evaluator,false
+O0375,C00462,Primary Contact,true
+O0375,C00463,Economic Buyer,false
+O0375,C00465,Influencer,false
+O0375,C00464,Influencer,false
+O0376,C00466,Primary Contact,true
+O0376,C00468,Evaluator,false
+O0376,C00469,Economic Buyer,false
+O0376,C00470,Economic Buyer,false
+O0377,C00472,Primary Contact,true
+O0377,C00473,Influencer,false
+O0379,C00482,Primary Contact,true
+O0379,C00481,Evaluator,false
+O0379,C00483,Economic Buyer,false
+O0380,C00488,Primary Contact,true
+O0380,C00490,Evaluator,false
+O0380,C00491,Evaluator,false
+O0380,C00487,Economic Buyer,false
+O0381,C00498,Primary Contact,true
+O0381,C00496,Influencer,false
+O0381,C00492,Economic Buyer,false
+O0381,C00493,Economic Buyer,false
+O0382,C00504,Primary Contact,true
+O0382,C00499,Influencer,false
+O0383,C00507,Primary Contact,true
+O0383,C00508,Economic Buyer,false
+O0384,C00517,Primary Contact,true
+O0384,C00515,Economic Buyer,false
+O0384,C00512,Influencer,false
+O0385,C00002,Primary Contact,true
+O0385,C00004,Evaluator,false
+O0386,C00008,Primary Contact,true
+O0386,C00009,Influencer,false
+O0386,C00012,Economic Buyer,false
+O0386,C00010,Influencer,false
+O0387,C00014,Primary Contact,true
+O0387,C00013,Evaluator,false
+O0389,C00023,Primary Contact,true
+O0389,C00025,Influencer,false
+O0389,C00024,Economic Buyer,false
+O0390,C00027,Primary Contact,true
+O0390,C00029,Evaluator,false
+O0390,C00031,Influencer,false
+O0391,C00032,Primary Contact,true
+O0391,C00034,Evaluator,false
+O0391,C00033,Economic Buyer,false
+O0391,C00035,Economic Buyer,false
+O0392,C00037,Primary Contact,true
+O0392,C00038,Influencer,false
+O0392,C00036,Economic Buyer,false
+O0393,C00044,Primary Contact,true
+O0393,C00042,Influencer,false
+O0394,C00053,Primary Contact,true
+O0394,C00047,Influencer,false
+O0395,C00056,Primary Contact,true
+O0395,C00057,Economic Buyer,false
+O0395,C00055,Economic Buyer,false
+O0396,C00064,Primary Contact,true
+O0396,C00062,Economic Buyer,false
+O0396,C00066,Economic Buyer,false
+O0396,C00065,Evaluator,false
+O0397,C00068,Primary Contact,true
+O0397,C00067,Influencer,false
+O0397,C00069,Economic Buyer,false
+O0398,C00071,Primary Contact,true
+O0398,C00072,Economic Buyer,false
+O0398,C00070,Influencer,false
+O0399,C00073,Primary Contact,true
+O0399,C00078,Economic Buyer,false
+O0399,C00077,Influencer,false
+O0399,C00076,Evaluator,false
+O0400,C00082,Primary Contact,true
+O0400,C00081,Economic Buyer,false
+O0400,C00083,Economic Buyer,false
+O0401,C00084,Primary Contact,true
+O0401,C00085,Evaluator,false
+O0404,C00103,Primary Contact,true
+O0404,C00101,Economic Buyer,false
+O0404,C00099,Evaluator,false
+O0405,C00107,Primary Contact,true
+O0405,C00108,Evaluator,false
+O0405,C00110,Influencer,false
+O0405,C00105,Influencer,false
+O0406,C00113,Primary Contact,true
+O0406,C00114,Influencer,false
+O0407,C00115,Primary Contact,true
+O0407,C00116,Economic Buyer,false
+O0407,C00117,Influencer,false
+O0408,C00119,Primary Contact,true
+O0408,C00118,Economic Buyer,false
+O0409,C00124,Primary Contact,true
+O0409,C00123,Evaluator,false
+O0410,C00126,Primary Contact,true
+O0410,C00127,Economic Buyer,false
+O0410,C00129,Influencer,false
+O0411,C00135,Primary Contact,true
+O0411,C00132,Evaluator,false
+O0411,C00133,Economic Buyer,false
+O0411,C00134,Evaluator,false
+O0412,C00140,Primary Contact,true
+O0412,C00141,Economic Buyer,false
+O0414,C00151,Primary Contact,true
+O0414,C00149,Influencer,false
+O0415,C00154,Primary Contact,true
+O0415,C00155,Evaluator,false
+O0415,C00153,Evaluator,false
+O0415,C00152,Influencer,false
+O0416,C00161,Primary Contact,true
+O0416,C00156,Influencer,false
+O0416,C00160,Evaluator,false
+O0416,C00158,Influencer,false
+O0417,C00166,Primary Contact,true
+O0417,C00167,Evaluator,false
+O0417,C00165,Influencer,false
+O0417,C00164,Influencer,false
+O0418,C00173,Primary Contact,true
+O0418,C00174,Evaluator,false
+O0419,C00177,Primary Contact,true
+O0419,C00178,Influencer,false
+O0419,C00175,Evaluator,false
+O0419,C00176,Influencer,false
+O0420,C00180,Primary Contact,true
+O0420,C00183,Economic Buyer,false
