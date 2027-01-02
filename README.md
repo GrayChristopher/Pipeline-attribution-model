@@ -63,6 +63,10 @@ Seed 2038, 90-day lookback, 420 opportunities, 15 created months from 2025-10 th
 
 Created pipeline is $35,540,000. Closed-won is $6,236,000. Both models reconcile to those totals. 46 opportunities are Unattributed. First touch and last touch name the same channel on 31.9% of opportunities.
 
+![Credit reconciliation](docs/reconciliation.png)
+
+The table is the control. Pipeline in equals attributed pipeline out under both models, and closed-won does the same. Delta is zero.
+
 | Segment | Opportunities | Pipeline | Average deal | Average days, first touch to opp |
 | --- | ---: | ---: | ---: | ---: |
 | SMB | 161 | $2,488,000 | $15,453 | 53.9 |

@@ -4,6 +4,7 @@
 - `dashboard_full.png`: full synthetic dashboard page
 - `dashboard_enterprise.png`: same dashboard filtered to Enterprise
 - `journey.png`: sample synthetic opportunity journey
+- `reconciliation.png`: credit conservation check for first-touch and last-touch
 - `methodology.md`: definitions, segments, and the dbt layout
 - `model_definitions.md`: short rule card
 - `production_mapping.md`: Salesforce, HubSpot, and Marketo mapping
